@@ -8,13 +8,30 @@
 [![No API Keys](https://img.shields.io/badge/API_Keys-Not_Required-success.svg)](#install-one-command)
 [![Feedback Loop](https://img.shields.io/badge/Built--in_Agent_Feedback-Loop-ff69b4.svg)](#built-in-feedback-loop)
 
-## Install — one command
+## Install — pick one
+
+### Option A — Claude Code plugin marketplace (recommended)
+
+In any Claude Code session:
+
+```
+/plugin marketplace add EvXata/deepeval-bcg
+/plugin install deepeval@deepeval-bcg
+```
+
+Adds this repo as a marketplace and installs the `deepeval` plugin. Updates via `/plugin update`.
+
+### Option B — one-command shell install
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/EvXata/deepeval-bcg/main/install.sh | bash
 ```
 
-Then in any Claude Code session:
+Installs the skill to `~/.claude/skills/deepeval/` user-level.
+
+### Use
+
+In any Claude Code session:
 
 ```
 /deepeval-run path/to/your-output.md
@@ -238,6 +255,19 @@ Rationale: LLM behavior drifts. Prompt changes degrade silently. Model upgrades 
 
 ---
 
+## Publishing — getting into Claude's library
+
+This repo is already a Claude Code plugin marketplace. Users install with `/plugin marketplace add EvXata/deepeval-bcg` (see [Install — pick one](#install--pick-one) above).
+
+For submission to **Anthropic's curated central marketplace** (the `anthropic-skills:*` namespace seen in Claude Code's Discover tab), see [docs/publishing.md](docs/publishing.md). Includes:
+
+- Curated marketplace submission portal
+- Community marketplace submission paths
+- Versioning + release workflow
+- Sync requirements between `.claude/skills/` and `plugin/skills/`
+
+---
+
 ## Repository structure
 
 ```
@@ -250,6 +280,11 @@ deepeval-bcg/
 ├── CLAUDE.md                          # Claude Code project instructions
 ├── CONTRIBUTING.md                    # how to contribute
 ├── CODE_OF_CONDUCT.md                 # Contributor Covenant
+├── .claude-plugin/
+│   └── marketplace.json               # plugin marketplace manifest (this repo IS a marketplace)
+├── plugin/                            # plugin-format skill (for /plugin install)
+│   ├── .claude-plugin/plugin.json
+│   └── skills/deepeval/               # mirror of .claude/skills/deepeval/
 ├── CHANGELOG.md
 ├── .github/
 │   ├── ISSUE_TEMPLATE/

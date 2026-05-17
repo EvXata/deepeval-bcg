@@ -59,6 +59,21 @@ that paraphrase anchor text will be declined unless they include:
 
 This is the same bar BCG uses for its own rubric revisions.
 
+## Repo layout note — dual skill location
+
+The skill exists in two places:
+
+- `.claude/skills/deepeval/` — used by the shell installer (`install.sh`) and by Claude Code when this repo itself is opened as a working directory.
+- `plugin/skills/deepeval/` — used by the Claude Code plugin marketplace flow (`/plugin marketplace add EvXata/deepeval-bcg`).
+
+**Both must stay in sync.** When you edit one, mirror the change:
+
+```bash
+rsync -a --delete .claude/skills/deepeval/ plugin/skills/deepeval/
+```
+
+See [docs/publishing.md](docs/publishing.md) for the full publication channels and an optional pre-commit hook that enforces sync.
+
 ## Style guide
 
 - Code: PEP 8 for Python, 4-space indent, type hints when helpful.

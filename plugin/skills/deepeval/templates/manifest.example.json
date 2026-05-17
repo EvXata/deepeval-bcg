@@ -1,0 +1,120 @@
+{
+  "engagement_id": "acme-corp-2026-05",
+  "client_name": "Acme Corp",
+  "industry": "B2B SaaS",
+  "archetype": {
+    "industry": "IND-B2B-SW",
+    "ownership": "OWN-VC",
+    "stage": "STAGE-SCALE"
+  },
+  "delivery_date": "2026-05-15T18:00:00Z",
+  "burning_problem": {
+    "statement": "NRR collapsed from 118% to 94% in 2 quarters",
+    "mode": "URGENT",
+    "time_to_impact_days": 90,
+    "magnitude_usd_m": 12,
+    "reversibility": "medium",
+    "probability_if_no_action": 0.85
+  },
+  "artifacts": [
+    {
+      "id": "F1-company-brief",
+      "path": "pipeline/company-brief.md",
+      "phase": "Foundation",
+      "gate": "G1",
+      "type": "analysis",
+      "critical": false,
+      "claims_novelty": false,
+      "success_criterion": "10+ competitors with financials",
+      "leading_indicators": []
+    },
+    {
+      "id": "F2-client-context-brief",
+      "path": "pipeline/client-context-brief.md",
+      "phase": "Foundation",
+      "gate": "G1",
+      "type": "analysis",
+      "critical": true,
+      "claims_novelty": false,
+      "nda_restricted": true
+    },
+    {
+      "id": "BP1-burning-problem",
+      "path": "onboarding/BP1.md",
+      "phase": "Onboarding",
+      "gate": "G0",
+      "type": "analysis",
+      "critical": true,
+      "claims_novelty": true
+    },
+    {
+      "id": "W1-first-run-wow",
+      "path": "onboarding/W1-preview.md",
+      "phase": "Foundation",
+      "gate": "G1",
+      "type": "executive",
+      "critical": true,
+      "claims_novelty": true,
+      "max_words": 800
+    },
+    {
+      "id": "M3-segments",
+      "path": "pipeline/segments.json",
+      "phase": "Mapping",
+      "gate": "G2",
+      "type": "analysis",
+      "critical": false
+    },
+    {
+      "id": "A19-strategies-acme-segment-enterprise",
+      "path": "pipeline/segments/enterprise/strategies.md",
+      "phase": "Analysis",
+      "gate": "G3",
+      "type": "strategy",
+      "critical": true,
+      "claims_novelty": true
+    },
+    {
+      "id": "S1-portfolio-selection",
+      "path": "pipeline/portfolio/selection.md",
+      "phase": "Synthesis",
+      "gate": "G5",
+      "type": "strategy",
+      "critical": true,
+      "claims_novelty": true,
+      "success_criterion": "≥3 strategies each with time_to_first_value_months ≤6",
+      "leading_indicators": [
+        "Strategy-1 first-week action taken by T+7",
+        "Strategy-2 leading KPI moves > 0 by T+14",
+        "Strategy-3 owner appointed by T+3"
+      ]
+    },
+    {
+      "id": "X2-operating-model",
+      "path": "pipeline/activation/operating-model.md",
+      "phase": "Activation",
+      "gate": "G6",
+      "type": "strategy",
+      "critical": false
+    },
+    {
+      "id": "C10-executive-summary",
+      "path": "pipeline/presentations/executive.md",
+      "phase": "Communication",
+      "gate": "G7",
+      "type": "executive",
+      "critical": true,
+      "claims_novelty": false
+    },
+    {
+      "id": "C11-one-pager",
+      "path": "pipeline/presentations/one-pager.md",
+      "phase": "Communication",
+      "gate": "G7",
+      "type": "executive",
+      "max_words": 600
+    }
+  ],
+  "eval_runs": [],
+  "outcome_30d_status": "pending"
+}

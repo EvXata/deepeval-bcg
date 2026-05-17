@@ -1,0 +1,18 @@
+# Tier-0 (regex / schema) — stdlib only, no deps required
+
+# Tier-1 heuristics — pyyaml for config parsing
+pyyaml>=6.0
+
+# Optional for Tier-1 — without these, embed() uses hash-stub fallback
+# (regex still works for entity_density)
+sentence-transformers>=2.7
+spacy>=3.7
+
+# Tier-2 (LLM judge) — NO SDK REQUIRED.
+# Claude is the runtime judge — invoked in-session.
+# The skill works in any Claude Code session without API keys.
+
+# Optional for outcome-30d harvester (only if you wire scrapers)
+# yfinance>=0.2
+# beautifulsoup4>=4.12
+# requests>=2.31

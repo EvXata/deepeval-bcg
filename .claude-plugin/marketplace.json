@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "deepeval-bcg",
+  "description": "Partner-grade LLM agent evaluation framework. Verbatim BCG rubric, adversarial Skeptic Agent for sycophancy/ambiguity detection, 10-signal Novelty Stack. Claude-native — no API keys.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "EvXata",
+    "url": "https://github.com/EvXata"
+  },
+  "plugins": [
+    {
+      "name": "deepeval",
+      "description": "BCG-calibrated evaluation framework for LLM agent outputs. 4-tier stack (T0 structural → T1 heuristic → T2 Claude judge → T3 human) with 8-dim BCG rubric, 10-signal Novelty Stack, adversarial Skeptic Agent. Claude-native — no external API keys.",
+      "source": "./plugin",
+      "category": "development",
+      "version": "0.1.0",
+      "author": {
+        "name": "EvXata",
+        "url": "https://github.com/EvXata"
+      },
+      "license": "MIT",
+      "tags": [
+        "llm-evaluation",
+        "llm-as-judge",
+        "agent-evaluation",
+        "anthropic-skill",
+        "claude-code",
+        "sycophancy-detection",
+        "novelty-detection",
+        "bcg",
+        "mbb",
+        "consulting",
+        "rubric",
+        "hallucination-detection",
+        "quality-assurance",
+        "strategy-ai"
+      ],
+      "homepage": "https://github.com/EvXata/deepeval-bcg",
+      "issues": "https://github.com/EvXata/deepeval-bcg/issues"
+    }
+  ]
+}
