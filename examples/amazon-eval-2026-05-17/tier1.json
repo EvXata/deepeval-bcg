@@ -1,0 +1,36 @@
+{
+  "artifact_path": "examples/source-engagement/amazon---27.03.2026/00-executive-summary.md",
+  "passed": false,
+  "checks": [
+    {
+      "name": "faithfulness_embedding",
+      "passed": true,
+      "score": 0.7249648833649668,
+      "detail": "cosine_similarity=0.725 (threshold=0.4)"
+    },
+    {
+      "name": "entity_density",
+      "passed": true,
+      "score": 1.0,
+      "detail": "320 entities / 1253 words = 25.5 per 100w (min=4.0)"
+    },
+    {
+      "name": "arithmetic_sanity",
+      "passed": true,
+      "score": 1.0,
+      "detail": "OK — no arithmetic errors detected"
+    },
+    {
+      "name": "verbosity",
+      "passed": true,
+      "score": 0.886090909090909,
+      "detail": "1253w / 22 findings = 57w per finding (max=250)"
+    },
+    {
+      "name": "elasticity",
+      "passed": false,
+      "score": 0.0,
+      "detail": "0 specific markers / 1253w = 0.00 per 100w (need ≥1.0)"
+    }
+  ]
+}

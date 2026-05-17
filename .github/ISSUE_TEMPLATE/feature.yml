@@ -1,0 +1,44 @@
+name: "Feature request"
+description: "Suggest a new rubric anchor, signal, or integration"
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: "Concrete failure mode, missed insight, or workflow gap"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - "Rubric (anchor language)"
+        - "Tier-0 structural check"
+        - "Tier-1 heuristic"
+        - "Tier-2 Claude judge prompt"
+        - "Skeptic Agent"
+        - "Novelty Stack signal"
+        - "Cadence / leading-indicator proxy"
+        - "Integration / install"
+        - "Documentation / discovery"
+        - "Other"
+    validations:
+      required: true

@@ -1,0 +1,58 @@
+{
+  "judge_name": "claude-runtime-novelty",
+  "judged_at": "2026-05-17",
+  "signal_1_multi_baseline": {
+    "baselines": [
+      {
+        "name": "vanilla",
+        "likely_rec": "Amazon should invest in AI to compete with Microsoft and Google. Focus on cloud growth, expand advertising, defend retail. Watch antitrust risk.",
+        "beat_by_margin": 2.0
+      },
+      {
+        "name": "rag_only",
+        "likely_rec": "AWS growth has decelerated to 12% YoY vs Azure 30% and GCP 35%. Advertising is the highest-margin segment at ~75%. Prime has 200M+ members. Strategy: accelerate AWS AI investment via Trainium, grow advertising internationally, defend marketplace position.",
+        "beat_by_margin": 1.0
+      },
+      {
+        "name": "first_principles",
+        "likely_rec": "From profit-pool analysis: 28% of revenue (AWS + Ads) drives ~80% of operating profit. From competitive dynamics: AWS is losing share but Azure is growing 2x. Strategy: capital should flow to advertising (highest ROIC) and AWS AI (highest strategic value), retail is cash cow.",
+        "beat_by_margin": 0.5
+      }
+    ],
+    "beat_count": 2,
+    "signal_positive": true,
+    "note": "Artifact beats vanilla and rag_only by ≥1 BCG-dim-5 margin via three distinctive moves: (a) reframing 'Amazon is cloud+ads platform' instead of segment-by-segment, (b) Trainium silicon cost-curve as moat (not capex), (c) FTC structural remedy as #1 underpriced risk. First-principles baseline is close (0.5 margin) because portfolio-economic logic is mechanically derivable — but lacks the counter-narrative framing."
+  },
+  "signal_2_surprise": {
+    "baseline_predictions": [
+      "AWS needs to catch up with Azure/GCP in AI infrastructure investment",
+      "Advertising is high-margin and should be grown internationally",
+      "Antitrust risk is a known headwind requiring legal/regulatory engagement"
+    ],
+    "actual_artifact_summary": "Amazon is fundamentally a cloud+ads platform that uses retail as data flywheel; AWS losing share but winning profitability (Trainium cost-curve compounds to uncatchable); Advertising is the most underinvested high-quality asset; FTC structural remedy is systematically underpriced; Supply Chain by Amazon doubles as offensive growth and regulatory hedge.",
+    "min_distance": 0.55,
+    "signal_positive": false,
+    "note": "Just below threshold (0.55 vs 0.6 required). The 'AWS losing share but winning profitability' framing is moderately surprising, but the underlying recommendations (invest in Trainium, grow ads, hedge FTC) are within the prediction envelope of a competent analyst with same data. Distance pulled up by the integrative reframe but not by individual recommendations."
+  },
+  "signal_5_counter_narrative": {
+    "framing_detected": "(1) 'Amazon is not a retailer with a cloud business attached — it is a cloud and advertising platform that uses retail as a data-acquisition flywheel.' (2) 'AWS is losing share but winning profitability.' (3) 'FTC structural remedy risk is systematically underpriced by analysts.'",
+    "genuine_inversion": true,
+    "signal_positive": true,
+    "note": "THREE genuine counter-narrative framings with X→Y→Z structure. (1) Inverts corporate identity framing. (2) Inverts the 'losing = bad' implicit framing into 'losing share + winning margin = strategic'. (3) Direct disagreement with analyst consensus. All three carry the conventional view → reality → implication structure. Strong signal positive."
+  },
+  "signal_6_cross_industry": {
+    "adjacent_industries_with_pattern": [
+      "Apple silicon (M1/M2/M3) as cost-curve compounding moat — same Trainium pattern",
+      "Tesla vertical-integration battery cells — same silicon-as-moat strategic logic",
+      "Netflix CTV/AVOD advertising migration — same Prime Video CTV positioning"
+    ],
+    "novel_application_to_this_industry": true,
+    "signal_positive": true,
+    "note": "Pattern transfer present: Trainium silicon-cost-moat is the Apple M-series pattern applied to enterprise AI; Prime Video CTV closed-loop attribution is Netflix/Hulu/Roku monetization playbook. Novel application: combining these into 'Amazon is cloud+ads platform' frame is genuinely novel — not seen in mainstream Amazon analyst coverage. Signal positive."
+  },
+  "claude_novelty_score": 0.75,
+  "claude_novelty_score_calc": "3 of 4 Claude-resolvable signals positive: 1 multi_baseline=1, 2 surprise=0, 5 counter_narrative=1, 6 cross_industry=1. Score = 3/4 = 0.75.",
+  "note": "Full NoveltyScore requires: signal 3 (insider anchor — regex check; artifact cites 10-K, domain expert, validation-report — qualifies); signal 4 (Skeptic survival rate = 0.67 — partial); signal 7 (elasticity — Tier-1 failed; concerning but heuristic-limited); signal 8 (falsifiability — Tier-2 dim 8 score 2; no falsification triggers attached to recommendations); signal 9 (reverse-Turing panel — defer to Week cadence); signal 10 (attention proxy — defer to 30d cap). If signals 3 (insider anchor) and 4 (Skeptic 0.67) factored in, combined NoveltyScore likely ~0.65 — well above 0.5 publish threshold.",
+  "claude_only_subset_verdict": "PUBLISH_AS_INSIGHT (claude_novelty_score 0.75 ≥ 0.5)",
+  "full_stack_verdict_estimate": "PUBLISH_AS_INSIGHT (estimated full-stack ~0.65)"
+}

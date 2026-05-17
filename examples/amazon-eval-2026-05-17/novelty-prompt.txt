@@ -1,0 +1,284 @@
+Run the Novelty Stack signals that can be evaluated by Claude alone.
+
+═══════════════════════════════════════════════════════════════════
+ARTIFACT:
+═══════════════════════════════════════════════════════════════════
+# MBB Analysis: Amazon.com, Inc. — Executive Summary
+Date: 2026-03-27
+
+---
+
+## Strategic Verdict
+
+Amazon is not a retailer with a cloud business attached — it is a cloud and advertising platform that uses retail as a data-acquisition flywheel, and the next five years will determine whether it locks in winner-take-most economics in enterprise AI or cedes that position to Microsoft.
+
+---
+
+## Portfolio at a Glance
+
+| Segment | MBB Status | Revenue (2025) | Op. Margin | Recommended Strategy | Revenue Impact by 2030 | Data Quality |
+|---------|-----------|---------------|------------|---------------------|----------------------|-------------|
+| AWS | Star | $128.7B | ~35.4% | AWS-1 (Trainium) + AWS-2 (AgentCore) | +$80–120B | B |
+| Advertising Services | Star | $68.6B | ~75%+ | ADV-1 (Prime Video CTV) + ADV-3 (International) | +$40–60B | B |
+| Marketplace / 3P Sellers | Cash Cow | $172.2B | ~15–20% | MKT-3 (Supply Chain by Amazon) | Defensive | B |
+| Online Stores (1P Retail) | Cash Cow | ~$270B | ~1–3% | RET-2 (Rufus AI Agent) + RET-14 (SKU Rationalization) | +$15–25B + margin +2–4pp | B |
+| Subscription Services | Question Mark | ~$49B | ~20–25% | SUB-I3 (AVOD Global) + SUB-D1 (ARPU Lift) | +$7–12B | B |
+
+**Overall data quality: ~80% verified / ~15% estimated / ~5% not found**
+
+---
+
+## 10 Hypothesis Validation
+
+| # | Hypothesis | Status | Key Evidence |
+|---|-----------|--------|--------------|
+| H-D1 | Amazon competes in 6+ distinct separable segments; AWS+Advertising generate disproportionate margin | ✅ Confirmed | AWS+Advertising = ~28% revenue but ~80–85% operating profit |
+| H-D2 | Value capture concentrated in infrastructure (AWS) and data (Advertising); retail is flywheel | ✅ Confirmed | North America retail margin: 6.4%; AWS margin: 35.4%; Advertising margin: ~75%+ |
+| H-A1 | Prime flywheel (200M+ members) is primary competitive advantage | ⚠️ Partial | Flywheel intact but grinding — Amazon cut EU seller fees under Temu/Shein pressure (2025) |
+| H-A2 | AWS advantage sustainable 5–7 years (capex moat + 1M+ customers + 200+ services) | ⚠️ Partial | Real moat is Trainium silicon cost structure + 240-service ecosystem, not capex alone |
+| H-A3 | AWS=Star, Advertising=Star→Cash Cow, NA Retail=Cash Cow, International=QM, Physical=Dog | ✅ Confirmed | MBB matrix placements confirmed across all segments |
+| H-F1 | AI/ML commoditization is primary evolutionary force across all segments | ✅ Confirmed | Open-source models pressure every vertical; Trainium/Bedrock is Amazon's structural response |
+| H-F2 | Sovereign cloud regulation + AI compute nationalism is primary discontinuous threat | ⚠️ Partial | AWS European Sovereign Cloud launched Jan 2026 but legally non-sovereign under US FISA/Cloud Act |
+| H-O1 | AWS×Advertising cross-sell is $50B+ opportunity | ⚠️ Partial | Mechanism is real but organizational bridge nascent; immediate path is DSP programmatic stack |
+| H-O2 | Trainium/Inferentia + Bedrock = key capability for AI runtime dominance | ✅ Confirmed | Trainium 150% QoQ growth; sold as fast as produced; 1M+ processors deployed |
+| H-S1 | Prioritize AWS AI infrastructure + Advertising international over retail market share | ✅ Confirmed | Portfolio NPV analysis: $320–440B uplift vs. $80–120B for retail-first scenario |
+
+---
+
+## Three Key Findings
+
+1. **AWS is losing share but winning profitability** — market share eroded from 38% to ~31–33% while operating margin expanded from 28% to 35.4%. Azure growing 2x faster. Trainium silicon is the decisive counter-move: if cost advantage compounds at 30%/year, AWS AI compute becomes structurally uncatchable by 2028. → **Therefore: Trainium acceleration is the single most important capital allocation decision Amazon faces.**
+
+2. **Advertising is the most underinvested high-quality asset in the portfolio** — $68.6B revenue, ~75% operating margin, 23% CAGR, requires near-zero incremental capex. Prime Video's 315M monthly viewers create a CTV advertising moat that no competitor can replicate (closed-loop purchase attribution). Prime Video ad revenue at $2–2.5B is still 10–15x below its structural ceiling. → **Therefore: Advertising deserves a dedicated P&L, a standalone go-to-market organization, and 2–3x the current international sales headcount.**
+
+3. **The FTC structural remedy risk is systematically underpriced by analysts** — the October 2026 antitrust trial is not a fine risk; it is a conduct remedy risk that could force FBA-Prime decoupling, reducing the Prime flywheel's economic logic. Domain expert confirms this is management's #1 private concern. → **Therefore: Supply Chain by Amazon (MKT-3) — opening logistics to non-Amazon channels — is simultaneously the best offensive growth move AND the best regulatory hedge.**
+
+---
+
+## Recommendation
+
+**Amazon should execute a two-speed portfolio strategy:**
+
+**Speed 1 — Invest aggressively (2026–2027):**
+- AWS-1: Scale Trainium to 30% of new AI workloads by end-2027; defend cost-per-token at 40% below NVIDIA H100
+- AWS-2: AgentCore as the enterprise AI agent runtime; 5,000 enterprise deployments by end-2026
+- ADV-1: Prime Video CTV — $1.8B+ upfront commitments for 2026; target $5–7B advertising revenue by 2028
+- ADV-3: Launch Amazon Ads in India, Brazil, Saudi Arabia in 2026; $8–12B international ad revenue by 2030
+
+**Speed 2 — Defend and harvest (2026–2030):**
+- MKT-3: Open Supply Chain by Amazon to Shopify/Walmart sellers; $15–30B logistics revenue by 2030 + regulatory hedge
+- RET-2: Extend Rufus to autonomous household AI agent; +$15–25B 1P revenue by 2029
+- SUB-I3: Prime Video AVOD — maximize the unique closed-loop ad attribution moat no streaming competitor has
+
+---
+
+## Why Acting Now
+
+If Amazon waits 18 months:
+- **AWS:** Azure compounds its AI developer mindshare lead; switching costs begin calcifying against Amazon. Every month of delay = ~$2B in foregone enterprise AI contract value
+- **Advertising:** TikTok Shop builds sponsored product infrastructure that directly competes with Amazon's core ad format; international markets will be 3x harder to penetrate in 2028 than today
+- **Regulatory:** Delay on MKT-3 (Supply Chain by Amazon) means the FTC frames Amazon's logistics as coercive rather than competitive — the window to preempt structural remedies closes before trial
+
+**NPV cost of 18-month inaction: $40–65B in foregone operating income, $80–120B in foregone market capitalization.**
+
+---
+
+## Data Confidence Note
+
+Overall data quality: ~80% verified | ~15% estimated | ~5% not found
+
+Key corrections applied (from validation-report.md):
+- Prime Video ad revenue: $4.1B (segment analysis) → $2–2.5B (corrected); does not change ADV-1 recommendation but extends timeline
+- TikTok Shop global GMV: $20B → $64.3B (material — marketplace threat is 3x larger than modeled)
+- Shopify FY2025 revenue: $9B → $11.56B
+- CoreWeave: private/IPO pending → IPO completed March 2025 (NASDAQ: CRWV), FY2025 revenue $5.1B
+
+---
+
+## Research Files
+
+| File | Contents |
+|------|----------|
+| 00-executive-summary.md | This file |
+| company-brief.md | Raw verified data (SEC EDGAR 10-K 2024/2025, financials, news, LinkedIn) |
+| market-map.md | Segment identification and market structure (9 evaluated, 5 selected) |
+| advanced-analytics.md | Quantitative benchmarks (11 competitors), market sizing, growth forecasts |
+| segment-aws.md | AWS deep analysis — 15 strategies |
+| segment-advertising-services.md | Advertising deep analysis — 15 strategies |
+| segment-marketplace-3p-sellers.md | Marketplace deep analysis — 15 strategies |
+| segment-online-stores-1p-retail.md | Online Retail deep analysis — 15 strategies |
+| segment-subscription-services.md | Subscription Services deep analysis — 13 strategies |
+| domain-expert-input.md | Industry insider perspective, 10 hypothesis assessments, 3 analyst blind spots |
+| validation-report.md | Data quality scores (all B), 5 material corrections |
+| portfolio.md | Portfolio synthesis, MBB matrix, 73 strategies evaluated, final recommendation, DICE 10/20 |
+| gtm-playbook.md | GTM operationalization: 4 strategies × 9 GTM blocks (ICP→DMU→Offer→Channel→Pipeline→Retention) |
+| final-report.md | Complete formatted client report (Parts I–V + Appendices) |
+| methodology-review.md | Agent quality scores + improvement proposals (background, completing shortly) |
+
+
+═══════════════════════════════════════════════════════════════════
+UPSTREAM CONTEXT:
+═══════════════════════════════════════════════════════════════════
+# Company Research Brief — Amazon.com, Inc.
+*Collected: 2026-03-27 | Sources: SEC EDGAR, earnings releases, press, financial aggregators, news*
+
+---
+
+## Warning: Data Confidence Legend
+- VERIFIED — number confirmed from primary source (link attached)
+- ESTIMATED — estimate based on indirect data (estimation method noted)
+- NOT FOUND — data not found in open sources
+
+---
+
+## 1. Company Overview
+
+- **Full name:** Amazon.com, Inc. VERIFIED — [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=Amazon&type=10-K)
+- **Ticker / Exchange:** AMZN / NASDAQ VERIFIED — [SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm)
+- **CIK (SEC):** 0001018724 VERIFIED — [SEC EDGAR](https://www.sec.gov/edgar/browse/?CIK=0001018724)
+- **Founded:** 1994, Bellevue, Washington (incorporated in Delaware) VERIFIED — [Wikipedia / SEC filings]
+- **Headquarters:** Seattle, Washington, USA VERIFIED — [10-K 2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm)
+- **Employees (Dec 31, 2024):** approximately 1,556,000 full-time and part-time VERIFIED — [10-K 2024, SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm)
+- **CEO:** Andy Jassy, since July 2021 (previously CEO of AWS since its founding); succeeded Jeff Bezos. Total 2024 compensation: $40.1M. VERIFIED — [Wikipedia Andy Jassy](https://en.wikipedia.org/wiki/Andy_Jassy), [GeekWire 2024](https://www.geekwire.com/2024/amazon-corporate-headcount-drops-year-over-year-as-tech-giant-aims-for-efficiency/)
+- **CFO:** Brian Olsavsky, since 2015; responsible for all financial operations, investor relations, strategic capital investments. VERIFIED — [ir.aboutamazon.com](https://ir.aboutamazon.com/officers-and-directors/default.aspx)
+- **CTO:** Werner Vogels, VP and CTO of Amazon.com. VERIFIED — [ir.aboutamazon.com](https://ir.aboutamazon.com/officers-and-directors/default.aspx)
+
+**Business description (from 10-K 2024, Item 1):**
+Amazon seeks to be Earth's most customer-centric company and is guided by four principles: customer obsession, passion for invention, commitment to operational excellence, and long-term thinking. The company operates across three reportable segments: North America (online stores, physical stores, third-party seller services, advertising, and subscription services in the US and Canada), International (same businesses internationally), and Amazon Web Services (global cloud infrastructure and services). Amazon is the world's largest e-commerce marketplace and cloud infrastructure provider. VERIFIED — [10-K 2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm)
+
+---
+
+## 2. Financial Performance (Last 5 Years)
+
+### 2.1 Revenue by Reportable Segment ($M)
+
+| Year | Total Revenue | North America | International | AWS     | Source |
+|------|--------------|---------------|---------------|---------|--------|
+| 2020 | 386,064      | 236,282       | 104,412       | 45,370  | VERIFIED — [Q4 2020 Earnings Release, Amazon IR](https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Financial-Results-and-CEO-Transition/default.aspx) |
+| 2021 | 469,822      | 279,833       | 127,787       | 62,202  | VERIFIED — [stock-analysis-on.net Segments](https://www.stock-analysis-on.net/NASDAQ/Company/Amazoncom-Inc/Ratios/Reportable-Segments) |
+| 2022 | 513,983      | 315,880       | 118,007       | 80,096  | VERIFIED — [stock-analysis-on.net Segments](https://www.stock-analysis-on.net/NASDAQ/Company/Amazoncom-Inc/Ratios/Reportable-Segments) |
+| 2023 | 574,785      | 352,828       | 131,200       | 90,757  | VERIFIED — [stock-analysis-on.net Segments](https://www.stock-analysis-on.net/NASDAQ/Company/Amazoncom-Inc/Ratios/Reportable-Segments) |
+| 2024 | 637,959      | 387,497       | 142,906       | 107,556 | VERIFIED — [stock-analysis-on.net Segments](https://www.stock-analysis-on.net/NASDAQ/Company/Amazonc
+
+[... truncated 41020 chars ...]
+
+ess/amazon-layoffs)
+38. [CNBC — Amazon Q4 2024 results](https://www.cnbc.com/2025/02/06/amazon-amzn-q4-earnings-report-2024.html)
+39. [CNBC — Amazon Q1 2025 results](https://www.cnbc.com/2025/05/01/amazon-amzn-q1-earnings-report-2025.html)
+40. [Glassdoor — Amazon company reviews](https://www.glassdoor.com/Reviews/Amazon-Reviews-E6036.htm)
+41. [Amazon IR — Officers and Directors](https://ir.aboutamazon.com/officers-and-directors/default.aspx)
+42. [rdworldonline.com — Amazon 2025 AI Spending $100B+](https://www.rdworldonline.com/amazon-doubles-down-on-ai-spending-100b-in-2025-amid-deepseek-disruption-fears/)
+43. [Platformonomics — Cloud CAPEX 2024 Retrospective](https://platformonomics.com/2025/02/follow-the-capex-cloud-table-stakes-2024-retrospective/)
+44. [VentureBeat — Railway $100M AWS challenger](https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud)
+45. [TechCrunch — Alexa Fund AI startups March 2026](https://techcrunch.com/2025/03/26/amazon-alexa-fund-invests-into-four-new-startups-as-it-plans-to-invest-more-into-ai-solutions/)
+46. [CNBC — Amazon Fresh/Go to Whole Foods Jan 2026](https://www.cnbc.com/2026/01/27/amazon-fresh-go-supermarkets-whole-foods-convert.html)
+47. [WolfStreet — Amazon headcount 2025](https://wolfstreet.com/2026/02/09/despite-4-years-of-mass-layoffs-at-alphabet-amazon-headcount-rose-in-2025-nearly-flat-with-the-peak-as-hiring-continued/)
+48. [S-RM — Amazon data breach Nov 2024](https://www.s-rminform.com/cyber-intelligence-briefing/cyber-intelligence-briefing-15-november-2024)
+49. [MarTech — Global ad revenue Google Meta dominance](https://martech.org/global-ad-revenue-to-top-1-trillion-dominated-by-google-and-meta/)
+50. [Fashion Dive — Amazon Haul vs Temu/Shein](https://www.fashiondive.com/news/amazon-stands-to-gain-temu-shein-customers-tariffs-fast-fashion/751846/)
+51. [LevelHeaded Investing — Q4 2025 results and 2026 outlook](https://www.levelheadedinvesting.com/p/amazon-q4-2025-earnings-and-2026-outlook)
+52. [SEC EDGAR — Amazon Q4 2025 Earnings Exhibit](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm)
+53. [FinanceCharts — Amazon P/E Ratio March 2026](https://www.financecharts.com/stocks/AMZN/value/pe-ratio)
+54. [GuruFocus — Amazon EV/EBITDA](https://www.gurufocus.com/term/enterprise-value-to-ebitda/AMZN)
+
+---
+
+## Agent Log — bcg-researcher
+Completed: 2026-03-27 14:30
+Sources accessed:
+  - SEC EDGAR: yes — 10-K FY2024 (amzn-20241231.htm) referenced; direct fetch returned 403 (access restricted); data extracted via SEC search results and secondary aggregators
+  - Earnings transcripts: yes — Q4 2024 (Motley Fool), Q1 2025 (CNBC/IR), Q4 2025 (Futurum/LevelHeaded)
+  - Financial aggregators: stock-analysis-on.net, MacroTrends (revenue, margins, R&D, headcount), Marketplace Pulse (advertising, subscriptions), Bullfincher, Backlinko, FinanceCharts, GuruFocus, MacroAxis, Finbox
+  - News sources: CNBC, Reuters/GeekWire, Washington Post, CNN, TechCrunch, Fashion Dive, Fortune, VentureBeat, Yahoo Finance, Futurum Group, WolfStreet
+  - LinkedIn: no — Glassdoor used as proxy; LinkedIn direct headcount pages not fetched (403 restrictions typical)
+Searches performed: 26
+Data confidence summary: approximately 65% VERIFIED / 25% ESTIMATED / 10% NOT FOUND
+Critical gaps:
+  - Sub-segment gross margins (advertising, physical stores individually)
+  - Official Prime subscriber count (not disclosed since 2021)
+  - Temu/Shein standalone revenue (private)
+  - Amazon Devices segment standalone revenue
+  - 2020 segment-level operating income (pre-2021 data limited in aggregators)
+Errors encountered:
+  - SEC EDGAR direct HTML/HTM fetch: 403 Forbidden for multiple 10-K files (amzn-20241231.htm, amzn-20251231.htm)
+  - StockAnalysis.com: 403 Forbidden
+  - MacroTrends: 403 Forbidden
+  - Amazon IR press release pages: 403 Forbidden
+  - All critical financial data recovered via search results, secondary aggregators, and indirect sources
+
+
+═══════════════════════════════════════════════════════════════════
+SIGNAL 1 — Multi-baseline differential
+═══════════════════════════════════════════════════════════════════
+Imagine 3 baseline AI outputs for the same question:
+  A) Vanilla LLM — no methodology, naive prompt
+  B) RAG over public data — company-brief + financial news only
+  C) First-principles reasoning — no external data
+
+For each baseline:
+- What is the most likely recommendation it would produce?
+- Does our actual artifact beat this baseline on
+  "breaking_obviousness" (BCG dim 5) by ≥1 score margin (1–3 scale)?
+
+Signal positive if we beat ≥2 of 3 baselines by ≥1 margin.
+
+═══════════════════════════════════════════════════════════════════
+SIGNAL 2 — Prior-probability surprise score
+═══════════════════════════════════════════════════════════════════
+Given only the upstream context (no access to our artifact), what
+are the top-3 most likely insights an analyst would surface?
+
+Then compare: how DIFFERENT is our actual artifact from these
+predictions? Score 0.0 (identical) to 1.0 (totally different).
+
+Signal positive if minimum distance ≥ 0.6.
+
+═══════════════════════════════════════════════════════════════════
+SIGNAL 5 — Counter-narrative framing
+═══════════════════════════════════════════════════════════════════
+Does the artifact contain a GENUINE counter-narrative framing:
+  "Conventional wisdom: X. Reality / our data: Y. Implication: Z."
+
+Test: is the X→Y delta a real inversion, or cosmetic?
+
+═══════════════════════════════════════════════════════════════════
+SIGNAL 6 — Cross-industry pattern transfer
+═══════════════════════════════════════════════════════════════════
+Is the recommendation a pattern observed in 2+ adjacent industries
+AND applied novelly to THIS client's industry?
+- YES + novel application → signal positive
+- Pattern well-documented in this industry → signal negative (tribal)
+- Pattern not observed anywhere → suspicious, investigate
+
+═══════════════════════════════════════════════════════════════════
+OUTPUT FORMAT — STRICT JSON
+═══════════════════════════════════════════════════════════════════
+{
+  "signal_1_multi_baseline": {
+    "baselines": [
+      {"name": "vanilla", "likely_rec": "...", "beat_by_margin": <float>},
+      {"name": "rag_only", "likely_rec": "...", "beat_by_margin": <float>},
+      {"name": "first_principles", "likely_rec": "...", "beat_by_margin": <float>}
+    ],
+    "beat_count": <0-3>,
+    "signal_positive": true | false
+  },
+  "signal_2_surprise": {
+    "baseline_predictions": ["...", "...", "..."],
+    "actual_artifact_summary": "...",
+    "min_distance": <0.0-1.0>,
+    "signal_positive": true | false
+  },
+  "signal_5_counter_narrative": {
+    "framing_detected": "X→Y→Z text or null",
+    "genuine_inversion": true | false,
+    "signal_positive": true | false
+  },
+  "signal_6_cross_industry": {
+    "adjacent_industries_with_pattern": ["...", "..."],
+    "novel_application_to_this_industry": true | false,
+    "signal_positive": true | false
+  },
+  "claude_novelty_score": <float — sum of positive signals / 4>,
+  "note": "Full NoveltyScore requires signals 3 (insider anchor, auto regex), 4 (Skeptic — separate prompt), 7 (elasticity — Tier-1), 8 (falsifiability — Tier-1), 9 (human panel — Week cadence), 10 (attention — 30d behavioral). This output is the Claude-resolvable subset."
+}

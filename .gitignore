@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.tox/
+venv/
+.venv/
+env/
+.env
+.env.local
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Eval runtime (per-user runs — never committed)
+.eval/
+*.eval-cache/
+
+# Secrets — never commit
+*.pem
+*.key
+secrets.json
+credentials.json
+.env*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Node (in case of future tooling)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build artifacts
+*.tar.gz
+*.zip

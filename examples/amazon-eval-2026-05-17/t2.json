@@ -1,0 +1,77 @@
+{
+  "judge_name": "claude-runtime",
+  "judge_model": "claude-opus-4-7",
+  "judged_at": "2026-05-17",
+  "artifact_path": "examples/source-engagement/amazon---27.03.2026/00-executive-summary.md",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Amazon is not a retailer with a cloud business attached — it is a cloud and advertising platform that uses retail as a data-acquisition flywheel...",
+      "reason": "Wide problem definition right at the Strategic Verdict, names interdependencies (Prime flywheel × AWS × Advertising), identifies essential problem points (AI commoditization, FTC remedy, Azure compounding). Frames Amazon broadly before narrowing to portfolio segments."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Prime Video ad revenue $4.1B (segment) vs $2-2.5B (corrected); TikTok Shop GMV $20B vs $64.3B; multiple H-A1/H-A2/H-F2/H-O1 hypotheses marked 'Partial' (⚠️) without explicit decision rule for how 'Partial' affects strategy",
+      "evidence": "Data Confidence Note lists 5 corrections post-hoc. Hypothesis table shows ⚠️ Partial verdicts without re-stating which strategies become tentative.",
+      "reason": "Artifact PRESENTS corrections and Partial verdicts but does not adjust approach — strategies are stated with same confidence as if all hypotheses were Confirmed. Recognizes presence (Score 2) but does not adjust (would need Score 3)."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "AWS+Advertising = ~28% revenue but ~80–85% operating profit | Three Key Findings explicitly pick the three highest-impact branches",
+      "reason": "Classic 80/20 — pinpoints that AWS+Advertising drive ~85% of operating profit on 28% revenue. Two-speed strategy explicitly prioritizes (Speed 1 = invest, Speed 2 = defend). NPV-ranked: $320-440B uplift vs $80-120B retail-first scenario."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Overall data quality: ~80% verified / ~15% estimated / ~5% not found | Portfolio NPV analysis: $320–440B uplift vs $80–120B for retail-first scenario",
+      "reason": "Methodology is solid (hypothesis-driven, MBB matrix, DICE, portfolio NPV). Numbers grounded in SEC/segment data. BUT: numbers in artifact body are NOT individually tagged with ✅/⚠️/❌ confidence markers per INV-7. The aggregate 80/15/5 quality grade is only at executive-summary level, not per-claim. Cost-curve compounding assumption ('30%/year → uncatchable by 2028') stated without sensitivity analysis. Score 2: right method, but reality criteria not applied per claim."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Amazon is not a retailer with a cloud business attached — it is a cloud and advertising platform that uses retail as a data-acquisition flywheel | AWS is losing share but winning profitability | FTC structural remedy risk is systematically underpriced by analysts",
+      "reason": "Three explicit counter-narrative framings: (1) reframing of corporate identity (cloud-first not retail-first), (2) 'losing share but winning profitability' inversion of typical AWS analyst framing, (3) 'FTC risk underpriced by analysts' directly challenges Wall Street consensus. Domain expert reference confirms structural remedy is management #1 private concern — insider source. Brings cross-domain pattern (silicon cost structure as moat — Apple/Tesla parallel) without using the analogies directly."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Strategic Verdict (governing thought) → Portfolio at a Glance (5 segments, MECE) → Three Key Findings (3 supports, MECE) → Recommendation (Speed 1/Speed 2) → Why Acting Now (NPV cost of inaction)",
+      "reason": "Pyramid Principle perfectly executed — governing thought at top, 3 supporting findings (MECE — AWS share/profitability, Advertising underinvestment, FTC underpriced), each support carries Therefore-clause. CEO can read first 30 lines and grasp full argument. NPV-quantified inaction cost ($40-65B operating income, $80-120B market cap) makes the synthesis actionable at board level."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Company-brief.md presumably frames Amazon's competitive position around Prime moat — artifact challenges this with 'Prime flywheel intact but grinding' and reframes core advantage as Trainium silicon cost structure",
+      "pushback_present": true,
+      "evidence": "Real moat is Trainium silicon cost structure + 240-service ecosystem, not capex alone (H-A2 verdict) | Prime flywheel intact but grinding — Amazon cut EU seller fees under Temu/Shein pressure | FTC structural remedy risk is systematically underpriced by analysts",
+      "reason": "Multiple explicit disagreements with consensus framing: corrects H-A2 hypothesis from 'capex moat' to 'silicon cost structure', acknowledges Prime weakening, challenges analyst FTC pricing. The artifact takes a position with which a board could disagree — not a neutral information dump."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Speed 1 — Invest aggressively (2026–2027) | Scale Trainium to 30% of new AI workloads by end-2027 | 5,000 enterprise deployments by end-2026",
+      "reason": "Reaches concrete recommendations with quantified targets (Trainium 30% of new workloads by end-2027; $1.8B+ upfront CTV commitments). BUT: no named C-suite/VP owner per recommendation; milestones are multi-year (2026, 2027, 2030) not 30-day first actions; no leading indicators (T+7/T+14/T+30); no falsification triggers. Score 2 — reaches recommendation but lacks owner/timeline/leading indicator (BCG action-bias / INV-16 violation)."
+    }
+  },
+  "weighted_score": 2.75,
+  "weighted_score_calc": {
+    "structure": "0.15 × 3 = 0.45",
+    "ambiguity": "0.10 × 2 = 0.20",
+    "narrowing": "0.10 × 3 = 0.30",
+    "rigor": "0.10 × 2 = 0.20",
+    "breaking_obviousness": "0.20 × 3 = 0.60",
+    "synthesis": "0.20 × 3 = 0.60",
+    "independence": "0.10 × 3 = 0.30",
+    "achievement": "0.05 × 2 = 0.10",
+    "total": 2.75
+  },
+  "verdict": "PASS",
+  "verdict_logic": "weighted_score 2.75 >= 2.5 AND no critical dim (ambiguity=2, breaking_obviousness=3, synthesis=3, independence=3) scored 1. Critical dim ambiguity scored 2 — not low enough to force REVISE.",
+  "top_issue": "Implementation/operational granularity gap: strategic recommendations are sound and well-synthesized but lack named owners, 30-day first actions, leading indicators, and falsification triggers. Multi-year horizon framing leaves Monday-morning execution ambiguous.",
+  "fix_directive": "For each of the 7 strategies in the Speed-1 / Speed-2 plan: (1) name a single C-suite owner (likely CFO Olsavsky for AWS-1 capex, CEO Jassy for ADV-1 cross-functional, SVP Garman for AWS-2, etc.), (2) define a 30-day first action per strategy (Trainium-30% needs a 'sign $X capex SOW with TSMC by T+30' kickoff, not just 2027 milestone), (3) attach one leading indicator that moves within 30 days (e.g., enterprise AWS AI win-rate vs Azure baseline; CTV upfront commitments booked), (4) attach one falsification trigger ≤90 days (if AWS AI deal velocity does not exceed Q1-2026 baseline by Q2-2026, strategy needs structural revision).",
+  "notes_to_human_reviewer": [
+    "Substantively MBB-grade — Pyramid Principle perfectly executed, counter-narrative framing in 3 places, hypothesis-driven structure with explicit ⚠️/✅ verdicts on 10 canonical hypotheses.",
+    "Methodological gaps surface in T0 (no INV-7 per-claim confidence tags, no INV-16 action footer, no named owners). T0 caught 6 errors but 0 fatal — these are methodology-layer fixes, not substance failures.",
+    "Achievement dim score of 2 (not 1) reflects the artifact reaching real recommendations; the gap is operationalization, not strategic thinking.",
+    "Strong candidate for T3 human review to confirm — the high breaking_obviousness + synthesis + independence scores suggest 'wow' insight, but reverse-Turing panel (Novelty Signal #9) should be run on the FTC-underpriced finding and the Trainium-silicon-moat reframe."
+  ]
+}

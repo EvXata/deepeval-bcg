@@ -1,0 +1,79 @@
+{
+  "artifact_path": "examples/source-engagement/amazon---27.03.2026/00-executive-summary.md",
+  "passed": false,
+  "fatal_failures": 0,
+  "error_failures": 6,
+  "warnings": 1,
+  "checks": [
+    {
+      "name": "min_length",
+      "passed": true,
+      "severity": "error",
+      "detail": "length=8307 (min=300)",
+      "count": 8307
+    },
+    {
+      "name": "forbidden_examples",
+      "passed": true,
+      "severity": "fatal",
+      "detail": "OK",
+      "count": 0
+    },
+    {
+      "name": "banned_jargon",
+      "passed": false,
+      "severity": "error",
+      "detail": "1 hits: capability@2955",
+      "count": 1
+    },
+    {
+      "name": "confidence_tags",
+      "passed": false,
+      "severity": "error",
+      "detail": "tagged 0/59 (0%, need ≥90%)",
+      "count": 0
+    },
+    {
+      "name": "action_footer",
+      "passed": false,
+      "severity": "error",
+      "detail": "missing [ACTION BIAS — ...] block",
+      "count": 0
+    },
+    {
+      "name": "owner_role",
+      "passed": false,
+      "severity": "error",
+      "detail": "no named owner role found (CEO/CRO/VP/Director/etc.)",
+      "count": 0
+    },
+    {
+      "name": "thirty_day_action",
+      "passed": false,
+      "severity": "error",
+      "detail": "no Monday-morning / T+N (≤30) action found",
+      "count": 0
+    },
+    {
+      "name": "no_meta_intro_outro",
+      "passed": true,
+      "severity": "warning",
+      "detail": "OK",
+      "count": 0
+    },
+    {
+      "name": "required_sections",
+      "passed": false,
+      "severity": "error",
+      "detail": "missing: ['So What', 'Hypothesis Status Update']",
+      "count": 0
+    },
+    {
+      "name": "counter_narrative_framing",
+      "passed": false,
+      "severity": "warning",
+      "detail": "no counter-narrative framing (only matters for 'insight' claims)",
+      "count": 0
+    }
+  ]
+}

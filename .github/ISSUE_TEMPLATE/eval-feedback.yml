@@ -1,0 +1,167 @@
+name: "Eval Feedback (from /deepeval-run)"
+description: "Submit structured feedback after running a deepeval-bcg eval. Auto-populated when you use the pre-filled URL emitted by the skill."
+title: "[FEEDBACK] "
+labels: ["eval-feedback"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing eval feedback. This issue feeds the community-stats
+        aggregator that calibrates rubric drift weekly. Filling out the structured
+        fields below is more valuable than free-form prose.
+
+        If you got here from a pre-filled URL emitted by `/deepeval-run`, fields below
+        should already be populated. Edit / confirm and submit.
+
+  - type: input
+    id: artifact_type
+    attributes:
+      label: Artifact type
+      description: "What kind of LLM output did you evaluate?"
+      placeholder: "executive-summary | strategy | analysis | one-pager | other"
+    validations:
+      required: true
+
+  - type: input
+    id: domain
+    attributes:
+      label: Domain / vertical
+      description: "Industry vertical of the evaluated content"
+      placeholder: "consulting | finance | healthcare | retail | tech | other"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: tier2_verdict
+    attributes:
+      label: Tier-2 verdict (Claude judge)
+      description: "From verdict.md → Final"
+      options:
+        - PASS
+        - REVISE
+        - FAIL
+        - INCOMPLETE
+    validations:
+      required: true
+
+  - type: input
+    id: weighted_score
+    attributes:
+      label: Weighted score (BCG rubric)
+      description: "0.0–3.0 float from verdict.md"
+      placeholder: "2.75"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: agreement
+    attributes:
+      label: Do you AGREE with the verdict?
+      description: "Your assessment of the eval's accuracy"
+      options:
+        - "AGREE — verdict was correct"
+        - "PARTIAL — main verdict OK but some dim scores wrong"
+        - "DISAGREE — verdict was wrong"
+        - "MIXED — some dims great, others off"
+    validations:
+      required: true
+
+  - type: textarea
+    id: which_dims_correct
+    attributes:
+      label: Which dimensions did the judge score CORRECTLY?
+      description: "List dimension names where the score matched your reading"
+      placeholder: |
+        - structure: matched my reading
+        - synthesis: agree, partner-grade
+        - breaking_obviousness: yes, counter-narrative caught
+    validations:
+      required: false
+
+  - type: textarea
+    id: which_dims_wrong
+    attributes:
+      label: Which dimensions did the judge score INCORRECTLY?
+      description: "Most valuable feedback — these signal rubric drift"
+      placeholder: |
+        - ambiguity: scored 2, should have been 3 — I think the artifact did adjust approach
+        - achievement: scored 2, should be 1 — no concrete recommendation actually
+    validations:
+      required: false
+
+  - type: dropdown
+    id: skeptic_run
+    attributes:
+      label: Did the Skeptic Agent run on this artifact?
+      options:
+        - "Yes — and it found real issues"
+        - "Yes — but issues were spurious"
+        - "Yes — and it missed obvious sycophancy / ambiguity"
+        - "No — not run on this artifact"
+    validations:
+      required: false
+
+  - type: textarea
+    id: skeptic_notes
+    attributes:
+      label: Skeptic findings — your assessment
+      description: "If Skeptic ran, were the attacks well-targeted?"
+      placeholder: "Attack 1 (ambiguity): caught a real issue — H-O1 downgrade not propagated. Attack 2: spurious. Attack 3: thought-provoking but original recommendation defensible."
+    validations:
+      required: false
+
+  - type: textarea
+    id: novelty_notes
+    attributes:
+      label: Novelty Stack — your assessment
+      description: "If Novelty ran, did it correctly identify the wow / not-wow insight?"
+      placeholder: "Multi-baseline signal correct. Surprise score low — but I actually thought the insight was novel. Counter-narrative caught all 3 framings."
+    validations:
+      required: false
+
+  - type: textarea
+    id: missed_failures
+    attributes:
+      label: Failure modes the eval MISSED
+      description: "Critical — these become candidates for future rubric / signal additions"
+      placeholder: "The artifact had a math error in the ROI calculation that T1 sanity check didn't catch. The forecast lacked falsifiability — should have failed signal 8."
+    validations:
+      required: false
+
+  - type: textarea
+    id: improvements
+    attributes:
+      label: Suggested improvements
+      description: "How would you change the rubric / signals / cadence?"
+      placeholder: "Add a vertical overlay for biotech — clinical trial endpoints need their own falsifiability anchor."
+    validations:
+      required: false
+
+  - type: input
+    id: reviewer_role
+    attributes:
+      label: Your role (optional)
+      description: "Helps weight feedback in aggregator"
+      placeholder: "ex-MBB | data scientist | AI engineer | product manager | researcher | other"
+    validations:
+      required: false
+
+  - type: input
+    id: run_id
+    attributes:
+      label: Run ID (auto-filled)
+      description: "Hash from .eval/runs/<timestamp>/ — leave as-is if pre-filled"
+      placeholder: "2026-05-17T14-22-Z"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirm
+      options:
+        - label: This feedback contains no proprietary client data
+          required: true
+        - label: I agree my feedback (anonymized) may be used for community stats and rubric calibration
+          required: true
