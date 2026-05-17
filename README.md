@@ -1,16 +1,14 @@
 # deepeval-bcg
 
-> **Partner-grade evaluation for LLM agents.** Score AI-generated strategic content against the verbatim BCG rubric used to promote analysts. Adversarial **Skeptic Agent** for sycophancy detection. 10-signal Novelty Stack to separate wow insight from boilerplate. **Claude-native — no API keys, no vendor SDKs.**
+> **Partner-grade evaluation for LLM agents.** Score AI outputs against the verbatim BCG rubric used to promote analysts. Adversarial Skeptic Agent for sycophancy detection. 10-signal Novelty Stack. **Claude-native — no API keys.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Anthropic Skill](https://img.shields.io/badge/Anthropic-Skill-orange)](https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills)
 [![Claude Native](https://img.shields.io/badge/Claude-Native-7C3AED.svg)](https://www.anthropic.com/)
-[![No API Keys](https://img.shields.io/badge/API_Keys-Not_Required-success.svg)](#install)
+[![No API Keys](https://img.shields.io/badge/API_Keys-Not_Required-success.svg)](#install-one-command)
 [![Feedback Loop](https://img.shields.io/badge/Built--in_Agent_Feedback-Loop-ff69b4.svg)](#built-in-feedback-loop)
 
----
-
-## TL;DR
+## Install — one command
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/EvXata/deepeval-bcg/main/install.sh | bash
@@ -19,10 +17,49 @@ curl -fsSL https://raw.githubusercontent.com/EvXata/deepeval-bcg/main/install.sh
 Then in any Claude Code session:
 
 ```
-/deepeval-run path/to/output.md
+/deepeval-run path/to/your-output.md
 ```
 
-Done. You get a structured verdict — PASS / REVISE / FAIL — with BCG-rubric scores, sycophancy diagnosis, novelty assessment, and a fix directive.
+You get back a PASS / REVISE / FAIL verdict, BCG-rubric scores per dimension, a sycophancy diagnosis, novelty assessment, and a concrete fix directive.
+
+No API keys. No vendor SDKs. Works in any Claude Code session.
+
+## Example — real eval on a real engagement
+
+[**→ Open the Amazon strategic-engagement eval verdict ←**](examples/amazon-eval-2026-05-17/verdict.md)
+
+A complete, reproducible eval run on a real strategic deliverable (Amazon executive summary, March 2026). Shows every tier output, every rubric dimension scored, the Skeptic Agent's three attacks, the Novelty Stack signals, and the final fix directive.
+
+The bundled example artifacts:
+
+| File | What it contains |
+|---|---|
+| [`verdict.md`](examples/amazon-eval-2026-05-17/verdict.md) | Aggregated final verdict — **start here** |
+| [`tier0.json`](examples/amazon-eval-2026-05-17/tier0.json) | Structural checks (deterministic regex) |
+| [`tier1.json`](examples/amazon-eval-2026-05-17/tier1.json) | Heuristic checks (embeddings, math sanity) |
+| [`t2.json`](examples/amazon-eval-2026-05-17/t2.json) | Claude's 8-dim BCG-rubric scoring |
+| [`skeptic.json`](examples/amazon-eval-2026-05-17/skeptic.json) | Three adversarial attacks |
+| [`novelty.json`](examples/amazon-eval-2026-05-17/novelty.json) | 10-signal Novelty Stack |
+| [`feedback-link.md`](examples/amazon-eval-2026-05-17/feedback-link.md) | Pre-filled GitHub feedback URL |
+
+Reproduce it yourself: `/deepeval-amazon` after install.
+
+## How deepeval-bcg differs from analogs — TL;DR
+
+| | **deepeval-bcg** | Ragas | confident-ai DeepEval | Prometheus 2 | G-Eval | LangSmith |
+|---|---|---|---|---|---|---|
+| Sycophancy detection | ✅ Skeptic Agent | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Silent-ambiguity detection | ✅ Skeptic Agent | ❌ | ❌ | ❌ | ❌ | ❌ |
+| BCG / MBB analyst rubric | ✅ verbatim | ❌ | partial (custom) | partial | ❌ | ❌ |
+| Counter-narrative framing check | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Novelty (vs RAG boilerplate) | ✅ 10 signals | ❌ | ❌ | ❌ | ❌ | partial |
+| Built-in feedback loop | ✅ GitHub-native | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Requires API keys | **None** | provider | provider | self-host | provider | provider |
+| Anthropic skill format | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| One-command install | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Cadence enforced (D/W/30d) | ✅ | n/a | n/a | n/a | n/a | n/a |
+
+[**→ Full comparison with line-by-line analysis ←**](docs/comparison.md)
 
 ---
 
@@ -181,20 +218,9 @@ Submit feedback manually any time: [Open feedback issue →](https://github.com/
 
 ---
 
-## What makes this different
+## Detailed comparison
 
-| | **deepeval-bcg** | Ragas | confident-ai DeepEval | Prometheus | G-Eval | LangSmith |
-|---|---|---|---|---|---|---|
-| Sycophancy detection | ✅ (Skeptic Agent) | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Silent-ambiguity detection | ✅ (Skeptic Agent) | ❌ | ❌ | ❌ | ❌ | ❌ |
-| BCG rubric (analyst-grade) | ✅ verbatim | ❌ | partial (custom) | partial | ❌ | ❌ |
-| Counter-narrative framing check | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Novelty (vs boilerplate) | ✅ 10 signals | ❌ | ❌ | ❌ | ❌ | partial |
-| Built-in feedback loop | ✅ GitHub-native | ❌ | ❌ | ❌ | ❌ | ❌ |
-| API keys required | **None** | provider | provider | provider | provider | provider |
-| Anthropic skill format | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| One-command install | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Cadence enforced | ≤30d | n/a | n/a | n/a | n/a | n/a |
+See [docs/comparison.md](docs/comparison.md) for line-by-line analysis vs Ragas, confident-ai DeepEval, Prometheus 2, G-Eval, LangSmith, MT-Bench, OpenAI Evals, Harvey LAB, and Hebbia FinBench. Short table is in the TL;DR section at the top.
 
 ---
 
