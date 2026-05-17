@@ -7,10 +7,10 @@ description: >
   10-signal novelty stack, adversarial Skeptic Agent for sycophancy and
   ambiguity probes. Day/Week/30-day cadence only — no 90/180/365-day
   metrics. Plug into any Claude Code project; no API keys required.
-  Use when: /deepeval-init, /deepeval-run <artifact>, /deepeval-gate
+  Use when: /deepeval-run <artifact>, /deepeval-gate
   <gate-id> <engagement>, /deepeval-amazon, /deepeval-novelty <artifact>,
   /deepeval-skeptic <artifact>, /deepeval-30d <engagement>,
-  /deepeval-feedback <run-dir>, /deepeval-calibrate, /deepeval-regress.
+  /deepeval-feedback <run-dir>.
 argument-hint: <command> [artifact-or-engagement-path]
 disable-model-invocation: false
 ---

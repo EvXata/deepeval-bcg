@@ -123,11 +123,15 @@ echo "  $(green "✓") Installed to: $SKILL_DIR"
 if command -v python3 >/dev/null && command -v pip3 >/dev/null; then
     REQ="$SKILL_DIR/scripts/requirements.txt"
     if [[ -f "$REQ" ]]; then
-        echo "  $(blue "→") Installing Python deps from $(basename "$REQ")..."
+        echo "  $(blue "→") Installing base Python deps from $(basename "$REQ")..."
         # quiet, non-failing — we want the install to succeed even if deps fail
         pip3 install -q -r "$REQ" --user 2>&1 | tail -5 || \
             echo "  $(yellow "warning: pip install failed. Tier-0 still works (stdlib only).")"
-        echo "  $(green "✓") Python deps attempted"
+        echo "  $(green "✓") Base Python deps attempted"
+        echo "  $(blue "ℹ") Optional embedding deps (sentence-transformers, spacy) skipped."
+        echo "     They build native wheels and can take minutes. To enable real"
+        echo "     semantic faithfulness in Tier-1, run later:"
+        echo "       $(blue "  pip3 install -r $SKILL_DIR/scripts/requirements-embeddings.txt --user")"
     fi
 fi
 

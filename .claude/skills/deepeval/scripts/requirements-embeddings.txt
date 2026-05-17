@@ -1,0 +1,12 @@
+# Optional embedding-based faithfulness for Tier-1.
+#
+# These deps build native wheels and can take several minutes to install.
+# The skill works without them — Tier-1 falls back to a hash-stub that
+# produces a deterministic but non-semantic similarity score.
+#
+# Install only if you need real semantic faithfulness scoring:
+#
+#     pip install -r requirements-embeddings.txt
+
+sentence-transformers>=2.7
+spacy>=3.7

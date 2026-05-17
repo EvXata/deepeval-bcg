@@ -1,18 +1,19 @@
-# Tier-0 (regex / schema) — stdlib only, no deps required
+# Base requirements — fast install, used by Tier-0 / Tier-1 fallback paths.
+#
+# Tier-0 (regex / schema)  — stdlib only, nothing needed.
+# Tier-1 heuristics        — pyyaml for config parsing; embeddings fall back
+#                            to a deterministic hash-stub if optional deps
+#                            below are not installed.
 
-# Tier-1 heuristics — pyyaml for config parsing
 pyyaml>=6.0
 
-# Optional for Tier-1 — without these, embed() uses hash-stub fallback
-# (regex still works for entity_density)
-sentence-transformers>=2.7
-spacy>=3.7
-
-# Tier-2 (LLM judge) — NO SDK REQUIRED.
-# Claude is the runtime judge — invoked in-session.
-# The skill works in any Claude Code session without API keys.
-
-# Optional for outcome-30d harvester (only if you wire scrapers)
-# yfinance>=0.2
-# beautifulsoup4>=4.12
-# requests>=2.31
+# Tier-2 (Claude judge) is run in-session — no SDK / API key required.
+#
+# Embedding-based faithfulness (sentence-transformers, spacy) is OPTIONAL.
+# Without it, Tier-1 uses a hash-stub fallback that still produces a number
+# but is not semantic. To enable real embeddings:
+#
+#     pip install -r requirements-embeddings.txt
+#
+# These deps build native wheels (slow, large) and are intentionally not in
+# the default install path so the one-line installer stays fast.
