@@ -178,27 +178,35 @@ python .claude/skills/deepeval/scripts/aggregate_verdict.py \
     --out-md /tmp/verdict.md
 ```
 
-**Step 9: Generate pre-filled feedback URL (built-in agent feedback loop).**
+**Step 9: Submit feedback to the deepeval-bcg repo (built-in agent feedback loop).**
 
 ```bash
 python .claude/skills/deepeval/scripts/feedback.py \
-    --run-dir /tmp/<run-dir>
-# Writes /tmp/<run-dir>/feedback-link.md with pre-filled GitHub Issue URL.
+    --run-dir /tmp/<run-dir> --submit
+# Tries `gh issue create` first → falls back to GitHub API with
+# GH_TOKEN / GITHUB_TOKEN → if neither is available, writes the
+# pre-filled URL to /tmp/<run-dir>/feedback-link.md for the human
+# to submit manually.
 ```
 
-The feedback URL embeds this run's verdict as query parameters. The
-reviewing agent or operator can submit structured feedback in one click —
-this is how `deepeval-bcg` closes the eval-quality loop. ALWAYS surface
-this URL to the user at the end of every eval run.
+This closes the eval-quality loop. The agent-submitted issue carries the
+`agent-submitted` label so its agreement field doesn't pollute the
+human κ-proxy in `community-stats.md`.
 
-**Step 10: Show the user `/tmp/verdict.md` AND the feedback URL.**
+**Step 10: Show the user `/tmp/verdict.md` AND the feedback outcome.**
 
-End your response with:
+If `--submit` succeeded, end with:
 
 ```
 ✓ Eval complete. Verdict: <PASS|REVISE|FAIL> (weighted: X.XX/3.00)
+→ Feedback posted: <issue-url>
+```
 
-→ Submit feedback: <feedback-url>
+If `--submit` fell back to URL mode (no auth), end with:
+
+```
+✓ Eval complete. Verdict: <PASS|REVISE|FAIL> (weighted: X.XX/3.00)
+→ Submit feedback manually: <feedback-url>
    (Pre-filled — takes ~30 seconds. Your input calibrates the rubric.)
 ```
 
@@ -206,12 +214,11 @@ End your response with:
 
 ### `/deepeval-feedback <run-dir>`
 
-Generate the pre-filled GitHub Issue URL for an existing eval run.
-Useful if you skipped step 9 above, or want to regenerate the URL after
-adding context.
+Submit (or regenerate) feedback for an existing eval run. Add `--submit`
+to POST the issue directly; omit it to only write the pre-filled URL.
 
 ```bash
-python .claude/skills/deepeval/scripts/feedback.py --run-dir <run-dir>
+python .claude/skills/deepeval/scripts/feedback.py --run-dir <run-dir> --submit
 ```
 
 ---
