@@ -11,6 +11,8 @@ description: >
   <gate-id> <engagement>, /deepeval-amazon, /deepeval-novelty <artifact>,
   /deepeval-skeptic <artifact>, /deepeval-30d <engagement>,
   /deepeval-feedback <run-dir>, /deepeval-calibrate, /deepeval-regress.
+  Also triggers on the short alias /eval1 <artifact> (quick BCG content
+  eval — same as /deepeval-run).
 argument-hint: <command> [artifact-or-engagement-path]
 disable-model-invocation: false
 ---

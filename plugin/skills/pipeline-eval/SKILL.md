@@ -1,6 +1,6 @@
 ---
 name: pipeline-eval
-description: System-level evaluation framework for multi-stage LLM pipelines. Scores the pipeline *as a whole* across 8 dimensions — input quality, output quality, prompt design, input-coverage %, sequence optimality, parallelization, fact-grounding, and self-improvement feedback. Complements `deepeval` (which scores single content artifacts) by scoring the pipeline architecture itself. Trigger when user types `/pipeeval-*` commands or asks to "evaluate the pipeline", "audit the agent system", "find bottlenecks", "check input/output coverage", or works with pipeline.json / n8n workflows / multi-agent orchestrations. Use proactively after `/deepeval-run` if the user wants system-level (not artifact-level) findings.
+description: System-level evaluation framework for multi-stage LLM pipelines. Scores the pipeline *as a whole* across 8 dimensions — input quality, output quality, prompt design, input-coverage %, sequence optimality, parallelization, fact-grounding, and self-improvement feedback. Complements `deepeval` (which scores single content artifacts) by scoring the pipeline architecture itself. Trigger when user types `/pipeeval-*` commands or asks to "evaluate the pipeline", "audit the agent system", "find bottlenecks", "check input/output coverage", or works with pipeline.json / n8n workflows / multi-agent orchestrations. Use proactively after `/deepeval-run` if the user wants system-level (not artifact-level) findings. Also triggers on the short aliases /eval2 <prompt-or-pipeline> (prompt-design audit, same as /pipeeval-prompt) and /eval3 <pipeline.json> (full end-to-end pipeline eval, same as /pipeeval-full).
 ---
 
 # pipeline-eval — System-level evaluation for LLM pipelines
@@ -33,6 +33,18 @@ Use `deepeval` (not this) when:
 | 8. Self-Improvement | `/pipeeval-learn <feedback>` | Feeds outcomes back into the pipeline — A/B framework, drift detection. |
 
 End-to-end run: `/pipeeval-full <pipeline.json>` — runs all 8 in dependency order.
+
+## Short aliases (eval1 / eval2 / eval3)
+
+Three short shortcut commands give a 3-tier eval ladder — pick the one matching how much you want to investigate:
+
+| Alias | Maps to | Scope | Cost |
+|---|---|---|---|
+| `/eval1 <artifact>` | `deepeval` skill's `/deepeval-run` | **Quick.** Single artifact, BCG 8-dim Tier-2 verdict. | ~1 LLM call |
+| `/eval2 <prompt-or-pipeline>` | `/pipeeval-prompt` (Mode 3) | **Medium.** Prompt-design audit — score one or many prompts against BCG rubric in `prompt_design_quality` mode. Parallel-first for >5 prompts. | ~1 LLM call per prompt |
+| `/eval3 <pipeline.json>` | `/pipeeval-full` (all 8 modes) | **Full.** End-to-end pipeline audit — parse → DAG → per-stage input/output/prompt/coverage/facts → self-improvement rollup. | Many parallel agents |
+
+`/eval1` is owned by the `deepeval` skill; `/eval2` and `/eval3` are owned here. The aliases are stable shortcuts — the underlying long-form commands (`/deepeval-run`, `/pipeeval-prompt`, `/pipeeval-full`) remain canonical.
 
 ## Architectural rules (inherited from deepeval)
 
