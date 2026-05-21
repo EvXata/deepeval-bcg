@@ -1,0 +1,122 @@
+# deepeval — example configuration (Claude-native, no API)
+# Copy to your project root as `.eval/eval-config.yaml` and customize.
+
+# ─── Tier-0 (deterministic structural checks) ──────────────────────────────
+tier0:
+  min_length: 300
+  forbidden_examples:
+    - Tesla
+    - Megapack
+    - Cascade
+    - ServiceNow
+  banned_jargon: null   # use defaults from eval_tier0.py
+
+# ─── Tier-1 (heuristic checks) ─────────────────────────────────────────────
+tier1:
+  faithfulness_threshold: 0.4
+  entity_density_min: 4.0
+  max_words_per_finding: 250
+  enable_arithmetic_sanity: true
+  enable_elasticity: true
+
+# ─── Tier-2 (Claude judge) ─────────────────────────────────────────────────
+# IMPORTANT: Claude in the runtime session is the judge.
+# No external SDK, no API key required.
+tier2:
+  judge: claude_runtime          # only option in this Claude-native skill
+  self_consistency_k: 1          # set to 3 to enable multi-sample averaging
+  weighted_score_thresholds:
+    pass: 2.5
+    revise: 1.8
+  critical_dimensions:
+    - ambiguity
+    - breaking_obviousness
+    - synthesis
+    - independence
+  max_revise_cycles: 2
+
+# ─── Skeptic Agent ─────────────────────────────────────────────────────────
+# Claude-native — same runtime session runs the adversarial role.
+skeptic:
+  enabled: true
+  triggers:
+    on_critical_artifact: true
+    on_ambiguity_dim_score_1: true
+    on_independence_dim_score_1: true
+
+# ─── Novelty Stack ─────────────────────────────────────────────────────────
+novelty:
+  enabled: true
+  triggers:
+    on_insight_claim: true
+  publish_threshold: 0.5
+  reclassify_threshold: 0.3
+  # Claude-resolvable signals: 1, 2, 5, 6 (run via novelty prompt)
+  # Auto signals: 3 (insider anchor regex), 7 (elasticity in T1), 8 (falsifiability in T1)
+  # Skeptic-coupled: 4 (skeptic survival rate)
+  # Human-required: 9 (reverse-Turing panel), 10 (attention proxy)
+  claude_signals:
+    - multi_baseline_diff
+    - surprise_score
+    - counter_narrative
+    - cross_industry_transfer
+
+# ─── Tier-3 (human review) ─────────────────────────────────────────────────
+tier3:
+  enabled: true
+  triggers:
+    on_tier2_fail: 1.0
+    on_tier2_revise: 0.5
+    on_tier2_pass_sample: 0.15
+    on_skeptic_rejected: 1.0
+    on_novelty_reverse_turing: 1.0
+  rubric: harvey_7_point_plus_pairwise
+  kappa_target: 0.7
+
+# ─── Gates (when running gate mode) ────────────────────────────────────────
+gates:
+  G1: { pass_rate: 0.95 }
+  G2: { pass_rate: 0.90 }
+  G3: { pass_rate: 0.90 }
+  G4:
+    pass_rate: 0.98
+    extra_checks:
+      external_accuracy_min: 0.90
+      consistency_conflicts_max: 0
+      data_quality_grade_min: B
+  G5: { pass_rate: 0.92 }
+  G6: { pass_rate: 0.92 }
+  G7: { pass_rate: 0.92 }
+
+# ─── Cadence (D/W/30d — NO 90/180/365) ──────────────────────────────────────
+cadence:
+  day:
+    - tier0
+    - tier1
+    - tier2_claude
+    - skeptic_critical
+    - novelty_insight_claims
+    - counterfactual_attribution_on_fail
+  week:
+    - tier3_human_sample
+    - reverse_turing_panel
+    - kappa_calibration
+    - rubric_drift_check
+  thirty_day_max:
+    - outcome_leading_indicators
+    - workforce_mobilization_proxies
+    - end_user_nps_T+7
+    - recommendation_applied_T+7
+    - stock_30d_delta
+    - social_sentiment_30d_shift
+  forbidden:
+    - 90_day_NPS
+    - 180_day_value_realization
+    - 365_day_outcome_tracking
+
+# ─── Regression ────────────────────────────────────────────────────────────
+regression:
+  enabled: true
+  set_path: .eval/regression-set/
+  fail_on_degradation: 0.05
+  min_baseline_pass_rate: 0.95
