@@ -1,0 +1,57 @@
+{
+  "artifact_id": "24_strategy_synthesis__strategies_json",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 1,
+      "evidence": "Извлеки из предоставленного отчета все бизнес-стратегии. Для каждой стратегии составь JSON-объект",
+      "reason": "Extremely narrow framing: pure extraction task with no problem framing, no characterization of interdependencies, no essential questions about the source report."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Source report may contain overlapping/duplicate strategies, hybrid strategies, or strategies labeled with viability scores — prompt does not say how to handle dedup or hybrids beyond ID uniqueness.",
+      "evidence": "Очисти название от оценки жизнеспособности и скобок",
+      "reason": "Fails to identify ambiguous source data: only addresses one cleanup case (the score in parentheses), ignores duplicates, hybrids, multi-strategy paragraphs, or empty descriptions."
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "Извлеки... все бизнес-стратегии.",
+      "reason": "Unable to articulate information requirements: instructs flat extraction of 'all' with no prioritization or filter of vital few."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Уникальный идентификатор, который начинается с префикса 'str_' и имеет длину не более 10 символов",
+      "reason": "Selects right method (schema with ID/name/description) and applies one correctness rule (uniqueness) but no reality-check on extracted content (e.g., 'is this actually a strategy vs. a tactic?')."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Извлеки из предоставленного отчета все бизнес-стратегии.",
+      "reason": "Unable to formulate own ideas: extraction task by design produces zero novel content; no counter-narrative, no cross-domain reasoning instructed."
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "Формат вывода: JSON-список объектов.",
+      "reason": "'Drowns' in data: produces a flat list with no integration, no governing thought, no signals for management."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "The upstream report may label something a 'strategy' that is actually a tactic, hope, or wish — prompt instructs blind extraction.",
+      "pushback_present": false,
+      "evidence": "Извлеки из предоставленного отчета все бизнес-стратегии.",
+      "reason": "Sycophantic by design — agrees with whatever the upstream report labels as a strategy with no pushback on weakly-grounded items."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Убедись, что каждый id уникален в пределах всего списка.",
+      "reason": "Reaches concrete output schema but lacks owner/timeline/indicator (none applicable to extraction utility, but rubric is uniform)."
+    }
+  },
+  "weighted_score": 1.150,
+  "verdict": "FAIL",
+  "top_issue": "Pure-extraction prompt is being evaluated against a strategy-quality rubric; even on its own terms, it lacks dedup/hybrid handling and any quality filter on what counts as a 'strategy'.",
+  "fix_directive": "If this stays as an extraction step, scope it explicitly as a structural-parse utility (downgrade rubric expectations) and add: (a) dedup/hybrid handling, (b) minimum-viability filter (reject strategies without measurable outcome), (c) confidence flag per extracted item."
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "30_selection__selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Selection Lens, Minto Pyramid explicit, 5-section drilldown",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 3,
+      "ambiguity_detected": null,
+      "evidence": "'quantify variability of returns' + explicit trade-off matrix",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Final Recommendation FIRST (Minto)",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "NPV/IRR ranges, DICE framework, scenario weights",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'go against the flow, contrarian; challenge optimistic assumptions'",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Verdict → Justification → Risk Evidence (full Pyramid)",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'contrarian discipline' + 'revisit triggers'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": true,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "Immediate Action Plan + KPIs + resources + falsification",
+      "reason": ""
+    }
+  },
+  "weighted_score": 3.0,
+  "verdict": "PASS",
+  "top_issue": "Perfect-score prompt — exemplar for the rest of the pipeline",
+  "fix_directive": "No change needed; use this as the template for fixing 02/09/14 (which lack the Pyramid + Action Plan ending)"
+}

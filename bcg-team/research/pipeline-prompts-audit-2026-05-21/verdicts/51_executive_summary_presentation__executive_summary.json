@@ -1,0 +1,57 @@
+{
+  "artifact_id": "51_executive_summary_presentation__executive_summary",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "SCQA Pyramid: Situation → Complication → Question → Answer → Args → Implications",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "implicit: 'do NOT invent numbers'",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "1-2 slides forces narrowing",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "'all data must come from input — do NOT invent'",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "SCQA framing is mild counter-narrative",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Full BCG Pyramid Principle",
+      "reason": ""
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "anti-fabrication is mild pushback",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Implications & Next Steps explicit",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.5,
+  "verdict": "REVISE",
+  "top_issue": "Strongest 'final-summary' prompt — full Pyramid + anti-fabrication rule",
+  "fix_directive": "Add explicit 'falsification trigger' to Next Steps (what fact would invalidate the recommendation in 30 days)"
+}

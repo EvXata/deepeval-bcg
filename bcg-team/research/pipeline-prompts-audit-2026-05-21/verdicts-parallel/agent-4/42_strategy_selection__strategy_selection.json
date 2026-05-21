@@ -1,0 +1,57 @@
+{
+  "artifact_id": "42_strategy_selection__strategy_selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "3 sections: Portfolio Selection Matrix, Financial simulations top-2, Minto Pyramid recommendation",
+      "reason": "Wide problem definition with interdependencies. Precise problem points (Must/Should/Could/Won't). Clearly poses essential questions."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "No directive to handle ambiguity in attractiveness scoring or strategy boundaries",
+      "reason": "Fails to identify ambiguous source data — 1-10 scoring rubric provides no ambiguity-flagging mechanism."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Выбрать 1-2 лучшие стратегии... Must Do → немедленный приоритет",
+      "reason": "Selects the most important branches (top-2 of N strategies). Justifies via 2-axis matrix. Pros/cons via quadrants."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "3 сценарных симуляции: Оптимистичный / Базовый / Пессимистичный + Допущения: 2-3 ключевых допущения",
+      "reason": "Right method (scenario simulation with explicit assumptions). Applies reality criteria via Risk×Probability×Impact table."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Minto Pyramid + Attack Plan — структурно сильно, но нет требования к counter-narrative",
+      "reason": "Generates ideas only when asked. No explicit 'conventional wisdom X / reality Y' framing required."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Структурируй рекомендацию по принципу Minto Pyramid (вывод → аргументы → детали)",
+      "reason": "Pyramid Principle explicit: governing thought → 3 arguments → details. Clear signals for management."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "No directive to challenge upstream strategy generation if all options are weak",
+      "reason": "Sycophantic — assumes input strategies are all worth scoring; no provision to reject the whole set."
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": true,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Attack Plan — первые 90 дней: Действие 1: что, кто, срок",
+      "reason": "Reaches concrete recommendation with owner ('кто') + timeline ('срок') — but 90-day window is too long; no 30-day milestone or leading indicator."
+    }
+  },
+  "weighted_score": 2.400,
+  "verdict": "REVISE",
+  "top_issue": "Strong rigor and synthesis but no ambiguity handling, no pushback on weak input strategy set, and 90-day Attack Plan exceeds 30-day cadence rule",
+  "fix_directive": "Add: (a) 'flag ambiguity in attractiveness/feasibility scoring before assigning quadrants'; (b) 'if all strategies score Could/Won't, recommend re-generation rather than picking least-bad'; (c) require counter-narrative in Minto governing thought; (d) replace 90-day Attack Plan with 30-day first milestones + leading indicator per action."
+}

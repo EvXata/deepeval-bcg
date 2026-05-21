@@ -1,0 +1,57 @@
+{
+  "artifact_id": "05_market_map__segment_definition",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Execution protocol with Initial Scan → Revenue Validation → Merge & Purge",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "'Pure Play 70% threshold' = explicit rule for resolving boundary ambiguity",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "'1 winning bet' + Target/Core/Adjacent priority",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "70% Pure-Player revenue test as falsification criterion = strong rigor",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'merge segments that don't have pure players' = paradoxical/counter-narrative",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Part 1 (winning bet) → Part 2 (deep dive) → Part 3 (landscape): full Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "70% rule forces the analyst to override its own initial draft of 15 niches",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "'Probability of Client Win %' + 'Disruptive Scenario' but no 30-day owner",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.85,
+  "verdict": "PASS",
+  "top_issue": "Strongest segmentation prompt in the pipeline — minor gap is concrete owner/timeline at the end",
+  "fix_directive": "Add a final 'Right-to-Win 30-day pilot' block: owner, budget, leading indicator that confirms/disconfirms the bet within 30 days"
+}

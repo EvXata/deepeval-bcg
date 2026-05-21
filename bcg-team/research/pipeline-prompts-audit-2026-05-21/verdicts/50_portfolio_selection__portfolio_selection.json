@@ -1,0 +1,57 @@
+{
+  "artifact_id": "50_portfolio_selection__portfolio_selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Stars/Cash Cows/Question Marks/Dogs + Synergies + Allocation",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "BCG matrix quadrants narrows",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Revenue/Margin/CAPEX/FTE columns",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Dogs exit recommendation = mild contrarian",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Strategic Priorities structured",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Timeline + barriers",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.4,
+  "verdict": "REVISE",
+  "top_issue": "Strong portfolio synthesis; matches 30's quality except for ambiguity/independence",
+  "fix_directive": "Add: 'one segment we should keep DESPITE its Dog classification, and why' (forces nuanced thinking)"
+}

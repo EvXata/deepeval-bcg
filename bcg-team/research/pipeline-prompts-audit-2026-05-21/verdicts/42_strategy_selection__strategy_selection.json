@@ -1,0 +1,57 @@
+{
+  "artifact_id": "42_strategy_selection__strategy_selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Must/Should/Could/Won't matrix + 3 scenarios + Minto",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Must-Do narrows",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Revenue/EBITDA/ROIC/Payback simulation",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "no contrarian — uses standard prioritization",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Minto Pyramid explicit",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": true,
+      "has_30day_action": true,
+      "has_leading_indicator": false,
+      "evidence": "90-day Attack Plan + KPIs",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.2,
+  "verdict": "REVISE",
+  "top_issue": "Strong selection mini-template; weakness is no contrarian framing (vs the much stronger 30_selection)",
+  "fix_directive": "Borrow from 30: add 'challenge optimistic assumptions' + 'revisit triggers'"
+}

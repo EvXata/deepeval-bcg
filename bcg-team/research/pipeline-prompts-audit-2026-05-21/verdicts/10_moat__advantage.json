@@ -1,0 +1,57 @@
+{
+  "artifact_id": "10_moat__advantage",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Advantage Lens: Cost vs Value, Capabilities, Sustainability, Refined Segmentation",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "'challenge assumptions, find profitability anomalies'",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Table stakes vs winning + leader/laggard gap sizing",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "scale curve / conjoint / capability audit explicit; clear method",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'reinvent winning position' + 'change rules of the game'",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "4-section output for senior",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'challenge conventional wisdom, contrarian'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "'strategic implications' but no concrete 30-day owner",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.8,
+  "verdict": "PASS",
+  "top_issue": "Excellent Advantage Lens — gap is operational handoff",
+  "fix_directive": "Add: 3 hypotheses to falsify within 30 days, each with leading indicator"
+}

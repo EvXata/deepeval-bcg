@@ -1,0 +1,57 @@
+{
+  "artifact_id": "25_bu_strategy__description",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Ключевые направляющие вопросы (Явно ответьте на каждый): В каком именно бизнес-сегменте конкурирует БЕ? Каковы связанные или смежные сегменты? Где находится неосвоенное «белое пространство»?",
+      "reason": "Wide problem definition with general characterization of interdependencies (BU + segment + adjacent + white space + competitive landscape + perception gaps). Precise definition of essential problem points. Actively asks 8 essential questions before structuring."
+    },
+    "ambiguity": {
+      "score": 3,
+      "ambiguity_detected": "Client-stated segment boundaries may be wrong; competitor perceptions may differ from reality; data sources may be incomplete",
+      "evidence": "Опирайтесь на гипотезы: Начните с первоначальных определений сегмента и предположений об эффективности БЕ, затем строго тестируйте и уточняйте их. / Проверка реальностью (Reality check): Выделите разрывы, заблуждения или «слепые зоны»",
+      "reason": "Fully recognizes ambiguous source data and adjusts approach. Explicit hypothesis-driven workflow that surfaces and tests assumptions; Reality-Check section is dedicated to flagging perception-vs-reality gaps; if-uncertain instruction mandates web search verification."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Бросайте вызов условностям: Ставьте под сомнение заявленные клиентом границы сегмента и определения конкурентов; исследуйте нестандартных конкурентов (например, игроков цепочки поставок, заменители).",
+      "reason": "Selects the most important branches — explicit prioritization of segment boundaries that matter most, white-space identification, and non-standard competitor inclusion. Articulates pros/cons of methods via 'Applied Tools' specification per section (DuPont, P/E, attractiveness matrix, etc.)."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Примененные инструменты: Жизненный цикл отрасли, анализ доходности отрасли, анализ Дюпона, коэффициенты P/E, матрица привлекательности рынка, дисперсия роста. / Анализ Пяти сил",
+      "reason": "Familiar with pros/cons of different methodologies (Five Forces, DuPont, P/E, life-cycle, value-chain mapping). Selects effective method with right detail level. Applies reality criteria — Reality Check section + 'never fabricate, always verify via search' rule + mandatory source citation."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Вызов общепринятому мнению клиента: Подтвердите или переопределите предположения о сегменте. / «Белые пятна» (White space): Неосвоенные или возникающие области / Выявляйте аномалии: Подсвечивайте неожиданные тренды прибыльности/доли и выдвигайте гипотезы о коренных причинах.",
+      "reason": "Articulates non-obvious, sometimes paradoxical recommendations — explicit instructions to challenge conventional wisdom, identify white-space anomalies, surface hidden patterns, and include non-standard competitors (suppliers, retailers, even customers as competitors). Counter-narrative framing built in."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Восприятие клиента и конкурентов против Реальности / Инсайты и последствия: Как разрывы в восприятии создают риски или возможности? / Связь с будущим: Отмечайте инсайты, которые будут использоваться в Линзах «Преимущество» и «Будущее».",
+      "reason": "Fully integrates all available information (financials, org structure, competitor data, public reports) for essential conclusions. Transforms source data into management answers via Reality-Check synthesis and forward-link to subsequent lenses. Clear signals: where to play, how the game is shaped."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Client-stated segment boundaries; client management's view of competitors and economics",
+      "pushback_present": true,
+      "evidence": "Вызов общепринятому мнению клиента: Подтвердите или переопределите предположения о сегменте. / поставляя сомнению предположения / Бросайте вызов условностям",
+      "reason": "Pushes back on incorrect premises in input — entire prompt is anti-sycophancy: challenge client's segment definition, challenge competitor definitions, reality-check management's view. Persists despite pressure. Web-search verification mandate prevents fabrication."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Предоставьте всесторонний, провокационный отчет, который заложит железобетонный фундамент для последующих линз",
+      "reason": "Reaches concrete recommendation (rigorous Description Lens output) and is action-relevant (enables subsequent lenses). But lacks named owner, no 30-day next-step, no leading indicator or falsification trigger — analytical foundation rather than execution-ready."
+    }
+  },
+  "weighted_score": 2.950,
+  "verdict": "PASS",
+  "top_issue": null,
+  "fix_directive": "Add a closing 'Decision Triggers' subsection requiring (a) the 1-2 most important insights with named role-owner who should act, (b) a 30-day verification action (e.g., 'CSO commissions competitor-perception survey by [date]'), and (c) a leading indicator to monitor — lifting Achievement from 2 to 3."
+}

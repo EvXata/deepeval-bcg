@@ -1,0 +1,57 @@
+{
+  "artifact_id": "47_presentation_segment__section_evolution_analyses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "КАЖДЫЙ Evolution-слайд ОБЯЗАТЕЛЬНО содержит 4 секции: История, Сейчас, Прогноз, Insights",
+      "reason": "Adequately defines the essence of the problem (segment evolution + growth + analyses) via fixed sections, but does not actively ask essential questions before structuring — it imposes a template rather than framing the problem broadly."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "No instruction to handle ambiguous or missing upstream data; template assumes all cells will be fillable",
+      "evidence": "ВАЖНО: Все данные конкретные. Не используй общие фразы — только факты и цифры из анализа.",
+      "reason": "Fails to identify how to handle ambiguous source data — the template demands concrete numbers but gives no protocol when upstream data is uncertain, conflicting, or missing."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Цель — минимум 1-2 дополнительных слайда, раскрывающих: Детализацию конкурентного ландшафта...",
+      "reason": "Identifies a range of options for analysis (Description, Moat, Growth Hotspots, Customer Needs) but does not select most important branches — distributes attention flatly across every analysis category."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "| Параметр | TAM | CAGR | EBIT Margin | LTV/CAC | Time-to-Insight |",
+      "reason": "Selects right metrics for each analysis type, but no reality-criteria check instruction (e.g., 'do these numbers pass a sanity test?')."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Insights: 1. Инсайт о структурном сдвиге 2. Инсайт об окне возможностей 3. Инсайт о рисках/угрозах",
+      "reason": "Unable to formulate own ideas — template requests generic 'insight' placeholders without counter-narrative scaffolding. No 'conventional wisdom X / reality Y / implication Z' framing required."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Title: утверждение-вывод (НЕ описание темы!)",
+      "reason": "Uses some information for obvious solutions — action titles force conclusion-style headers, but no Pyramid Principle governing thought across the section; slides operate as independent table fills."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Upstream segment-analysis may contain weakly-grounded forecasts (3-year prognosis) that template absorbs uncritically",
+      "pushback_present": false,
+      "evidence": "Прогноз: куда движется через 3 года",
+      "reason": "Sycophantic — no instruction to challenge upstream forecasts or flag weakly-grounded claims. Template absorbs whatever input is supplied."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Footnotes: источники данных",
+      "reason": "Stuck at presentation-artifact level — no owner, no 30-day action, no leading indicator. Gets bogged down in slide template details."
+    }
+  },
+  "weighted_score": 1.600,
+  "verdict": "FAIL",
+  "top_issue": "Generic slide-template prompt with no counter-narrative, no anti-sycophancy, no ambiguity protocol, and no owner/action/indicator close — pure formatting scaffold.",
+  "fix_directive": "Add four hard requirements: (1) per Evolution slide, require 'Conventional wisdom: X / Reality: Y / Implication: Z' counter-narrative line; (2) require flagging of any upstream forecast with weak grounding; (3) require ambiguity-handling protocol when data missing; (4) end the section with a 'Top-3 evolution bets' slide naming owner + 30-day first action + leading indicator per bet."
+}

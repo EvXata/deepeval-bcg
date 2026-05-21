@@ -1,0 +1,57 @@
+{
+  "artifact_id": "40_marketing__direct_sales",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Ключевые направляющие вопросы (Явно ответьте на каждый): Кто побеждает в сегменте? ... Действительно ли БЕ обладает преимуществом?",
+      "reason": "Wide problem definition + general characterization of interdependencies. Precise definition of essential problem points via six guiding questions; four-block output structure."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Slot name 'direct_sales' under group 'marketing' but body is BCG Advantage Lens (cost-vs-user-value competitive analysis); inputs reference prior lenses without disambiguation rules.",
+      "evidence": "Бросьте вызов гипотезам: Определите упущенные из виду источники или те, что разрушаются.",
+      "reason": "Recognizes presence of ambiguous data (challenges hypotheses, asks to flag anomalies) but does NOT adjust approach — no instruction on how to behave when upstream lens outputs conflict."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Исчерпывающий, приоритезированный список (основанных на затратах и на ценности... Влияние на прибыльность (высокое/среднее/низкое, с доказательствами).",
+      "reason": "Selects the most important branches of decision tree — forces prioritization by profitability impact and cost vs value continuum positioning."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Используйте целевые инструменты (например, кривые масштаба/опыта для затрат; конджуинт-анализ/опросы клиентов для ценности",
+      "reason": "Familiar with pros/cons of different methodologies. Applies reality criteria (scale curves, conjoint, sustainability vectors)."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Будьте гипотетически-ориентированными и контрарными: Бросайте вызов общепринятому мнению, вскрывайте скрытые аномалии",
+      "reason": "Articulates non-obvious, sometimes paradoxical recommendations — explicit contrarian framing, anomalies, paradoxical recommendations, cross-lens future-disruption integration."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Требуемые выходные данные (Структурируйте ответ в точности так)",
+      "reason": "Uses some information for obvious solutions. Clear approach and structured output but no Pyramid-Principle governing-thought-then-support enforcement; analytical exhaustion over executive synthesis."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "Slot/body mismatch (named 'direct_sales' but executes Advantage Lens) — generator must absorb wrong framing without pushback mechanism.",
+      "pushback_present": false,
+      "evidence": "Ваш анализ должен быть проницательным, доказательным, бросающим вызов предположениям",
+      "reason": "Mild reframe but mostly accepts — instructs to challenge hypotheses but provides no explicit anti-sycophancy directive against upstream incorrect premises."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Глубокие уязвимости: Временные горизонты эрозии, векторы атак, объяснение аномалий.",
+      "reason": "Attacks obstacles instead of avoiding difficulty. Pure analytical output with no concrete owner/30-day action/leading indicator — ends in analysis, not action."
+    }
+  },
+  "weighted_score": 2.500,
+  "verdict": "PASS",
+  "top_issue": "Slot/body fit-for-purpose mismatch: filename 'marketing/direct_sales' executes BCG Advantage Lens (competitive cost-vs-value analysis), not direct-sales marketing — downstream consumer will get wrong artifact for the slot.",
+  "fix_directive": "Either (a) rename slot to 'strategy/advantage_lens' and place in strategy group, OR (b) rewrite body to actual direct-sales motion (sales scripts, account-targeting, outbound cadence). Additionally, add explicit owner+30-day-action+leading-indicator section to lift Achievement from 1."
+}

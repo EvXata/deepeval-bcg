@@ -1,0 +1,57 @@
+{
+  "artifact_id": "08_description_lens__description_step",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Near-identical body to 03_market_map__description (Description Lens)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "same as 03",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "same as 03",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "same as 03",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "same as 03",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "same as 03",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "same as 03",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "same as 03",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.8,
+  "verdict": "PASS",
+  "top_issue": "DUPLICATE: ~99% identical body to 03_market_map__description and 25_bu_strategy__description (3 copies of Description Lens with cosmetic header diffs)",
+  "fix_directive": "Pipeline-level fix: consolidate 03/08/25 into one shared prompt + 3 wrappers that vary only by output-binding instructions (don't paste the 10K-char body 3 times)"
+}

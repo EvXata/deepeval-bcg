@@ -1,0 +1,57 @@
+{
+  "artifact_id": "16_customer_needs__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "«Понимание неудовлетворенности клиента — ключ к созданию новых бизнесов. Потребности определяют границы сегментов»",
+      "reason": "Wide problem definition with JTBD principle stated verbatim, plus four interdependent steps (segmentation → dissatisfaction → advantage check → evolution/non-consumers). Actively poses essential questions before structuring."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "gap between stated USP and revealed customer preference",
+      "evidence": "*Гипотеза:* Где клиенты вынуждены использовать «костыли» или обходные пути",
+      "reason": "Recognizes presence of ambiguous customer signal (workarounds, stated vs revealed) and uses Гипотеза-tagging, but does not require adjusting analytical method when signal is weak."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Карта болей (Dissatisfactions): Топ-3 жалобы или нереализованных желания. ... Точки прорыва (Breakthroughs)",
+      "reason": "Selects the most important branches (Top-3 dissatisfactions, breakthroughs vs incremental). Justifies via the dissatisfaction-as-new-business-key principle."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Ищи на форумах (Reddit, профильные сообщества), в отзывах (Trustpilot, App Store, Google Maps)",
+      "reason": "Selects right qualitative method (multi-source dissatisfaction mining) with sourcing requirement but no quantitative reality-criteria on willingness-to-pay or pain magnitude."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Забудь про демографию (пол/возраст). ... Необслуженных потенциальных клиентов (Unserved customers): людей, которые вообще не пользуются продуктами этой категории",
+      "reason": "Articulates non-obvious approach (Christensen-style non-consumer framing, JTBD vs demographics, costsumer 'костыли'). Brings disruption-theory pattern from adjacent domain — non-linear thinking."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Проверка стратегии: Попадает ли продукт в боль или бьет мимо?",
+      "reason": "Asks for clear answer per asset (hit/miss) — Pyramid-flavored. Does not require a single governing thought across all assets or a CEO-level integration signal."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "company's self-declared USP",
+      "pushback_present": false,
+      "evidence": "Действительно ли то, что компания считает своим преимуществом ... является тем, за что клиент готов переплачивать?",
+      "reason": "Mild reframe — explicitly questions whether the company's self-declared USP matches real customer pain (gap analysis). Stops short of mandating explicit 'we disagree because' framing."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Точки прорыва (Breakthroughs): Какую новую потребность можно закрыть",
+      "reason": "Output is diagnostic / opportunity-mapping only — no named owner, no 30-day next step, no leading indicator on each breakthrough."
+    }
+  },
+  "weighted_score": 2.400,
+  "verdict": "REVISE",
+  "top_issue": "Strong novelty and structure, but no instruction to convert breakthroughs into ownable 30-day actions",
+  "fix_directive": "Per identified breakthrough opportunity: require a named owner, one 30-day first action (e.g., 'interview 5 non-consumers'), and one leading indicator (e.g., '% of non-consumers willing to pay >$X'). Strengthen independence: require explicit 'we disagree' framing when USP and revealed pain diverge."
+}

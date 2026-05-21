@@ -1,0 +1,57 @@
+{
+  "artifact_id": "34_final_report__4_strategic_recommendations",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "## 4.1. Where We Are vs Where We Must Be / ## 4.2. Must-Win Battles / ## 4.3. Strategic Priorities Map",
+      "reason": "Adequately defines the essence via Current/Target/Gap + Must-Win Battles + Priorities Map. Clearly poses sub-questions ('Чего не хватает для перехода?'). But narrow framing — does not ask broader 'why these are the right targets' questions."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Target State may be itself ambiguous or contested; upstream segment positions may be unclear",
+      "evidence": "Target State: Целевая позиция (лидерство, доля рынка). / Gap Analysis: Чего не хватает для перехода?",
+      "reason": "Fails to identify ambiguous source data. Assumes Target State is given and unambiguous; no protocol for handling cases where upstream chapters give conflicting positions, no instruction to flag uncertain gaps."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Must-Win Battles: Список критических битв, которые нужно выиграть в каждом сегменте.",
+      "reason": "Identifies a range of options — Must-Win Battles concept implies prioritization. But the prompt asks for battles 'in each segment' (flat) rather than the vital-few cross-portfolio battles. No instruction to articulate pros/cons of prioritization criteria."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Current State: Описание текущей позиции по сегментам. / Target State: Целевая позиция / Gap Analysis: Чего не хватает для перехода?",
+      "reason": "Selects right method (Gap Analysis is appropriate). Correct conclusions enabled but no reality criteria — no requirement to sanity-check that gaps are quantifiable, no cross-check that Must-Win Battles actually close the identified gaps."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "## 4.1. Where We Are vs Where We Must Be / ## 4.2. Must-Win Battles / ## 4.3. Strategic Priorities Map / Фокус на 'разрывах' (Gaps).",
+      "reason": "Unable to formulate own ideas. Pure boilerplate Gap Analysis taxonomy any strategy textbook uses. Zero instruction for counter-narrative framing, paradoxical recommendations, non-obvious gaps, or cross-domain analogies."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Strategic Priorities Map: Визуализация приоритетов: какие сегменты трансформируем, какие масштабируем.",
+      "reason": "Uses some information for obvious solutions (Gap → Must-Win Battle → Priority). Clear approach and answer. But no Pyramid Principle scaffold (no governing thought at top), no integration of upstream chapters into a single strategic thesis."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "Target State assumed correct; Current State assessment from upstream chapters not stress-tested",
+      "pushback_present": false,
+      "evidence": "Target State: Целевая позиция (лидерство, доля рынка).",
+      "reason": "Mild reframe but mostly accepts — Gap Analysis structure rationalizes the Current→Target jump but does not stress-test whether Target State is realistic or whether the assumed Current State holds. No explicit pushback instruction."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Объем: ~1500 слов. / Не используй никаких вводных слов.",
+      "reason": "Reaches a recommendation in name but with no owner, no 30-day action, no leading indicator. 'Must-Win Battles' label promises action-orientation but prompt provides no template fields for accountability, timeline, or falsification trigger — effectively 'further analysis recommended'."
+    }
+  },
+  "weighted_score": 1.650,
+  "verdict": "FAIL",
+  "top_issue": "Breaking obviousness (1) and Ambiguity (1) — generic Gap Analysis boilerplate with no contrarian thinking and no handling of upstream uncertainty; Must-Win Battles promise action but template provides no accountability fields",
+  "fix_directive": "Add a 'Contrarian Gap' section requiring identification of one non-obvious gap competitors will likely miss (counter-narrative framing required), add per-Must-Win-Battle fields for named owner role / 30-day first action / leading indicator / falsification trigger, mandate a governing thesis at the top of 4.1 (Pyramid Principle), and add an 'Assumption Log' subsection flagging which Current/Target state claims rest on weak evidence."
+}

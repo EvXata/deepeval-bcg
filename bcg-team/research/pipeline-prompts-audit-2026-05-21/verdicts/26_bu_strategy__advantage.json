@@ -1,0 +1,57 @@
+{
+  "artifact_id": "26_bu_strategy__advantage",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Near-duplicate of 10 (Advantage Lens)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "same as 10",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "same as 10",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "same as 10",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "same as 10",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "same as 10",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "same as 10",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "same as 10",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.8,
+  "verdict": "PASS",
+  "top_issue": "NEAR-DUPLICATE: ~99% identical body to 10_moat__advantage and (catastrophically) to 40_marketing__direct_sales",
+  "fix_directive": "Consolidate 10/26 into 'Advantage Lens'; flag 40 as a misfile (see verdict 40)"
+}

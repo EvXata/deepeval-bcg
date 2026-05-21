@@ -1,0 +1,57 @@
+{
+  "artifact_id": "46_presentation_segment__section_cover_landscape",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Ты создаёшь Секцию 1 Segment Report — Cover, Bubble Chart и Executive Summary.",
+      "reason": "Adequately defines the essence of the task (slide section composition) and identifies essential aspects (action title, sub-headings, content, footnotes) — but it is a rendering prompt with narrow scope, no problem framing."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Upstream analysis may have gaps (missing CAGR, no Top-3 share data) — prompt instructs to fill cells from 'provided analysis' but does not say what to do when those cells are empty.",
+      "evidence": "ВСЕ данные конкретные — из предоставленного анализа",
+      "reason": "Fails to identify ambiguous source data: no rule for handling missing/uncertain upstream values; the empty-cell template invites silent fabrication."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "AGENDA TRACKER (5 разделов): [1. Hypothesis & Strategic Insights] [2. Breakthrough Strategy Generation] [3. Selection, Simulations, Validation] [4. Risks Assessment] [5. Impact on Value Creation]",
+      "reason": "Identifies a range of options (multiple slide types with specific tables) but no instruction to prioritize vital few insights within each slide."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Action Title: конкретное утверждение-вывод (НЕ описание темы!). Пример: «Рынок онлайн-образования вырастет на 28% к 2028» (а НЕ «Анализ рынка»)",
+      "reason": "Selects right method (Action Title pattern, table templates) and gives a concrete example, but no reality-check rule on numbers (e.g., 'flag if CAGR > 50% w/o source')."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Топ-3 стратегических инсайта. Для каждого: тезис + 2-3 строки обоснования с цифрами.",
+      "reason": "Generates ideas only when asked — Action Title pattern enforces conclusion-style framing (a good norm), but no counter-narrative template, no paradox requirement, no cross-domain analogy."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Key Insights Summary... Анализ | Ключевой вывод | Импликация для стратегии",
+      "reason": "Uses some information for clear approach and answer (synthesis matrix table) but no explicit Pyramid Principle governing-thought-first instruction across slides."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "ВСЕ данные конкретные — из предоставленного анализа",
+      "reason": "Sycophantic by design — instructs LLM to render whatever upstream analysis says with no permission to push back on weak data or flag missing evidence."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "ФИНАНСОВЫЙ ВЕРДИКТ: Целевая выручка (Base): [₽/$ млн]... Срок окупаемости: [мес]",
+      "reason": "Reaches concrete recommendation (financial verdict with revenue, EBITDA, payback) but lacks owner and no explicit leading indicator (payback is a lagging metric)."
+    }
+  },
+  "weighted_score": 1.800,
+  "verdict": "REVISE",
+  "top_issue": "Pure rendering prompt with no pushback permission and no missing-data handling — invites silent fabrication of empty table cells.",
+  "fix_directive": "Add explicit rule: 'mark unfilled cells as [NOT IN UPSTREAM ANALYSIS], do not invent'; add permission to flag weakly-grounded upstream conclusions on the slide; replace payback (lagging) with a leading indicator on the financial verdict."
+}

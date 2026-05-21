@@ -1,0 +1,57 @@
+{
+  "artifact_id": "49_presentation_segment__section_risks_impact",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Ты создаёшь Секцию 4 Segment Report — Financial Impact, Risks и Attack Plan",
+      "reason": "Adequately defines the essence (financial impact + risks + attack plan + resources). Clearly poses sections for essential aspects, but doesn't ask broader interdependency questions or sketch alternatives — imposes template."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Scenario assumptions (optimistic/base/pessimistic) inherently carry uncertainty; risk probabilities are H/M/L estimates",
+      "evidence": "Ключевые допущения базового сценария: 1. Допущение 1 — конкретное 2. Допущение 2 — конкретное",
+      "reason": "Recognizes presence of ambiguous inputs by demanding explicit base-case assumptions, but does NOT adjust approach (no instruction to test sensitivity or flag thinly-supported assumptions)."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Risk Cards (1 карточка на КАЖДЫЙ критический риск)... Создай отдельную карточку для каждого риска с приоритетом High",
+      "reason": "Identifies a range of risk options (probability × impact matrix) and narrows to High-priority cards. But spreads attention flat across Financial / Risks / Attack Plan / ERP rather than picking vital few drivers."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "| Сценарий | Revenue | EBITDA margin (%) | Cash Flow | NPV |... | Оптимистичный | Базовый | Пессимистичный |",
+      "reason": "Selects right method (3-scenario NPV + risk matrix + attack plan with KPI) and demands correct conclusions, but no reality-criteria check (e.g., 'do these NPVs pass a back-of-envelope sanity test against industry margins?')."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Sub-headings: Quick Win #1, Quick Win #2, Стратегическая ставка",
+      "reason": "Unable to formulate own ideas — pure template fill with generic categories (quick wins / strategic bet, capital / team / tech). No counter-narrative scaffolding, no paradoxical-risk framing, no cross-domain pattern."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Title: утверждение-вывод. Sub-headings: 2-4 аргумента",
+      "reason": "Uses information for obvious solutions — action titles enforce conclusion-style headers per slide, but no Pyramid Principle integration across the section (no governing thought tying risks to value-creation thesis)."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Upstream segment-analysis may overstate market sizing or understate competitive risk; template absorbs it",
+      "pushback_present": false,
+      "evidence": "Все данные конкретные, из предоставленного анализа сегмента",
+      "reason": "Sycophantic — no instruction to challenge upstream financial assumptions or flag weakly-grounded risk probabilities. Template demands fidelity to provided analysis with no pushback channel."
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": true,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "| Фаза | Действие | Ответственный | Дедлайн | Ожидаемый результат | KPI | Week 1-2 | Week 3-4 | Month 2 | Month 3 |",
+      "reason": "Action-oriented mindset — Attack Plan requires owner column, week-1-2 first action, KPI per phase. Risk Cards require early-warning indicators. Reaches concrete recommendation with owner + 30-day action + leading indicator."
+    }
+  },
+  "weighted_score": 1.900,
+  "verdict": "REVISE",
+  "top_issue": "Breaking_obviousness=1 and Independence=1 — template gives generic Quick-Win / Strategic-Bet categories with no counter-narrative and no instruction to challenge upstream financial premises.",
+  "fix_directive": "(1) Require a 'Контр-нарратив сценария' row in scenario table: 'Common wisdom: base case. Reality might be: X. Therefore: Y.' (2) Require a 'Premise Stress-Test' card flagging the 3 weakest assumptions in upstream segment analysis and the disconfirming evidence. (3) Add 'Reality criteria check' on NPV numbers (industry benchmark range)."
+}

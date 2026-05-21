@@ -1,0 +1,57 @@
+{
+  "artifact_id": "20_strategy_synthesis__future_step",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Линза Будущего переключает фокус со статического анализа... различая эволюционные (обусловленные индустрией, постепенные) и разрывные (внешние, подрывные) силы... Основные направляющие вопросы (Явно ответь на каждый)",
+      "reason": "Wide problem definition + general characterization of interdependencies (evolutionary vs discrete, deconstruction); 8 explicit guiding questions before structuring."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Forward-looking forecasts inherently rest on ambiguous current-data inputs (CAGR estimates, S-curve position) — prompt only mildly addresses this.",
+      "evidence": "Предоставь доказательства и укажи уровень уверенности (основываясь на результатах поиска).",
+      "reason": "Recognizes presence of ambiguous data (asks for confidence level) but does NOT adjust approach (no instruction to fork scenarios when CAGR estimates diverge across sources)."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Конкретные сценарные прогнозы: Объем рынка, траектории долей, влияние на прибыльность при базовом сценарии / сценарии высокого роста / сценарии подрыва.",
+      "reason": "Identifies a range of options (3 scenarios: base / high-growth / disruption) but does not instruct LLM to justify selection of most-important branch with pros/cons of methodologies."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Примененные инструменты: Аудит деконструкции, анализ Richness vs. Reach, таймлайн регуляторных событий, технологические S-кривые, эволюция структуры затрат, оценка среды SPI.",
+      "reason": "Familiar with pros/cons of methods (lists multiple specific Tier-1 tools), right level of detail. Demands quantitative ranges and evidence."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Будь дальновидным и иди против течения: Бросай вызов консенсусным взглядам на стабильность; выявляй упущенные дизрапторы",
+      "reason": "Strong contrarian framing but no explicit counter-narrative template and no cross-industry analogy requirement — generates ideas only when asked, not paradoxical recommendations by construction."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Общий вердикт о стабильности и характере будущей ситуации... Классифицируй сегмент как: Низкий рост... Высокий рост... Новая игра... вооружит руководство для предвосхищения и формирования будущего конкурентного ландшафта",
+      "reason": "Fully integrates information into clear management signals (verdict-first classification, scenario-weighted outlook); transforms source data into management-ready answers."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "Бросай вызов консенсусным взглядам на стабильность; выявляй упущенные дизрапторы",
+      "reason": "Mild reframe encouraged but no explicit instruction to push back on flawed upstream Description-Lens or Advantage-Lens premises with 'we disagree because…'."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Четкие возможности (например, сегментация первым ходом, потребность в альянсах в \"новых играх\") и угрозы",
+      "reason": "Reaches opportunities/threats lists but no owner, no 30-day action, no leading indicator, no falsification trigger."
+    }
+  },
+  "weighted_score": 2.400,
+  "verdict": "REVISE",
+  "top_issue": "Strong structure and rigor but no counter-narrative template and no 30-day action — output will read like a thoughtful trend report, not a partner-ready forecast.",
+  "fix_directive": "Add counter-narrative template ('Conventional wisdom: X; reality: Y; implication: Z') to section 5; require explicit owner + 30-day first action + leading-indicator metric per opportunity; add pushback rule for upstream premises."
+}

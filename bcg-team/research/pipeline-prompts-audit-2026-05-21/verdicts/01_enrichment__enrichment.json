@@ -1,0 +1,57 @@
+{
+  "artifact_id": "01_enrichment__enrichment",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Strictly follow this structure (10-slide pitch deck template)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no instruction to flag unverifiable/ambiguous brief inputs",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "10 slides equal weight, no '20% drives 80%' triage",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "'mark as Unverified' + citation rule = method discipline; no sanity check",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "generic pitch-deck filler; no counter-narrative demand",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured slide template → useful but not Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no anti-sycophancy: takes brief as ground truth",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "ends on 'Next Steps' + 'Contact' placeholder — no owner, no 30-day",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.45,
+  "verdict": "FAIL",
+  "top_issue": "Pitch-deck filler prompt with no contrarian framing, no ambiguity rules, no concrete next step — produces generic decks indistinguishable from any AI",
+  "fix_directive": "Add (1) 'flag if brief is missing X/Y' rule, (2) demand one counter-narrative slide ('conventional wisdom vs reality'), (3) require 30-day owner+KPI on slide 10"
+}

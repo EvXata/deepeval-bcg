@@ -1,0 +1,57 @@
+{
+  "artifact_id": "33_final_report__3_portfolio_view",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Core vs New + Value Creation + Capital Allocation + Divestment",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Kill List explicit — strong vital-few",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "ROIC + CAPEX/OPEX + 'auditor style'",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "explicit divestment focus",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured per-section",
+      "reason": ""
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "auditor stance is mild pushback",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "kill list + reallocation plan",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.1,
+  "verdict": "REVISE",
+  "top_issue": "Solid portfolio diagnostic; the auditor framing is good but no concrete 30-day commit",
+  "fix_directive": "Add owner + 30-day timeline to each divestment candidate"
+}

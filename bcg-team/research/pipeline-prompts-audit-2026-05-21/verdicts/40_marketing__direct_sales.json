@@ -1,0 +1,57 @@
+{
+  "artifact_id": "40_marketing__direct_sales",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 1,
+      "evidence": "MISFILED — body is Advantage Lens, not a direct-sales playbook",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "MISFILED",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "MISFILED",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 1,
+      "evidence": "MISFILED",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "MISFILED",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "MISFILED",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "MISFILED",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "MISFILED",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.0,
+  "verdict": "FAIL",
+  "top_issue": "CRITICAL PIPELINE BUG: prompt body is the BCG Advantage Lens (byte-similar to 10/26), not a direct-sales playbook. When triggered in the marketing pipeline phase, the LLM will produce a competitive-strategy report, not sales scripts — guaranteed user-visible failure",
+  "fix_directive": "Replace body with a real direct-sales prompt (outbound sequences, objection handling, ICP qualification). The current Advantage-Lens body should not be in the marketing folder at all."
+}

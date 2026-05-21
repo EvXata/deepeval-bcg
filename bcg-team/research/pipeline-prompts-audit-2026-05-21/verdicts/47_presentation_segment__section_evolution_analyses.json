@@ -1,0 +1,57 @@
+{
+  "artifact_id": "47_presentation_segment__section_evolution_analyses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Evolution slides (History/Now/Forecast) + Growth + Analyses",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "lens-by-lens slides",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "forced tables",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "pure formatter",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Titles",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "ready slides",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.8,
+  "verdict": "REVISE",
+  "top_issue": "Body of segment deck — same pattern as 44",
+  "fix_directive": "Same counter-narrative injection"
+}

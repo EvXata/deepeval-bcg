@@ -1,0 +1,57 @@
+{
+  "artifact_id": "12_moat__questions",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "провести жесткий, провокационный анализ компании/продукта, ответив на 8 критических вопросов, которые обычно игнорируются в стандартных отчетах.",
+      "reason": "Adequately defines essence (8 critical questions grouped into 4 blocks: anomalies, customers, feature audit, sustainability) — but blocks are pre-fixed, no instruction to ask additional questions or characterize interdependencies between them."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Reviews on Reddit/G2 mix sincere complaints with bots, satire, paid promo — prompt does not instruct LLM on how to weight signal vs noise.",
+      "evidence": "Если данных не хватает, выдвигай обоснованные стратегические гипотезы, помеченные как Гипотеза.",
+      "reason": "Recognizes presence of ambiguous data (allows hypothesis flagging when data missing) but does NOT adjust approach (no source-credibility weighting rule)."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "8 критических вопросов, которые обычно игнорируются",
+      "reason": "Identifies a range of options (8 specific questions, each with task + goal) — but does not instruct LLM to articulate pros/cons of methodologies or down-select within the 8."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Ищи финансовые отчеты для поиска аномалий. Ищи отзывы на Reddit, G2, Capterra... Ищи профили в LinkedIn и Glassdoor для анализа критического персонала.",
+      "reason": "Familiar with pros/cons of methods, right level of detail — specifies which source to mine for which question, demands per-question Search-strategy / Analysis / Verdict structure."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Кто наш самый «сумасшедший» клиент и почему он прав?... Если убрать эту «точку» с графика, гипотеза все еще работает?... Не является ли успех ошибкой выжившего?",
+      "reason": "Easily produces non-obvious, paradoxical recommendations: questions are explicitly designed as counter-narrative provocations (Mafia Offer, Lead Users, Outlier Test) — brings approaches from product/lean startup domains."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Вердикт: (Прямой ответ на вопрос).",
+      "reason": "Per-question verdicts produce clear approach and answer but no governing thought integrating the 8 verdicts into a partner-ready synthesis."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": true,
+      "evidence": "Будь критичным. Твоя цель — найти уязвимости и скрытые возможности, а не похвалить компанию.",
+      "reason": "Persists despite pressure to reconsider — explicit instruction to stress-test, not flatter; outlier test inherently challenges the success narrative."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Вердикт: (Прямой ответ на вопрос).",
+      "reason": "Per-question verdicts but no concrete recommendation with owner, 30-day action, or leading indicator — ends on diagnosis, not action."
+    }
+  },
+  "weighted_score": 2.350,
+  "verdict": "REVISE",
+  "top_issue": "Excellent provocative diagnostics but no synthesis step combining 8 verdicts into a partner-ready governing thought, and no owner+30-day action.",
+  "fix_directive": "Append a Block 5: 'Synthesis & Action' requiring (a) governing thought integrating 8 verdicts into ≤3 strategic implications, (b) per-implication owner + 30-day first action + leading indicator. Add source-credibility weighting rule (Reddit/G2: triangulate ≥2 sources)."
+}

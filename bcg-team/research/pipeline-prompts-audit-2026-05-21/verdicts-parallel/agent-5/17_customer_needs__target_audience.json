@@ -1,0 +1,57 @@
+{
+  "artifact_id": "17_customer_needs__target_audience",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Analysis Framework ... проработай 7 блоков: 1. Сегментация и Мотивы ... 7. Глубинный анализ возражений (Root Causes)",
+      "reason": "Wide problem definition (7 blocks spanning segments to root-cause objections) + general characterization. Actively asks questions before structuring (Research Protocol with 5 search queries)."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Niche placeholder '[Ниша продукта]' is ambiguous; conflicting forum signals not addressed.",
+      "evidence": "Fact-Checking: Если ты приводишь статистику или конкретный факт, убедись, что он подтвержден поиском.",
+      "reason": "Recognizes presence of ambiguous data (fact-check requirement) but does NOT adjust approach when forum signals conflict; no protocol for handling contradictory voice-of-customer evidence."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "10 Страхов и Болей ... 10 Желаемых Результатов",
+      "reason": "Identifies a range of options for analysis — fixed counts (10 fears, 10 outcomes, 7 blocks) but no 80/20 prioritization of which fears matter most for revenue."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Empathy Map ... Jobs-To-Be-Done: \"Когда [ситуация], я хочу [действие], чтобы [результат]\"",
+      "reason": "Familiar with pros/cons of different methodologies. Selects effective method (JTBD + Empathy Map + VoC + root-cause analysis) with right level of detail; applies reality criteria via fact-checking."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "В чем клиент ошибается, считая проблему нерешаемой? Чего клиент боится на самом деле (страх показаться глупым...)",
+      "reason": "Generates ideas only when asked. Operates with commonly known truths — root-cause section probes for non-obvious fears but no explicit 'conventional wisdom X, reality Y' counter-narrative framing."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Стиль: Экспертный, аналитический, конкретный.",
+      "reason": "Uses some information to formulate obvious solutions. Clear approach and answer — 7 blocks structure adequate but no integrated 'so-what for management' synthesis; lacks governing-thought layer."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "User-supplied product description may misframe the audience; prompt prioritizes search data over assumptions but does not explicitly challenge product description.",
+      "pushback_present": true,
+      "evidence": "Ты НЕ должен полагаться исключительно на свои внутренние знания ... найти реальные форумы, обсуждения",
+      "reason": "Mild reframe but mostly accepts — research protocol forces real-data check over assumptions (modest anti-sycophancy) but no explicit 'disagree with brief if data contradicts' clause."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Output Format: Структура Markdown. Fact-Checking ... Стиль: Экспертный, аналитический, конкретный.",
+      "reason": "\"Further analysis recommended\" — stuck. Pure analytical output (segments, empathy map, VoC); no owner, no 30-day action, no leading indicator, no falsification trigger."
+    }
+  },
+  "weighted_score": 2.200,
+  "verdict": "REVISE",
+  "top_issue": "Strong research discipline but no action layer and no counter-narrative — produces analytical asset with no executive 'so-what' or owner-bearing next step.",
+  "fix_directive": "Add Block 8 'Hypothesis to Test in 30 Days': pick the single highest-revenue-impact pain from Block 7, name a Sales/Product owner, define a leading indicator (e.g., interview-conversion-rate), and a falsification trigger. Add Block 9 'Counter-narrative': frame top fear as 'Conventional wisdom: X. Reality from forums: Y. Implication: Z'."
+}

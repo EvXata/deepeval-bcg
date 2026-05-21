@@ -1,0 +1,57 @@
+{
+  "artifact_id": "35_final_report__5_comparative_analysis",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Single dashboard, Prize × Feasibility, Quick Wins / Big Bets / No Regrets",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Prize × Feasibility forces vital few",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "scenario planning",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'Why A not B' explicit",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "prioritization output",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.9,
+  "verdict": "REVISE",
+  "top_issue": "Good Selection-Lens-lite template; missing anti-sycophancy and ambiguity rules",
+  "fix_directive": "Add 'Why we rejected the consultant's top recommendation' block to inject independence"
+}

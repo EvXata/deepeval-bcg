@@ -1,0 +1,57 @@
+{
+  "artifact_id": "21_strategy_synthesis__forecasts",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Глубокое исследование и сбор данных (ОБЯЗАТЕЛЬНЫЙ ПОИСК): Историческая эволюция (20+ лет), текущее состояние... возникающие слабые сигналы.",
+      "reason": "Wide problem definition (history+present+future), four explicit forecast branches with weak-signal/wild-card sub-questions."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Industry/market placeholder '[ВСТАВЬ ОТРАСЛЬ/РЫНОК ЗДЕСЬ]' creates scope ambiguity; weak-signal interpretation is inherently ambiguous.",
+      "evidence": "Если данные неопределенны, укажи допущения.",
+      "reason": "Recognizes presence of ambiguous data but does NOT adjust approach — only asks to state assumptions, no protocol for ambiguity-driven branching."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "ветвление на 3–5 путей (постепенный, подрывной, радикальный, невозможный), оценивай осуществимость/влияние, а затем синтезируй наиболее амбициозные жизнеспособные варианты.",
+      "reason": "Identifies a range of options for analysis but no explicit 80/20 prioritization criteria — Tree-of-Thoughts encourages breadth over vital-few selection."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Основывай каждый прогноз на исторической эволюции, текущем состоянии... Используй надежные источники данных (цитируй, если возможно)",
+      "reason": "Selects the right method (multi-horizon forecasting + Tree-of-Thoughts + lateral thinking). Correct conclusions but does not apply reality criteria — no sanity-check protocol on forecast plausibility."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "операторы провокации (PO: \"PO: клиенты платят нам за то, чтобы НЕ использовать продукт\"), случайные аналогии из других индустрий.",
+      "reason": "Brings approaches from other domains (non-linear thinking) — SCAMPER, inversion, PO operators, blue-ocean, wild cards, multi-persona Christensen/Thiel/Musk explicitly force non-obvious framings."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Прогноз 1... Прогноз 2... Прогноз 3... Прогноз 4 — fixed History/Present/Forecast template",
+      "reason": "Uses some information to formulate obvious solutions. Clear approach and answer but no Pyramid-Principle governing-thought; four parallel forecasts with no integrated 'so-what' synthesis layer for management."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "User-supplied industry placeholder may be poorly defined; multi-persona includes 'skeptical VC' but no protocol to override user framing.",
+      "pushback_present": true,
+      "evidence": "скептичный венчурный капиталист (VC) ... Критикуй с противоположных точек зрения",
+      "reason": "Mild reframe but mostly accepts — skeptical VC persona provides some pushback channel but no explicit instruction to disagree with upstream premises."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Выводи только структурированные прогнозы. Будь кратким, опирайся на доказательства и делай выводы применимыми на практике.",
+      "reason": "\"Further analysis recommended\" — stuck. Output is forecasts only; no owner, no 30-day action, no leading indicator, no falsification trigger — pure analytical artifact."
+    }
+  },
+  "weighted_score": 2.300,
+  "verdict": "REVISE",
+  "top_issue": "Tree-of-Thoughts breadth without vital-few narrowing and no action layer — produces four parallel forecasts with no integrated executive recommendation or owner-bearing next step.",
+  "fix_directive": "Add Block 5 'Strategic Implication': synthesize the 4 forecasts into ONE governing thought + 2-3 owner-bearing 30-day actions + leading-indicator metric for each. Add explicit '80/20' instruction: forecast must end with the single vital-few driver."
+}

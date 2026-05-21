@@ -1,0 +1,57 @@
+{
+  "artifact_id": "27_bu_strategy__future_step",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Примени подход с использованием нескольких персон... Клейтон Кристенсен... Питер Тиль... Джефф Безос... Илон Маск... скептичный венчурный капиталист (VC).",
+      "reason": "Wide problem definition + general characterization of interdependencies (multi-persona + Tree-of-Thoughts + lateral thinking); 4 forecast areas explicitly interlinked."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Weak signals and 'wild cards' are by nature ambiguous; prompt mentions handling uncertainty but does not adjust approach.",
+      "evidence": "Если данные неопределенны, укажи допущения.",
+      "reason": "Recognizes presence of ambiguous data (allows assumption-flagging) but does NOT adjust approach (no scenario-forking rule, no source-credibility weighting)."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Используй метод \"Дерево мыслей\" (Tree-of-Thoughts): для каждой идеи создавай ветвление на 3–5 путей (постепенный, подрывной, радикальный, невозможный), оценивай осуществимость/влияние, а затем синтезируй наиболее амбициозные жизнеспособные варианты.",
+      "reason": "Selects the most important branches of the decision tree (4 named branch types + explicit synthesis of 'most ambitious viable') and justifies the choice via feasibility/impact scoring."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Применяй техники латерального мышления: SCAMPER, инверсия... операторы провокации (PO)... случайные аналогии из других индустрий.",
+      "reason": "Familiar with pros/cons of methods (SCAMPER/inversion/PO/random analogies named), right level of detail; demands evidence, citations, real examples."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "операторы провокации (PO: \"PO: клиенты платят нам за то, чтобы НЕ использовать продукт\")... случайные аналогии из других индустрий.",
+      "reason": "Easily produces non-obvious, paradoxical recommendations; brings approaches from other domains (multi-persona, lateral thinking, cross-industry analogies, 'impossible' branch) — non-linear thinking explicitly mandated."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Будь кратким, опирайся на доказательства и делай выводы применимыми на практике.",
+      "reason": "Uses some information for clear approach and answer (4 structured forecasts) but no governing-thought-first synthesis; outputs remain parallel forecasts rather than a Pyramid-Principle integrated answer."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": true,
+      "evidence": "Критикуй с противоположных точек зрения, чтобы выявить скрытые подрывы.",
+      "reason": "Persists despite pressure to reconsider — explicit 'skeptical VC' persona and 'critique from opposite viewpoints' instruction force pushback."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Обеспечь сбалансированный, глубокий анализ с уклоном в смелые, трансформационные идеи.",
+      "reason": "Reaches structured forecasts and 'transformational ideas' but no concrete recommendation with owner, no 30-day first action, no leading indicator, no falsification trigger."
+    }
+  },
+  "weighted_score": 2.600,
+  "verdict": "PASS",
+  "top_issue": "No 30-day action / owner / leading indicator — forecasts will read as thought-leadership rather than executable bets.",
+  "fix_directive": "Append a synthesis step: governing thought integrating 4 forecasts into ≤3 strategic bets, each with owner + 30-day first action + leading indicator + falsification trigger. Strengthen ambiguity handling: when sources diverge, fork scenarios explicitly."
+}

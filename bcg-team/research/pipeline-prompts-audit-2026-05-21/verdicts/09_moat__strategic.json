@@ -1,0 +1,57 @@
+{
+  "artifact_id": "09_moat__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "RCA decomposition: Cost vs Price, Leading vs Marginal, Defensibility, Evolution",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Leading vs Marginal Competitor = useful narrowing",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "named: scale, switching costs, patents — no sanity check",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'evolution of advantage' + breakthroughs question",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "per-asset structured verdict",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no anti-sycophancy on client's stated moat",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "3 strategic steps but no owner / 30-day",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.95,
+  "verdict": "REVISE",
+  "top_issue": "Solid moat analysis but doesn't challenge the client's belief about their own moat — high sycophancy risk",
+  "fix_directive": "Add: 'before recommending, list the 2 most common reasons clients overestimate their moat; check if the user is making them'"
+}

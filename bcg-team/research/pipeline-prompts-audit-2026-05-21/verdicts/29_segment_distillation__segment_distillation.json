@@ -1,0 +1,57 @@
+{
+  "artifact_id": "29_segment_distillation__segment_distillation",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "7-area compact summary with verbatim ID preservation",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "target word count + 'preserve metrics verbatim'",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "covers 7 areas but no sanity criteria",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "pure summary, no contrarian demand",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "'sole input for next step — nothing critical lost'",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no pushback (acceptable for a distillation step)",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "structured Markdown output",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.75,
+  "verdict": "FAIL",
+  "top_issue": "Distillation step is purely transformational; FAIL verdict is rubric-mismatch (same as 24)",
+  "fix_directive": "Mark as 'utility/transformation' category — exempt from breaking/independence dimensions"
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "41_marketing__organic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "3 content pillars (Edu/Provoc/Story) + 4-week plan + 3 posts + lead magnets",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "3 pillars + 8 publications/month",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "char limits + PAS/AIDA frameworks",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'polarizing content', 'consulting is dead' — strong contrarian",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "content plan structured",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "4-week plan + validation metrics per post",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.4,
+  "verdict": "REVISE",
+  "top_issue": "Strong contrarian content prompt; minor synthesis gap",
+  "fix_directive": "Add 'success → escalation rule': if post X gets Y engagement, immediately produce variant Z"
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "27_bu_strategy__future_step",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Near-duplicate of 21 and 28 (Future Lens)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "same as 21",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "same as 21",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "same as 21",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "same as 21",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "same as 21",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "same as 21",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "same as 21",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.85,
+  "verdict": "PASS",
+  "top_issue": "NEAR-DUPLICATE: byte-similar to 21_strategy_synthesis__forecasts and 28_bu_strategy__forecasts",
+  "fix_directive": "Consolidate 21/27/28"
+}

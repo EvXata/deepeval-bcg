@@ -1,0 +1,57 @@
+{
+  "artifact_id": "20_strategy_synthesis__future_step",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Future Lens: Evolutionary vs Disruptive, 5 sections",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "'confidence level' explicit + Richness vs Reach trade-off",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Low/High/New game classification",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "S-curves, deconstruction audit, scenario forecasts named",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'challenge consensus on stability, identify missed disruptors'",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "structured for executive",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'go against the flow'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "scenario quantification + threats/opportunities, no owner",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.85,
+  "verdict": "PASS",
+  "top_issue": "Comprehensive Future Lens; same gap as Description/Advantage lenses — no operational handoff with owner/30day",
+  "fix_directive": "Same fix: append 'top 3 hypotheses from this analysis the next lens must test within 30 days'"
+}

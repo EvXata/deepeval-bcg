@@ -1,0 +1,57 @@
+{
+  "artifact_id": "31_final_report__1_executive_summary",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Burning Platform → Big Idea → Value at Stake → Pillars",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "'Big Idea' forces single governing thought",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "'numbers in each paragraph' required",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'Pivot from X to Y' pattern is mild counter-narrative",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Strong Pyramid structure — SCQA-like",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no pushback",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Call to Action + Cost of Inaction",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.0,
+  "verdict": "REVISE",
+  "top_issue": "Decent exec summary template; missing ambiguity and anti-sycophancy hooks",
+  "fix_directive": "Add 'list 2 risks to the Big Idea that, if validated, force a pivot back' to inject falsifiability"
+}

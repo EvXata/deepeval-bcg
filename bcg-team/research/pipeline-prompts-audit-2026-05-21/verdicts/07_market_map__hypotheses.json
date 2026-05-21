@@ -1,0 +1,57 @@
+{
+  "artifact_id": "07_market_map__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Killer Hypotheses + Validation Questions + Pre-Mortem = CSO decision kit",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "premortem forces 'what if our framing is wrong'",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "3 hypotheses (vital few) + 5-7 validation questions",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "'quantify impact', 'binary Yes/No', specific roles — high rigor",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'name one NON-OBVIOUS cause of failure' explicit",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Ready-to-send format = forced Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "designed to make management verify, not nod",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "validation questions are sent to specific roles, but no 30-day deadline",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.85,
+  "verdict": "PASS",
+  "top_issue": "Excellent decision-kit pattern; minor gap is explicit 30-day deadline on each validation question",
+  "fix_directive": "Add a 'response-due-by' date column to the Interrogation List (e.g., 'CTO must respond in 14 days or we proceed with assumption')"
+}

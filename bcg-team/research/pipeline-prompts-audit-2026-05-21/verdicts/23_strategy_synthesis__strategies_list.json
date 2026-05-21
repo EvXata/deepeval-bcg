@@ -1,0 +1,57 @@
+{
+  "artifact_id": "23_strategy_synthesis__strategies_list",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "8-12 strategies × 4 archetypes (Low-End / Premium / Platform / SaaS)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "'real benchmarks' rule + 'industry CAC/Churn must be cited'",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Ranked by Viability Score 0-100",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "CAC/LTV/AOV with explicit benchmark sourcing required",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'radical differentiation, no easy variations'",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "per-strategy template = strong synthesis",
+      "reason": ""
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "Due-diligence frame mildly pushes back",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "Pilot params: cost, time-to-insight, success metric explicit",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.8,
+  "verdict": "PASS",
+  "top_issue": "Strong divergence prompt; pilot params + falsification are well-defined",
+  "fix_directive": "Add a final 'kill criteria' table: which strategies should be removed if benchmarks differ by >20% from assumptions"
+}

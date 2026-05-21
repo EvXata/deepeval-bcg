@@ -1,0 +1,57 @@
+{
+  "artifact_id": "02_market_map__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "5-step deconstruction with 'segment boundary test' and 'pure player' check",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no rule for ambiguous segment boundaries",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "explicit 'High Reward Potential' filter + Strong/Weak segments",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "BCG matrix logic + CAGR + cost sharing — methods named, no sanity criteria",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'merge with other industries' question forces some breaking",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "per-segment structure + strategic summary — partial Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no anti-sycophancy; doesn't challenge client's stated segments",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "'3 critical actions' but no named owner / 30-day / falsification",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.95,
+  "verdict": "REVISE",
+  "top_issue": "Solid Tier-1 framework but missing ambiguity handling, anti-sycophancy, and concrete owner/timeline — needs the BCG Action Mode discipline",
+  "fix_directive": "Add (1) 'if client's stated segment boundary contradicts cost-structure evidence, declare disagreement explicitly', (2) require owner+30day+leading-indicator on each of the 3 actions"
+}

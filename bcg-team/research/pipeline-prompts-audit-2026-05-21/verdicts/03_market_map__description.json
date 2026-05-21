@@ -1,0 +1,57 @@
+{
+  "artifact_id": "03_market_map__description",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Detailed BU definition + segment + adjacent + white space — wide-to-narrow framing",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "'challenge assumptions, find anomalies' = partial recognition",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Granularity by geo/product/customer + 80/20 anomaly hunt",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Lifecycle/DuPont/P-E ratios/5 forces — explicit tools named",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'challenge conventional wisdom about segment' + 'unexpected profitability trends'",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Pyramid-style 5-section output for senior leadership",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'challenge client's stated boundaries; investigate non-standard competitors'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Pure analytical lens — no owner, no 30-day, no falsification trigger",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.8,
+  "verdict": "PASS",
+  "top_issue": "Excellent Description Lens prompt; only gap is achievement (no action discipline) — this is acceptable for a diagnostic lens but should hand off to a synthesis step",
+  "fix_directive": "Append a 'Last block: 3 hypotheses from this analysis that the next lens must test, with falsification triggers'"
+}

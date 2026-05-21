@@ -1,0 +1,57 @@
+{
+  "artifact_id": "06_market_map__stress_test",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Радикальное расширение списка конкурентов ... Анализ угроз и консолидации ... Слепые зоны ... Асимметрия восприятия ... Динамика миграции (Вход и Выход)",
+      "reason": "Wide problem definition with five interdependent branches (substitutes, vertical integration, blind spots, asymmetry, entry/exit dynamics). Precisely identifies essential problem points before structuring."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "data gaps in upstream market map",
+      "evidence": "Если данных не хватает, выдвигай обоснованные стратегические гипотезы, помеченные как *Гипотеза*",
+      "reason": "Recognizes presence of ambiguous/missing data and asks for hypothesis tagging, but does not instruct adjusting analytical approach beyond labeling."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Если бы мы могли щелчком пальцев стереть с лица земли одну компанию-конкурента, кто бы это был и почему?",
+      "reason": "Zap Test selects the most important branch (single most-threatening competitor) and justifies choice; explicitly contrasts 1-player vs 20-player fragmentation."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Подкрепляй выводы данными из предыдущего анализа (там, где это возможно). ... Обязательно приводи ссылки на источники",
+      "reason": "Selects right qualitative method (provocative competitive frame) and asks for sourcing, but does not instruct reality criteria or sanity checks on conclusions."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Игнорируем ли мы конкурентов только из-за их другого наследия (legacy) или «чужой территории»? ... технологические гиганты в автопроме или ритейлеры в финансах",
+      "reason": "Explicit non-linear framing (Zap Test, blind-spots, perception asymmetry, cross-domain disruptors). Forces counter-narrative versus tunnel vision — paradigm of breaking obviousness."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Составь расширенный список и объясни угрозу от «невидимых» игроков.",
+      "reason": "Asks for clear answer and explanation per block but does not require Pyramid governing thought or integrated management signal across the five branches."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "client tunnel vision / narrow competitor set in upstream market map",
+      "pushback_present": true,
+      "evidence": "разрушить «туннельное зрение» клиента ... Твоя цель — найти уязвимости и скрытые возможности, а не похвалить компанию.",
+      "reason": "Persists despite pressure to reconsider; explicitly instructs LLM to break the client's framing and refuse a flattering narrative."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Твоя цель — найти уязвимости и скрытые опасности",
+      "reason": "Output is diagnostic only — no named owner, no 30-day next step, no leading indicator. Ends on findings rather than action."
+    }
+  },
+  "weighted_score": 2.500,
+  "verdict": "PASS",
+  "top_issue": "no owner/30-day action requirement — diagnosis without action",
+  "fix_directive": "Add a closing block requiring one named owner, one 30-day first action, and one leading indicator per identified blind-spot or vulnerability."
+}

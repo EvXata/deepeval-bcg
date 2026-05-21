@@ -1,0 +1,57 @@
+{
+  "artifact_id": "30_selection__selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Линза Отбора (Selection Lens) — финальный этап, на котором оцениваются и уточняются стратегические опции... Ключевые определения (Всегда ссылайся на них): Вариативность доходности... Поведение конкурентов... Экзогенный риск... Риск внедрения.",
+      "reason": "Wide problem definition + general characterization of interdependencies (4 risk dimensions named); 4 guiding questions + precise identification of essential problem points."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Strategies fed from upstream may overlap, have conflicting assumptions, or be measured against incomparable baselines — prompt has no rule for normalizing these before selection.",
+      "evidence": "Тебе предоставлен полный анализ ВСЕХ рыночных сегментов и ВСЕХ разработанных бизнес-стратегий по каждому сегменту.",
+      "reason": "Fails to identify ambiguous source data: assumes upstream strategy descriptions are commensurable; no instruction to flag or adjust for ambiguous/incomparable inputs."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Какая стратегия (из какого сегмента) является наилучшей в целом и почему? (Ответь на это в первую очередь).",
+      "reason": "Selects the most important branches (single best strategy / hybrid), justifies the choice, articulates pros/cons via Trade-off table and 'why they lost' reasoning."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Квантифицированная ценность: Представь ожидаемое распределение доходности (например, диапазоны NPV/IRR)... Фреймворк DICE (Duration, Integrity, Commitment, Effort).",
+      "reason": "Familiar with pros/cons of methods (NPV/IRR, DICE, sensitivity analysis, probability-weighted scenarios), right level of detail, applies reality criteria via stress-tests."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Будь строгим и иди против течения: Оспаривай оптимистичные предположения.",
+      "reason": "Operates with commonly known truths (NPV, DICE, sensitivity) — strong contrarian framing for assumptions but no counter-narrative template and no cross-domain analogy mandate."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "КРИТИЧЕСКАЯ ИНСТРУКЦИЯ: Ты должен следовать структуре Принципа Пирамиды (Пирамида Минто). Не подводи плавно к выводу. Начинай немедленно с Финальной Рекомендации («Ответ»)",
+      "reason": "Fully integrates available information; clear signals for management — Pyramid-Principle is explicitly named and structurally enforced (verdict first, then supporting analysis)."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": true,
+      "evidence": "Твоя цель — принуждать к принятию решений, быть строгим и идти против течения (contrarian)... Оспаривай оптимистичные предположения.",
+      "reason": "Persists despite pressure to reconsider — explicit contrarian, decision-forcing stance with mandate to challenge optimistic upstream assumptions."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "План немедленных действий: Операционные решения высокого уровня, сроки, критические ресурсы и метрики успеха (KPI) для немедленного отслеживания... Триггеры пересмотра.",
+      "reason": "Reaches concrete recommendation with immediate actions, KPIs, review triggers — but no explicit owner; falls short of the Score-3 anchor for action-oriented mindset."
+    }
+  },
+  "weighted_score": 2.550,
+  "verdict": "REVISE",
+  "top_issue": "Pyramid-Principle and pushback are strong, but ambiguity handling absent — no rule for normalizing potentially incomparable upstream strategy descriptions before selection.",
+  "fix_directive": "Add ambiguity-handling rule: 'before ranking, normalize strategies on horizon, baseline, and risk metric; if upstream describes a strategy ambiguously, list interpretations A/B and pick one with rationale.' Add explicit named owner per recommendation."
+}

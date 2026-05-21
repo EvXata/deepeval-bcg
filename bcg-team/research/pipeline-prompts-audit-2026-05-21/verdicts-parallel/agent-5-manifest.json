@@ -1,0 +1,15 @@
+{
+  "agent_id": 5,
+  "count": 8,
+  "prompts": [
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/51_executive_summary_presentation__executive_summary.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/49_presentation_segment__section_risks_impact.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/03_market_map__description.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/28_bu_strategy__forecasts.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/38_final_report__8_financial_roadmap.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/06_market_map__stress_test.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/35_final_report__5_comparative_analysis.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/07_market_map__hypotheses.md"
+  ],
+  "output_dir": "bcg-team/research/pipeline-prompts-audit-2026-05-21/verdicts-parallel/agent-5"
+}

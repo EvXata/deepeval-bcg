@@ -1,0 +1,57 @@
+{
+  "artifact_id": "39_marketing__ads",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "3 campaigns (Direct/Competitor/Pain) + RSA + Extensions + Targeting",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "3 campaign archetypes + ad group fanout",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "char limits enforced + RSA spec",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'Anti-consulting' positioning is mild contrarian",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured ad copy",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "ready-to-paste ads + targeting filters",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.2,
+  "verdict": "REVISE",
+  "top_issue": "Strong execution-grade ad prompt; could be improved with explicit A/B test plan",
+  "fix_directive": "Add a 'kill criteria' for each campaign (CPA threshold) so the LLM produces measurable hypotheses"
+}

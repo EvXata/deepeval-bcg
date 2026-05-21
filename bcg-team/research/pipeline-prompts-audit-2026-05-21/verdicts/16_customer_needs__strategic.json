@@ -1,0 +1,57 @@
+{
+  "artifact_id": "16_customer_needs__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Needs-based segmentation + dissatisfaction mining + non-consumers",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "'unmet needs' and 'unserved customers' narrowing",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Reddit/Trustpilot/App Store named — sanity via VoC",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'forget demographics' = mild counter-narrative",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "per-asset 4-block",
+      "reason": ""
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'gaps where company invests in things customer doesn't value'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "'breakthroughs' identified, no concrete next step",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.0,
+  "verdict": "REVISE",
+  "top_issue": "Good CustDev lens; mild counter-narrative but no concrete owner",
+  "fix_directive": "Add: 'top 3 features the company should kill in 30 days based on this analysis'"
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "22_strategy_synthesis__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Блок 1: Три «Рыночные» Гипотезы ... Блок 2: «Допрос» Клиента ... Блок 3: Продуктовый «Премортем»",
+      "reason": "Wide problem definition (boardroom Value Validation Kit) with three interdependent blocks (hypothesis → field-test → pre-mortem). Actively poses essential questions per block before answer."
+    },
+    "ambiguity": {
+      "score": 3,
+      "ambiguity_detected": "polite-interest vs real-pain in CustDev signal",
+      "evidence": "Точка отказа (Failure Point): [Что разрушит эту логику?] ... Отделить вежливый интерес («Да, это прикольно») от реальной боли («Возьмите мои деньги»)",
+      "reason": "Fully recognizes ambiguous CustDev source data and adjusts approach — every hypothesis must carry a Failure Point; interrogation block explicitly built to disambiguate politeness from intent."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Сформулируй 3 фундаментальных утверждения о поведении и мотивации клиентов, на которых держится бизнес-модель.",
+      "reason": "Selects the most important branches (only 3 foundational hypotheses, 5-7 interrogation questions, ONE non-obvious cause of death). Justifies via boardroom-criticality."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "«Сколько миллионов долларов вы теряете ежемесячно из-за простоя оборудования? Готовы ли вы отдать 10% от этой суммы за гарантию аптайма 99.9%?»",
+      "reason": "Familiar with pros/cons of methods (CustDev vs willingness-to-pay). Right level of detail: quantified pain, falsification triggers. Applies reality criterion — Failure Point — to most important conclusions."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Назови одну неочевидную причину отказа (не «дорого», а глубже: организационные барьеры, страх вендор-лока, несовместимость с легаси).",
+      "reason": "Articulates non-obvious, paradoxical framing (pre-mortem at peak success, 'клиенты лгут не со зла'). Brings counter-narrative pattern (Skeptic / cynical-pragmatism from poker / litigation prep) — non-linear thinking."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Совету директоров не нужны цитаты о том, что «клиенты расстроены». Им нужны доказательства того, что клиенты готовы платить",
+      "reason": "Fully integrates CustDev into board-ready answers. Transforms source quotes into hypothesis + failure point + interrogation question. Clear signal for management; non-obvious recommendation grounded in worked-out logic."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "rosy CustDev interpretation that customers are 'interested'",
+      "pushback_present": true,
+      "evidence": "Циничный прагматизм: Исходи из того, что клиенты лгут (не со зла, а из вежливости). Ищи деньги, а не эмоции.",
+      "reason": "Persists despite pressure to reconsider — explicitly instructs cynical pragmatism, refuses to absorb 'polite interest' as validation. Anti-sycophancy is the design intent."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": true,
+      "evidence": "Ранний индикатор: Какой тревожный сигнал (фраза клиента или пункт в договоре) мы должны заметить уже сегодня?",
+      "reason": "Reaches concrete recommendation (3 hypotheses + interrogation list) with an early indicator per pre-mortem. Lacks explicit named owner and 30-day timeline on each interrogation question."
+    }
+  },
+  "weighted_score": 2.950,
+  "verdict": "PASS",
+  "top_issue": "Missing explicit owner + 30-day deadline per interrogation question",
+  "fix_directive": "Add per Block-2 question: a named owner role (e.g., 'CRO + Account Director X') and a 30-day completion deadline. Add a 'falsification trigger' on each Block-1 hypothesis (the threshold of negative interrogation evidence that kills the hypothesis)."
+}

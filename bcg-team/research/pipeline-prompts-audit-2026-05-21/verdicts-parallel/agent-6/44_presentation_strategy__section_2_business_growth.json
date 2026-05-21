@@ -1,0 +1,57 @@
+{
+  "artifact_id": "44_presentation_strategy__section_2_business_growth",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "AGENDA TRACKER (7 разделов): [1. Executive Summary] [2. Customer Needs] [3. Business Segment] [4. Growth Hotspots] [5. Competitive Advantage] [6. Risks Assessment] [7. Value Creation Summary]",
+      "reason": "Wide problem definition via 4 Lens framework (Description / Advantage / Future / Selection) with general characterization of interdependencies between lenses. Precise per-slide problem points (TAM/SAM/SOM, moats, growth hotspots, selection rationale)."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Variable slide count (1-7 per lens) with no rule for when to use fewer slides; no instruction on handling missing data per table cell",
+      "evidence": "Создай от 1 до 7 слайдов на основе данных Description Lens. / Дополнительные слайды Description Lens (если есть данные)",
+      "reason": "Recognizes presence of ambiguous data ('если есть данные' acknowledges optionality) but does NOT adjust approach — no protocol for flagging which cells were imputed vs sourced, no instruction to surface assumptions."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Матрица Attractiveness × Feasibility: | Стратегия | Привлекательность | Реализуемость | Квадрант |",
+      "reason": "Identifies a range of options via Attractiveness × Feasibility matrix in Selection Lens. But the dominant instruction is 'Генерируй МАКСИМУМ слайдов' which pushes toward breadth over prioritization; doesn't force selection of vital-few growth hotspots."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "| TAM | | / | SAM | | / | SOM | | / | EBIT Margin | | / | LTV/CAC | |",
+      "reason": "Selects right methods (TAM/SAM/SOM, LTV/CAC, moat analysis, S-Curve, ROIC). Correct conclusions enabled by structure but no reality criteria — no requirement to sanity-check TAM vs SAM ratios, no cross-check between Growth Hotspots probabilities."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Growth Trap + риск",
+      "reason": "Generates ideas only when asked. 'Growth Trap' hint nods to non-obvious thinking but rubric is standard BCG/Tier-1 lens output. No instruction for counter-narrative framing, cross-domain analogies, or paradoxical moves."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Action Title: утверждение-вывод / Вывод: [Почему именно эта стратегия выбрана]",
+      "reason": "Action Title per slide enforces governing-thought structure. Selection Lens integrates Description + Advantage + Future into a single strategy choice with explicit rationale — fully integrates information for the essential conclusion. Clear signals for management."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "Pre-selected strategy assumed valid; Selection Lens asks 'why this strategy' rather than 'was the choice correct'",
+      "pushback_present": false,
+      "evidence": "Strategy Selection Rationale / Вывод об отборе данной стратегии",
+      "reason": "Mild reframe but mostly accepts — Selection Lens rationalizes the chosen strategy rather than stress-testing whether it's the right one. No explicit pushback instruction against weakly-grounded upstream assumptions."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "| Точка роста | Потенциал ($/₽) | Срок | Вероятность | ROIC |",
+      "reason": "Reaches concrete recommendation (selected strategy with rationale) and includes time horizon and probability per growth hotspot. But lacks named owner, no 30-day first action, no falsification trigger."
+    }
+  },
+  "weighted_score": 2.350,
+  "verdict": "REVISE",
+  "top_issue": "Breaking obviousness (2) — no counter-narrative or cross-domain framing; prompt produces standard Tier-1 lens output indistinguishable from any consultancy template",
+  "fix_directive": "Add a 'Contrarian Lens' slide per section requiring counter-narrative framing ('Conventional wisdom: X. Reality: Y. Implication: Z'), require flagging of cells where data was imputed vs sourced, replace 'Генерируй МАКСИМУМ слайдов' with 'shortest set of slides that proves the strategy choice', and add a 30-day first action + named role-owner + leading indicator to the Selection Lens output."
+}
