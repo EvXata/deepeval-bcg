@@ -1,0 +1,57 @@
+{
+  "artifact_id": "03_market_map__description",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Ключевые направляющие вопросы (Явно ответьте на каждый): В каком именно бизнес-сегменте конкурирует БЕ? Каковы связанные или смежные сегменты? Где находится неосвоенное «белое пространство»?",
+      "reason": "Wide problem definition + general characterization of interdependencies (BE, segment, adjacent, white-space). Actively asks 8 essential guiding questions before structuring — textbook level-3."
+    },
+    "ambiguity": {
+      "score": 3,
+      "ambiguity_detected": "Client-reported segment boundaries and competitor definitions may be inaccurate or self-serving",
+      "evidence": "Бросайте вызов условностям: Ставьте под сомнение заявленные клиентом границы сегмента и определения конкурентов",
+      "reason": "Fully recognizes ambiguous source data (client's stated segment boundaries) and adjusts approach by demanding Reality Check section explaining gaps and why they exist."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Какова экономика сегмента (размер, рост, прибыльность)? Как клиент и конкуренты воспринимают динамику бизнес-сегмента?",
+      "reason": "Identifies a range of options for analysis (8 guiding questions, 5 output sections) but does not instruct which branch is most important — flat coverage."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Примененные инструменты: Жизненный цикл отрасли, анализ доходности отрасли, анализ Дюпона, коэффициенты P/E, матрица привлекательности рынка, дисперсия роста",
+      "reason": "Familiar with pros/cons of methods — names specific analytical tools per section (DuPont, P/E, Five Forces, lifecycle); demands hypothesis-driven refinement; reality criteria via 'Reality check' section."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Выявляйте аномалии: Подсвечивайте неожиданные тренды прибыльности/доли и выдвигайте гипотезы о коренных причинах",
+      "reason": "Generates ideas when asked (anomalies, non-traditional competitors, white space) but no explicit 'conventional wisdom X / reality Y / implication Z' counter-narrative scaffolding. Does not require cross-domain pattern transfer."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Связь с будущим: Отмечайте инсайты... которые будут использоваться в Линзах «Преимущество» и «Будущее»",
+      "reason": "Fully integrates information across 5 sections, requires hand-off insights to downstream lenses, transforms data into answers. Pyramid-style: governing thought per section + supporting tools."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Client's stated segment definition or competitive perception may be wrong",
+      "pushback_present": true,
+      "evidence": "Вызов общепринятому мнению клиента: Подтвердите или переопределите предположения о сегменте",
+      "reason": "Explicitly instructs to challenge client's framing and redefine assumptions — anti-sycophancy hard-coded with Reality Check + Challenge sections."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Предоставьте всесторонний, провокационный отчет, который заложит железобетонный фундамент для последующих линз",
+      "reason": "Ends as 'comprehensive report foundation' — no owner, no 30-day action, no leading indicator. Pure upstream analytical scaffold; achievement stuck at 'further analysis' equivalent."
+    }
+  },
+  "weighted_score": 2.600,
+  "verdict": "PASS",
+  "top_issue": "Achievement = 1: prompt produces a foundation report with no owner / 30-day action / leading indicator; ends at 'comprehensive analysis' stage.",
+  "fix_directive": "Add a closing section '6. Гипотезы для следующего шага' requiring 3 testable hypotheses, each with named owner (CEO/CSO/Head-of-X), 30-day first verification action, and one leading indicator to track. Also add explicit counter-narrative line per section ('Conventional wisdom X / Reality Y / Implication Z') to strengthen breaking_obviousness."
+}

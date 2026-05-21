@@ -1,0 +1,57 @@
+{
+  "artifact_id": "46_presentation_segment__section_cover_landscape",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Cover + Bubble (segment in landscape) + Exec Summary",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Bubble Chart forces visual narrowing",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "TAM/SAM/SOM + 'concrete data only'",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "pure formatter",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Strategic Hypothesis + Insights Summary",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "ready slides + financial verdict",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.1,
+  "verdict": "REVISE",
+  "top_issue": "Strong segment opener; expected formatter weak on breaking/independence",
+  "fix_directive": "Inject the 'Counter-Narrative' slide pattern"
+}

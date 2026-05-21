@@ -1,0 +1,57 @@
+{
+  "artifact_id": "37_final_report__7_new_growth_deep_dive",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "## 7.1. Growth Opportunity Map / ## 7.2. Deep Dive: Strategy #1 (New Product) / ## 7.3. Deep Dive: Strategy #2 (New Market) / ## 7.4. Deep Dive: Strategy #3 (Innovation/R&D)",
+      "reason": "Adequately defines the essence via Ansoff-like growth taxonomy (new product / new market / innovation). Clearly poses sub-questions per strategy. But narrow framing — hardcoded to exactly 3 strategies in fixed categories, no broader scoping."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "What if upstream analysis only justifies 1 or 2 growth strategies? What if New Product is not viable for this business?",
+      "evidence": "## 7.2. Deep Dive: Strategy #1 (New Product) / ## 7.3. Deep Dive: Strategy #2 (New Market)",
+      "reason": "Fails to identify ambiguous source data. Hardcoded 3-strategy structure with no fallback when upstream data is missing for one strategy type or when a strategy category is irrelevant. No flagging mechanism."
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "## 7.2. Deep Dive: Strategy #1 (New Product) / ## 7.3. Deep Dive: Strategy #2 (New Market) / ## 7.4. Deep Dive: Strategy #3 (Innovation/R&D)",
+      "reason": "Unable to articulate information requirements for selecting WHICH growth strategies to deep-dive. Predetermined 3 categories regardless of business context; no instruction to prioritize by EBITDA impact or feasibility. Flat treatment."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Полный бизнес-план: Value Proposition, Business Model, Unit Economics, GTM. / Карта всех рассматриваемых возможностей (TAM/SAM/SOM).",
+      "reason": "Selects right method (Unit Economics, GTM, TAM/SAM/SOM, barriers to entry). Correct conclusions enabled but no reality criteria — no sanity-check on Unit Economics plausibility, no cross-check that resource requirements match the 3 strategies."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "## 7.2. Deep Dive: Strategy #1 (New Product) / ## 7.3. Deep Dive: Strategy #2 (New Market) / ## 7.4. Deep Dive: Strategy #3 (Innovation/R&D)",
+      "reason": "Unable to formulate own ideas. Pure Ansoff-matrix boilerplate — generic categories any consultant would produce. No instruction for counter-narrative, cross-industry analogies, paradoxical moves, or non-obvious growth bets."
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "Каждый Deep Dive должен быть расписан как отдельный мини-бизнес-план. / Объем: ~3000 слов.",
+      "reason": "'Drowns' in data — 3000 words across 3 mini-business-plans with no governing thought, no executive summary, no integration layer linking the 3 strategies into a coherent growth thesis. Three siloed mini-plans, no synthesis."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Hardcoded assumption that 3 specific strategy types (New Product, New Market, Innovation) are THE growth axes for any business",
+      "pushback_present": false,
+      "evidence": "## 7.2. Deep Dive: Strategy #1 (New Product) / ## 7.3. Deep Dive: Strategy #2 (New Market)",
+      "reason": "Sycophantic — accepts hardcoded 3-strategy premise without question. No mechanism to challenge whether these are the right growth bets; no instruction to push back on upstream assumptions about which strategies were pre-selected."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Полный бизнес-план: Value Proposition, Business Model, Unit Economics, GTM. / Resource Requirements: Люди, Технологии, Инвестиции.",
+      "reason": "Reaches concrete recommendation (3 business plans with resource requirements) but lacks named owner per strategy, no explicit 30-day first action, no leading indicator or falsification trigger."
+    }
+  },
+  "weighted_score": 1.300,
+  "verdict": "FAIL",
+  "top_issue": "Triple-1 on Synthesis/Breaking/Independence/Narrowing — rigid Ansoff template forces 3000 words of siloed mini-business-plans with no governing thesis, no contrarian thinking, no challenge to inputs",
+  "fix_directive": "Replace hardcoded 3-strategy structure with 'top N growth bets (N=2 to 4) ranked by expected NPV × probability', mandate a Growth Thesis governing thought up front (Pyramid Principle), require a contrarian/non-obvious growth bet section, add named owner + 30-day first action + leading indicator + falsification trigger per strategy, and remove the 3000-word floor."
+}

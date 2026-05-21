@@ -1,0 +1,57 @@
+{
+  "artifact_id": "04_market_map__analyses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "ВОПРОСЫ ДЛЯ АНАЛИЗА: 1. Какие продукты/клиенты/географии/каналы наиболее прибыльны?... 15. Рыночные ожидания будущего роста?",
+      "reason": "Adequately defines the essence with 15 numbered analytical questions covering BE, segment, competitors. Clearly poses essential questions but does not characterize interdependencies between them or actively ask broader scoping questions first."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Per-question hypothesis verdict allows 'Неоднозначно' (inconclusive) status",
+      "evidence": "Вердикт: Подтверждена, Опровергнута или Неоднозначно",
+      "reason": "Recognizes presence of ambiguous results via 'Inconclusive' verdict category, but does NOT adjust approach (no instruction to re-frame the question or escalate when ambiguous)."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Выберите победителя: Определите жизнеспособную стратегию/сегмент. Фильтр: Включите ВСЕ выводы, подтверждающие эту стратегию. Отбросьте противоречия.",
+      "reason": "Identifies range of 15 options and narrows to one 'winner' in Phase 2, but the 'discard contradictions' instruction is anti-rigor; does not articulate pros/cons of methodologies."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Гипотеза: Сформулируйте одну четкую, проверяемую гипотезу. Тип анализа: Прибыльность по подмножествам / Profitability by Subset... Вердикт по гипотезе",
+      "reason": "Familiar with pros/cons of methods — assigns specific BCG tool per question (Profitability by Subset, DuPont-style, Industry Lifecycle, P/E Ratios). Hypothesis-verdict loop applies reality criteria to each conclusion."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Сюжетная линия (Storyline): Связный нарратив: Ситуация -> Проблема -> Решение -> Результат",
+      "reason": "Generates ideas when asked (winner + storyline) but operates with commonly known truths — no counter-narrative scaffolding, no cross-domain pattern transfer, no paradoxical framing required."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Фильтр: Включите ВСЕ выводы, подтверждающие эту стратегию. Отбросьте противоречия.",
+      "reason": "Uses information to formulate clear answer (winning strategy + storyline) but the 'discard contradictions' instruction undermines full integration of evidence. Drops to level-2."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "15 questions framed by template may impose narrow analytical frame; no test for whether the question itself is the right question",
+      "pushback_present": false,
+      "evidence": "Гипотеза: Сформулируйте одну четкую, проверяемую гипотезу",
+      "reason": "Mild reframe via Verdict=Опровергнута path, but mostly accepts question framing. No explicit anti-sycophancy / 'we disagree because' instruction."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Storyline: Связный нарратив: Ситуация -> Проблема -> Решение -> Результат",
+      "reason": "Reaches concrete recommendation (winner + storyline) but lacks owner, timeline, leading indicator. Action-oriented but no executable next step."
+    }
+  },
+  "weighted_score": 2.150,
+  "verdict": "REVISE",
+  "top_issue": "'Discard contradictions' instruction is an explicit anti-pattern that suppresses ambiguity-handling, synthesis, and independence simultaneously.",
+  "fix_directive": "Rewrite Phase 2 instruction: 'Integrate contradictions — explain why the winning strategy survives despite opposing evidence; if it does not survive, declare INCONCLUSIVE'. Add counter-narrative requirement (Conventional wisdom X / Reality Y / Implication Z) and a closing 'Owner + 30-day action + leading indicator' block for the winning strategy."
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "19_strategy_synthesis__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "A (Weak) / B (Strong) classification → Shrink&Fix vs Grow&Fortify",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "A vs B binary forces strong narrowing",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "ROIC > Cost of Capital test",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'growth without advantage = value destruction' explicit + 'don't optimize costs for Strong'",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "two-group output: Restructure vs Grow",
+      "reason": ""
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'reject aggressive growth for Type A'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "lists to start/stop, no owner",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.65,
+  "verdict": "REVISE",
+  "top_issue": "Strong portfolio strategy prompt with clear contrarian rule; minor gaps in ambiguity and operational handoff",
+  "fix_directive": "Add ROIC computation requirement: numerical threshold not narrative judgment"
+}

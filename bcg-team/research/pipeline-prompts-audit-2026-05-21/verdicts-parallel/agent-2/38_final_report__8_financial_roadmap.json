@@ -1,0 +1,57 @@
+{
+  "artifact_id": "38_final_report__8_financial_roadmap",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "8.1. Total Value Creation Bridge ... 8.2. Consolidated P&L ... 8.3. Investment Plan ... 8.4. Implementation Roadmap",
+      "reason": "Adequately defines essence of a CFO chapter via four subsections, but extremely narrow — no instruction to characterize interdependencies (e.g., financing risk vs investment timing) or ask essential questions."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "Финансовая точность.",
+      "reason": "Fails to identify ambiguous source data — demands financial precision without instruction on how to handle ranges, sensitivity, or contradictory upstream estimates."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "План на 90 дней (Detailed Q1 plan) ... High-level plan на Year 1.",
+      "reason": "Identifies a range of options (detailed Q1 vs high-level Year 1) — some prioritization of horizon but no justification of which financial driver is the vital-few."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Детальный расчет: Как мы придем от текущей точки к целевой (сумма эффектов Core + New)",
+      "reason": "Selects right method (value bridge / P&L / investment plan = standard CFO toolkit). Correct conclusions structure but no reality-criteria or sanity-check on assumptions."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "8.1. Total Value Creation Bridge ... 8.2. Consolidated P&L ... 8.3. Investment Plan",
+      "reason": "Unable to formulate own ideas — pure CFO-chapter boilerplate with no novelty directive, no counter-narrative on financing path, no cross-domain framing."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Детальный расчет: Как мы придем от текущей точки к целевой",
+      "reason": "Uses some information for obvious solutions (value bridge → P&L → investment → roadmap). Clear approach but no governing thought, no Pyramid synthesis directive."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "upstream strategy revenue / synergy assumptions feeding the bridge",
+      "pushback_present": false,
+      "evidence": "Финансовая точность. Объем: ~1500 слов. ... Выводи СТРОГО текст главы.",
+      "reason": "Sycophantic — strict adherence mandate. No instruction to challenge upstream synergy or revenue claims feeding the value bridge."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": true,
+      "has_leading_indicator": false,
+      "evidence": "План на 90 дней (Detailed Q1 plan).",
+      "reason": "Reaches concrete recommendation (90-day Q1 plan) but lacks named owner per action, no leading indicator, no falsification trigger."
+    }
+  },
+  "weighted_score": 1.600,
+  "verdict": "FAIL",
+  "top_issue": "CFO-chapter boilerplate with no novelty, no pushback on upstream synergy assumptions, no leading indicators",
+  "fix_directive": "Add: (1) instruction to surface and push back on upstream revenue/synergy assumptions that drive the bridge; (2) require sensitivity analysis (best/base/worst NPV) as reality criterion; (3) one counter-narrative funding-path scenario; (4) named owner + leading indicator + falsification trigger per 90-day milestone."
+}

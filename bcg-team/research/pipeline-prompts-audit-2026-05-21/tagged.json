@@ -1,0 +1,410 @@
+[
+  {
+    "id": "01_enrichment__enrichment",
+    "lens": "NotLens",
+    "phase": "Research",
+    "function": "research",
+    "weighted_score": 1.45,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "02_market_map__strategic",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 1.95,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "03_market_map__description",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 2.8,
+    "verdict": "PASS"
+  },
+  {
+    "id": "04_market_map__analyses",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "analysis",
+    "weighted_score": 1.45,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "05_market_map__segment_definition",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "06_market_map__stress_test",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "stress-test",
+    "weighted_score": 2.5,
+    "verdict": "PASS"
+  },
+  {
+    "id": "07_market_map__hypotheses",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "hypothesis",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "08_description_lens__description_step",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 2.8,
+    "verdict": "PASS"
+  },
+  {
+    "id": "09_moat__strategic",
+    "lens": "Advantage",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 1.95,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "10_moat__advantage",
+    "lens": "Advantage",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 2.8,
+    "verdict": "PASS"
+  },
+  {
+    "id": "11_moat__analyses",
+    "lens": "Advantage",
+    "phase": "Diagnosis",
+    "function": "analysis",
+    "weighted_score": 1.7,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "12_moat__questions",
+    "lens": "Advantage",
+    "phase": "Diagnosis",
+    "function": "stress-test",
+    "weighted_score": 2.45,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "13_moat__hypotheses",
+    "lens": "Advantage",
+    "phase": "Diagnosis",
+    "function": "hypothesis",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "14_growth__strategic",
+    "lens": "Future",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 2.05,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "15_growth__hypotheses",
+    "lens": "Future",
+    "phase": "Diagnosis",
+    "function": "hypothesis",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "16_customer_needs__strategic",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "strategic",
+    "weighted_score": 2.0,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "17_customer_needs__target_audience",
+    "lens": "Description",
+    "phase": "Research",
+    "function": "research",
+    "weighted_score": 1.6,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "18_customer_needs__hypotheses",
+    "lens": "Description",
+    "phase": "Diagnosis",
+    "function": "hypothesis",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "19_strategy_synthesis__strategic",
+    "lens": "Options",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.65,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "20_strategy_synthesis__future_step",
+    "lens": "Future",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "21_strategy_synthesis__forecasts",
+    "lens": "Future",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "22_strategy_synthesis__hypotheses",
+    "lens": "Options",
+    "phase": "Synthesis",
+    "function": "hypothesis",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "23_strategy_synthesis__strategies_list",
+    "lens": "Options",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.8,
+    "verdict": "PASS"
+  },
+  {
+    "id": "24_strategy_synthesis__strategies_json",
+    "lens": "NotLens",
+    "phase": "Utility",
+    "function": "extraction",
+    "weighted_score": 1.15,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "25_bu_strategy__description",
+    "lens": "Description",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.8,
+    "verdict": "PASS"
+  },
+  {
+    "id": "26_bu_strategy__advantage",
+    "lens": "Advantage",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.8,
+    "verdict": "PASS"
+  },
+  {
+    "id": "27_bu_strategy__future_step",
+    "lens": "Future",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "28_bu_strategy__forecasts",
+    "lens": "Future",
+    "phase": "Synthesis",
+    "function": "strategic",
+    "weighted_score": 2.85,
+    "verdict": "PASS"
+  },
+  {
+    "id": "29_segment_distillation__segment_distillation",
+    "lens": "NotLens",
+    "phase": "Utility",
+    "function": "synthesis-utility",
+    "weighted_score": 1.75,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "30_selection__selection",
+    "lens": "Choice",
+    "phase": "Selection",
+    "function": "selection",
+    "weighted_score": 3.0,
+    "verdict": "PASS"
+  },
+  {
+    "id": "31_final_report__1_executive_summary",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-exec",
+    "weighted_score": 2.0,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "32_final_report__2_agenda",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-toc",
+    "weighted_score": 1.3,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "33_final_report__3_portfolio_view",
+    "lens": "Options",
+    "phase": "Presentation",
+    "function": "format-portfolio",
+    "weighted_score": 2.1,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "34_final_report__4_strategic_recommendations",
+    "lens": "Choice",
+    "phase": "Presentation",
+    "function": "format-gap",
+    "weighted_score": 1.6,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "35_final_report__5_comparative_analysis",
+    "lens": "Choice",
+    "phase": "Presentation",
+    "function": "format-compare",
+    "weighted_score": 1.9,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "36_final_report__6_core_business_deep_dive",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-ops",
+    "weighted_score": 2.0,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "37_final_report__7_new_growth_deep_dive",
+    "lens": "Future",
+    "phase": "Presentation",
+    "function": "format-growth",
+    "weighted_score": 1.9,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "38_final_report__8_financial_roadmap",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-finance",
+    "weighted_score": 1.85,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "39_marketing__ads",
+    "lens": "NotLens",
+    "phase": "Marketing",
+    "function": "sales-paid",
+    "weighted_score": 2.2,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "40_marketing__direct_sales",
+    "lens": "Advantage",
+    "phase": "Marketing",
+    "function": "MISFILED",
+    "weighted_score": 1.0,
+    "verdict": "FAIL"
+  },
+  {
+    "id": "41_marketing__organic",
+    "lens": "NotLens",
+    "phase": "Marketing",
+    "function": "sales-organic",
+    "weighted_score": 2.4,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "42_strategy_selection__strategy_selection",
+    "lens": "Choice",
+    "phase": "Selection",
+    "function": "selection",
+    "weighted_score": 2.2,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "43_presentation_strategy__section_1_executive_needs",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 2.1,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "44_presentation_strategy__section_2_business_growth",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 1.8,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "45_presentation_strategy__section_3_risks_value",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 2.0,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "46_presentation_segment__section_cover_landscape",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 2.1,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "47_presentation_segment__section_evolution_analyses",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 1.8,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "48_presentation_segment__section_strategies_selection",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 2.2,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "49_presentation_segment__section_risks_impact",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-deck",
+    "weighted_score": 2.0,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "50_portfolio_selection__portfolio_selection",
+    "lens": "Choice",
+    "phase": "Selection",
+    "function": "format-portfolio",
+    "weighted_score": 2.4,
+    "verdict": "REVISE"
+  },
+  {
+    "id": "51_executive_summary_presentation__executive_summary",
+    "lens": "NotLens",
+    "phase": "Presentation",
+    "function": "format-exec",
+    "weighted_score": 2.5,
+    "verdict": "REVISE"
+  }
+]

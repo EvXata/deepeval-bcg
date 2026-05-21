@@ -1,0 +1,57 @@
+{
+  "artifact_id": "41_marketing__organic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Главная цель — протестировать гипотезу бизнес-стратегии по методологии Tier-1 через вовлеченность аудитории",
+      "reason": "Adequately defines the essence (organic content for hypothesis validation via engagement). Clearly poses 5 output sections, but doesn't ask broader questions about market fit, channel-strategy interdependencies, or audience segmentation upstream."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Hypothesis-under-test may itself be poorly articulated upstream; audience segments may be loosely defined",
+      "evidence": "Тебе предоставлена гипотеза бизнес-стратегии по методологии Tier-1, а также глубокий маркетинговый анализ (сегменты ЦА, боли, страхи, JTBD)",
+      "reason": "Recognizes presence of upstream inputs (hypothesis + audience analysis) but does not adjust approach when those inputs are ambiguous or thin. Assumes inputs are well-defined."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Раздели контент на 3 ключевых вектора (Pillars)... 2 ключевые единицы контента в неделю = 8 публикаций",
+      "reason": "Selects most important branches (3 pillars, 8 posts) and justifies via validation goal. Articulates pros/cons by naming PAS vs AIDA frameworks and triggers for engagement."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Метрика валидации гипотезы (Что считаем успехом? Например: 20+ голосов в опросе, 5 запросов в ЛС, 10 сохранений)",
+      "reason": "Selects right method (engagement metrics as proxy for hypothesis validation), makes concrete numeric thresholds, but no reality-criteria check on whether those thresholds are statistically meaningful for the audience size."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Вектор Б (Provocational / Разрушение мифов): Поляризующий контент (например, почему классический консалтинг мертв, или почему 90% стратегий проваливаются)",
+      "reason": "Generates ideas when asked — provocational pillar demands myth-busting content, but does not require structured 'conventional wisdom X / reality Y / implication Z' framing across all pillars. Operates with common myths."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Цель — валидация (CustDev), поэтому вместо 'Купите наш софт' используй 'Согласны ли вы с таким подходом?'",
+      "reason": "Uses information to formulate clear, obvious solutions (content calendar + CTAs aimed at validation). Approach and answer are clear, but no Pyramid Principle integration tying all 5 sections to one governing thought."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "Hypothesis under test may be wrong; provocational pillar tests for counter-evidence",
+      "pushback_present": false,
+      "evidence": "заставит ЛПР (лиц, принимающих решения) реагировать, спорить или соглашаться, тем самым валидируя твою гипотезу",
+      "reason": "Mild reframe — provocational pillar invites disagreement from audience, but no instruction for the model to challenge the supplied hypothesis itself. Mostly accepts inputs."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "КОНТЕНТ-ПЛАН НА 4 НЕДЕЛИ... Метрика валидации гипотезы (20+ голосов в опросе, 5 запросов в ЛС, 10 сохранений)",
+      "reason": "Reaches concrete recommendation with 30-day plan and validation indicators per post, but lacks named owner (Content Lead, CMO, etc.). Action-oriented but accountability gap."
+    }
+  },
+  "weighted_score": 2.150,
+  "verdict": "REVISE",
+  "top_issue": "No counter-narrative scaffolding (despite a 'provocational' pillar) and no instruction to challenge the upstream Tier-1 hypothesis itself — anti-sycophancy gap.",
+  "fix_directive": "(1) Require Vector B posts to use explicit 'Conventional wisdom: X / Reality: Y / Therefore: Z' structure. (2) Add Section 0 'Pre-flight hypothesis sanity check' — before generating content, list 2 reasons the supplied Tier-1 hypothesis might be wrong and how the content plan tests them. (3) Add owner column (CMO / Content Lead / Junior writer) to each post in the calendar."
+}

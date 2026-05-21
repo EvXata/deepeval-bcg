@@ -1,0 +1,57 @@
+{
+  "artifact_id": "14_growth__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "5 steps: Market Velocity, Share of Growth, Cash Trap, When Growth Slows, Breakthroughs",
+      "reason": "Wide problem definition with interdependencies (growth↔advantage). Precise identification of essential problem points (cash trap, slowdown timing)."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "No directive to handle ambiguous segment boundaries or CAGR source disagreements",
+      "reason": "Fails to identify ambiguous source data — multiple CAGR sources / segment definitions go unflagged."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Захватывает ли пользователь диспропорциональную долю нового спроса?... 3 критических действия",
+      "reason": "Selects the most important branches — Share of Growth + Cash Trap test are vital few, not flat-scan."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Стресс-тест: Если рост рынка остановится завтра... Successful Advantage до замедления?",
+      "reason": "Familiar with pros/cons of methods. Applies reality criteria (stress test, cash flow vs paper profit)."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Рост сам по себе не является целью... Рост без преимущества = сжигание денег",
+      "reason": "Counter-narrative explicit: 'conventional wisdom: growth is good / reality: growth without advantage destroys value'. Cash-trap framing is paradoxical."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Вердикт: Потенциальная Звезда или Денежная Ловушка + Тайминг",
+      "reason": "Clear approach and answer (verdict per asset). But not full Pyramid Principle — governing thought across portfolio not enforced."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "No directive to challenge user-supplied growth claims or segment self-assessment",
+      "reason": "Sycophantic by default — no pushback on user's own segment/growth claims."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Выдели 3 критических действия, чтобы конвертировать рост в устойчивую прибыль",
+      "reason": "Reaches concrete recommendation (3 actions per asset) but lacks owner/timeline/leading indicator."
+    }
+  },
+  "weighted_score": 2.350,
+  "verdict": "REVISE",
+  "top_issue": "Strong analytic frame but missing ambiguity handling and anti-sycophancy directives — critical AI failure modes left open",
+  "fix_directive": "Add: (a) flag ambiguous segment/CAGR sources before classifying; (b) require pushback if user-supplied 'rost' narrative contradicts the cash-trap test; (c) add owner + 30-day action + leading indicator (e.g., 'share of incremental demand') per critical action."
+}

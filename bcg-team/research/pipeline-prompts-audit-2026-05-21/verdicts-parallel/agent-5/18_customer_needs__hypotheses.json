@@ -1,0 +1,57 @@
+{
+  "artifact_id": "18_customer_needs__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Руководству не нужна теория о болях. Им нужны гипотезы, которые подтвердят, что мы решаем реальные, а не выдуманные проблемы, и вопросы",
+      "reason": "Wide problem definition (Value Validation Kit framing) + general characterization of interdependencies (hypothesis → question → pre-mortem chain). Actively defines essential problem points."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Customer research may contain noisy signal; prompt addresses this via 'Failure Point' but no protocol for conflicting hypotheses.",
+      "evidence": "Точка отказа (Failure Point): [Что опровергнет гипотезу? Например: \"Если регулятор запретит автономные микросети...\"]",
+      "reason": "Recognizes presence of ambiguous data via explicit falsification point per hypothesis, but does NOT adjust approach when sources disagree — no protocol for hypothesis-conflict."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Три «Рыночные» Гипотезы (Market Hypotheses) ... Выдели 3 утверждения о поведении клиентов, на которых строится успех ... 5-7 вопросов",
+      "reason": "Selects the most important branches of the decision tree — forces top-3 hypotheses and top 5-7 questions; explicit 80/20 selection based on 'success-or-failure' criticality."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Премортем продукта (Product Pre-Mortem) ... Представь, что через 2 года наши продажи встали ... Индикатор раннего предупреждения",
+      "reason": "Familiar with pros/cons of methodologies. Selects effective method (pre-mortem + hypothesis testing + failure points = Bayesian-flavored). Applies reality criteria via early-warning indicators."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Назови одну неочевидную причину отказа (не \"дорого\", а глубже, например: \"Клиенты боятся вендор-лока и отсутствия контроля над данными\")",
+      "reason": "Articulates non-obvious, sometimes paradoxical recommendations — explicit 'one non-obvious death cause' clause and 'gaps between what we sell and what client buys' force counter-narrative."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Твоя задача — синтезировать результаты глубокого исследования клиентов (CustDev, JTBD, Voice of Customer) в «Набор для валидации ценности»",
+      "reason": "Fully integrates all available information. Transforms source data into answers (CustDev/JTBD/VoC → Board-grade hypotheses+questions+pre-mortem). Clear management signal; non-obvious recommendations grounded in worked logic."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Upstream product brief may overstate pain importance; prompt explicitly demands testing rather than accepting.",
+      "pushback_present": true,
+      "evidence": "Фокус: Ищи разрывы между тем, что мы продаем, и тем, что клиент покупает.",
+      "reason": "Takes initiative in difficult situations. Persists despite pressure — explicit anti-sycophancy: 'не теория о болях', 'разрывы между тем что продаем и что клиент покупает', forces falsification points."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": true,
+      "has_30day_action": false,
+      "has_leading_indicator": true,
+      "evidence": "Какой сигнал от отдела продаж (Sales) мы должны заметить уже сегодня? (Например: \"Клиенты просят убрать пункт о принудительном обновлении софта из контракта\").",
+      "reason": "Reaches concrete recommendation. Owner (Sales) named; leading indicator present (early-warning signal); but no explicit 30-day timeline binding the customer-interrogation calls."
+    }
+  },
+  "weighted_score": 2.850,
+  "verdict": "PASS",
+  "top_issue": null,
+  "fix_directive": "Optional polish: bind Block 2 (Customer Interrogation List) to a 30-day window — 'Sales must complete all 5-7 customer interviews within 30 days; report back results to Board' — to lift Achievement from 2 to 3."
+}

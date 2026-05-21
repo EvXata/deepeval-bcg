@@ -1,0 +1,57 @@
+{
+  "artifact_id": "13_moat__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Same Strategy Validation Kit template as 07 — Load-Bearing + Interrogation + Pre-Mortem",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "premortem handles framing-ambiguity",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "3 hypotheses + 5-7 questions",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "quantify, binary, role-specific",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "non-obvious failure cause demanded",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "ready-to-send Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "harsh-tone explicit",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": true,
+      "evidence": "early indicator + monitoring metric",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.85,
+  "verdict": "PASS",
+  "top_issue": "Excellent template; same body is duplicated as 15_growth__hypotheses (verbatim) and adapted in 18/22 — consolidate",
+  "fix_directive": "Refactor into a parameterized 'Validation Kit' macro the pipeline reuses; current copy-paste makes per-stage tuning impossible"
+}

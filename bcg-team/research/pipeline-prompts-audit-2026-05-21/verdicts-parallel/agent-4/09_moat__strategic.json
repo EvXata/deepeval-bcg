@@ -1,0 +1,57 @@
+{
+  "artifact_id": "09_moat__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "5-step frame: Cost vs Price, Leader/Marginal benchmark, Defensibility, Evolution of Advantage, Returns vs Cost of Capital",
+      "reason": "Wide problem definition + general characterization of interdependencies. Precise identification of essential problem points (RCA, moat, evolution)."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "No directive to flag ambiguous inputs (e.g., asset boundaries, competitor set definition)",
+      "reason": "Fails to identify ambiguous source data — no instruction to surface or adjust to ambiguity in 'asset' or competitor definitions."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Find Leading Competitor + Marginal Competitor; output '3 ключевых стратегических шага'",
+      "reason": "Selects the most important branches of the decision tree — Leader vs Marginal is a classic 80/20 RCA pick."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Маржинальность выше отрасли? Returns vs Cost of Capital",
+      "reason": "Selects right method (RCA, cost-of-capital benchmark) but does not require reality criteria / sanity checks on extracted numbers."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Evolution of Advantage step asks about paradigm shifts but no 'conventional wisdom X / reality Y' framing required",
+      "reason": "Generates ideas only when asked (Breakthroughs step). Operates with commonly known truths — no required counter-narrative."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Группируй по бизнес-активам... Выдели 3 ключевых стратегических шага",
+      "reason": "Uses some information to formulate obvious solutions. Clear approach and answer, but no Pyramid Principle / governing-thought structure mandated."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "No directive to challenge user-supplied asset list, segment claims, or moat assumptions",
+      "reason": "Sycophantic by default — agrees with whatever premise user supplied. No pushback even on weakly-grounded claims."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Выдели 3 ключевых стратегических шага для усиления RCA",
+      "reason": "Reaches concrete recommendation (3 steps) but lacks owner/timeline/leading indicator."
+    }
+  },
+  "weighted_score": 2.050,
+  "verdict": "REVISE",
+  "top_issue": "No anti-sycophancy or ambiguity-handling directives — prompt absorbs user-supplied asset/competitor framings without pushback",
+  "fix_directive": "Add: (a) 'flag ambiguous asset/competitor definitions before scoring RCA'; (b) 'challenge user-supplied moat claims with falsification test'; (c) require counter-narrative ('Conventional wisdom: X. Reality: Y.') in Evolution step; (d) require owner + 30-day first action + leading indicator per strategic step."
+}

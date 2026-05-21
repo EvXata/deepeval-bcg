@@ -1,0 +1,57 @@
+{
+  "artifact_id": "32_final_report__2_agenda",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Pure TOC with Key Question per item",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "no",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Key Question per item is mild rigor",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "pure agenda",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "agenda only",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "1-page agenda delivered",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.3,
+  "verdict": "FAIL",
+  "top_issue": "Utility prompt — not analytical; rubric mismatch as with 24/29",
+  "fix_directive": "Mark as utility/formatter category"
+}

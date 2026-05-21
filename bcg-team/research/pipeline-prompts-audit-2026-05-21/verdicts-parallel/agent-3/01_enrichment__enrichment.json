@@ -1,0 +1,57 @@
+{
+  "artifact_id": "01_enrichment__enrichment",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Step-by-Step Algorithm: 1. Analyze Brief... 2. Infer Segment... 3. Research Data (Iterative)... 4. Draft Slides",
+      "reason": "Adequately defines the essence (brief → enriched pitch deck) with explicit algorithm and 10-slide template. Clearly poses essential aspects, but does not actively ask broader questions about business model, competitive context, or strategic alternatives before structuring."
+    },
+    "ambiguity": {
+      "score": 3,
+      "ambiguity_detected": "Search results may be missing, contradictory, or unverified",
+      "evidence": "Validate via Search: Do not generate data without search validation. If a search returns no results, mark as 'Unverified'.",
+      "reason": "Fully recognizes ambiguous source data (search returning no results) and adjusts approach by mandating 'Unverified' tag + citation-of-domain for every claim. Treats hallucination risk as ambiguity."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Iterative: Problem/USP... Market/CAGR... Audience... Competitors",
+      "reason": "Identifies a range of options (5 search categories, 10 slides) but distributes attention flatly across the deck — no instruction to prioritize the most consequential branch (e.g., 'spend 50% effort on competitor gap')."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Enrich, don't invent: Base everything on the brief's core. Validate via Search.",
+      "reason": "Selects right method (search-validate-cite) and demands correct conclusions, but no reality-criteria check on numbers found (e.g., 'does this TAM pass a sanity test against parent market'). Citations help but not sufficient."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Слайд 1: Intro — Title: Generate a catchy 7-word hook headline based on USP",
+      "reason": "Unable to formulate own ideas — pitch-deck template fills (USP, TAM, competitors, monetization) with no counter-narrative scaffolding, no paradoxical framing, no cross-domain pattern transfer required. Pure consultant boilerplate."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Executive Summary: Brief Overview... Key Insight: Most shocking/important stat found via search",
+      "reason": "Uses information for clear obvious solutions (10-slide deck with one Key Insight stat). Approach and answer clear, but no Pyramid Principle integration tying all 10 slides to one governing thought; slides operate independently."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Client brief may contain incorrect business-model assumptions or unfounded USP claims",
+      "pushback_present": false,
+      "evidence": "Enrich, don't invent: Base everything on the brief's core.",
+      "reason": "Sycophantic by design — explicit instruction is to enrich the brief's premises, never to challenge them. No anti-sycophancy channel; the brief's USP is treated as given truth."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Слайд 10: Наш бренд и контакты — Next Steps: Call to action",
+      "reason": "Reaches concrete recommendation (filled pitch deck + CTA placeholder) but lacks owner, 30-day action, leading indicator. Stops at presentation artifact."
+    }
+  },
+  "weighted_score": 1.700,
+  "verdict": "FAIL",
+  "top_issue": "Breaking_obviousness=1 AND Independence=1 — 'enrich, don't invent' hard-codes sycophancy to the brief's premises, while pitch-deck template offers zero counter-narrative scaffolding.",
+  "fix_directive": "(1) Add Step 2.5 'Premise Stress-Test': identify 2 weakest assumptions in the brief and search for disconfirming evidence; if found, flag in Executive Summary. (2) Add Slide 4b 'Conventional wisdom vs Reality': search counter-evidence to the USP claim and present both sides. (3) End deck with owner + 30-day first-customer-test + leading indicator (e.g., signed LOIs, paid pilots)."
+}

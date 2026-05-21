@@ -1,0 +1,57 @@
+{
+  "artifact_id": "15_growth__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "синтезировать все результаты проведенного анализа (Линза «Преимущество», Стресс-тест, анализ аномалий) в «Набор для валидации стратегии»",
+      "reason": "Wide problem definition + general characterization of interdependencies across three upstream lenses; precise identification of essential problem points via load-bearing hypotheses + failure points + pre-mortem."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Upstream analytical results may contain conflicting signals (the prompt anticipates contradictions: 'клиенты ненавидят закрытость... но стратегия строится на закрытости')",
+      "evidence": "Ищи противоречия. Если в отчете сказано... это должно стать главным вопросом для валидации",
+      "reason": "Recognizes presence of ambiguous/conflicting data and instructs to surface it as a validation question — adjusts approach partially but does not require explicit 'we observed X could mean A or B' flagging."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Выдели 3 фундаментальных утверждения, на которых держится вся стратегия. Если хотя бы одно из них окажется ложным, стратегия рухнет.",
+      "reason": "Selects the most important branches by forcing top-3 load-bearing hypotheses; justifies the choice via failure-point logic — classic 80/20 narrowing."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Гипотеза: Четкое, фальсифицируемое утверждение... Точка отказа (Failure Point)",
+      "reason": "Selects right method (falsifiability + pre-mortem) and demands concrete numbers in interrogation questions, but does not explicitly require reality-criteria sanity checks on the hypotheses themselves."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Назови одну неочевидную причину (не 'конкуренты демпинговали', а структурный сдвиг, который мы пропустили, например, 'рынок перешел на модель Open-Source')",
+      "reason": "Explicit counter-narrative framing required: pre-mortem demands non-obvious structural-shift cause, with a worked example contrasting commonly-known vs paradoxical answer. Brings approaches from other domains (pre-mortem from decision science)."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Руководству не нужен пересказ аналитики. Им нужны гипотезы, от которых зависит жизнь компании",
+      "reason": "Fully integrates upstream lenses into 3-block board-ready output with clear governing thought (3 hypotheses) → supports (interrogation, pre-mortem). Transforms source data into action signals for senior leadership."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Strategy may rest on premises that contradict observed customer behavior",
+      "pushback_present": true,
+      "evidence": "Если в отчете сказано, что 'клиенты ненавидят закрытость системы', но стратегия строится на закрытости — это должно стать главным вопросом для валидации",
+      "reason": "Explicitly instructs the model to push back on strategy premises when they contradict report findings — anti-sycophancy hard-coded."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": true,
+      "evidence": "Индикатор раннего предупреждения: Какую метрику нужно начать отслеживать сегодня",
+      "reason": "Reaches concrete recommendation (hypotheses + questions + indicator) but lacks named owner and explicit 30-day action."
+    }
+  },
+  "weighted_score": 2.700,
+  "verdict": "PASS",
+  "top_issue": "No explicit named owner and 30-day first action — achievement dimension stops short of full level-3 anchor.",
+  "fix_directive": "In Block 3 Pre-Mortem, add a 4th field: 'Владелец индикатора + первое действие в течение 30 дней' so each early warning has an accountable owner and a concrete first move."
+}

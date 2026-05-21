@@ -1,0 +1,57 @@
+{
+  "artifact_id": "08_description_lens__description_step",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "5 sections: BU definition, Segment definition, Economics/attractiveness, Competitive landscape, Perception vs Reality + 8 explicit guiding questions",
+      "reason": "Wide problem definition + general characterization of interdependencies. Precise definition of essential problem points. Actively asks questions before structuring."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Segment boundaries, competitor set, BU autonomy claims",
+      "evidence": "Опирайтесь на гипотезы: Начните с первоначальных определений сегмента и предположений об эффективности БЕ, затем строго тестируйте и уточняйте их",
+      "reason": "Recognizes presence of ambiguous data (hypothesis-driven refinement) but does NOT explicitly require adjusting approach in a structured way — surfaces ambiguity but no triage rule."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Акцентируйте внимание на гранулярности: Детализируйте... по множеству измерений (география, продукт, потребность клиента), чтобы раскрыть скрытые паттерны",
+      "reason": "Selects the most important branches — explicit demand to find vital few drivers per dimension. Pros/cons of methodologies (DuPont, P/E, attractiveness matrix) articulated."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Анализ Пяти сил... анализ Дюпона, коэффициенты P/E... жизненный цикл отрасли",
+      "reason": "Familiar with pros/cons of methods. Right level of detail (multi-method triangulation). Applies reality criteria via 'reality check' section."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Бросайте вызов условностям: Ставьте под сомнение заявленные клиентом границы сегмента... Проверка реальностью (Reality check): Выделите разрывы, заблуждения или 'слепые зоны'",
+      "reason": "Articulates non-obvious recommendations. 'Perception vs Reality' section is explicit counter-narrative engine. Brings approaches from other domains (supply chain players as competitors)."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Связь с будущим: Отмечайте инсайты... которые будут использоваться в Линзах 'Преимущество' и 'Будущее'",
+      "reason": "Fully integrates information across 5 sections into next-lens handoff. Transforms source data into answers. Clear signals for downstream lenses."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Client-supplied segment boundaries, competitor definitions",
+      "pushback_present": true,
+      "evidence": "Вызов общепринятому мнению клиента: Подтвердите или переопределите предположения о сегменте",
+      "reason": "Explicitly takes initiative against client-supplied framings. Persists despite client view. Challenges conventions."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Предоставьте всесторонний, провокационный отчет, который заложит железобетонный фундамент для последующих линз",
+      "reason": "Reaches concrete deliverable (the foundation report) but lacks owner/timeline/leading indicator — Description Lens is analytical, not action-oriented."
+    }
+  },
+  "weighted_score": 2.850,
+  "verdict": "PASS",
+  "top_issue": "Achievement weak — analytical lens with no action handoff or 30-day next step; ambiguity surfaced but no triage rule",
+  "fix_directive": "Add: (a) at end of each section, name leading indicator that would falsify the segment-attractiveness hypothesis in 30 days; (b) structured ambiguity triage rule (e.g., 'if competitor definition ambiguous, run analysis under both interpretations and flag delta'); (c) explicit owner for each insight ('to be validated by client CFO / market intel')."
+}

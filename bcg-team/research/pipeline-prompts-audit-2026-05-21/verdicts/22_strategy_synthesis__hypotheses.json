@@ -1,0 +1,57 @@
+{
+  "artifact_id": "22_strategy_synthesis__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Same Validation Kit template as 13/15/18 — customer-focused variant",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "premortem covers framing-ambiguity",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "3 hypotheses + 5-7 questions",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "'customers lie politely, chase money'",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "non-obvious failure cause demanded",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Ready for board",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "cynical pragmatism explicit",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "early indicator from sales",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.85,
+  "verdict": "PASS",
+  "top_issue": "Variant #4 of the same Validation Kit (13/15/18/22) — strong but duplicative",
+  "fix_directive": "Same parameterization fix as 18"
+}

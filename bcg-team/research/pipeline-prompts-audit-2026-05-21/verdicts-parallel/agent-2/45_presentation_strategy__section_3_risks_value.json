@@ -1,0 +1,57 @@
+{
+  "artifact_id": "45_presentation_strategy__section_3_risks_value",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Competitive Advantage ... Risks Assessment ... Financial & Value Creation Impact ... Strategy Roadmap / Milestones ... ERP / Resources Needed",
+      "reason": "Adequately defines essence with five interdependent slide-blocks; poses essential aspects per slide but no upfront questioning of scope."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "Все данные — конкретные, из предоставленного анализа стратегии.",
+      "reason": "Fails to identify ambiguous source data — demands concrete data from upstream with no instruction on how to handle missing or contradictory inputs."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Risk Cards (1 карточка на каждый High-приоритет риск)",
+      "reason": "Identifies a range of options (H/M/L priority matrix, then deep-dive on Highs only). Some selection logic but no methodology pros/cons articulated."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "| Сценарий | Revenue (₽/$ млн) | EBITDA (₽/$ млн) | ROIC (%) | NPV | | Оптимистичный | Базовый | Пессимистичный |",
+      "reason": "Selects right method (three-scenario NPV/ROIC table). Correct conclusions structure but no reality-criteria check on financial assumptions."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Как стратегия увеличивает Switching Costs ... создаёт Network Effects ... углубляет методологический ров",
+      "reason": "Generates ideas only when asked — uses commonly known moat taxonomy (switching costs / network effects). No counter-narrative directive, no paradoxical-recommendation requirement."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Title: утверждение-вывод",
+      "reason": "Action-title pattern partially enforces Pyramid principle; clear approach but no governing-thought-three-support architecture across the section."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "strategy-synthesis assumptions on moat or revenue impact",
+      "pushback_present": false,
+      "evidence": "Все данные — конкретные, из предоставленного анализа стратегии.",
+      "reason": "Sycophantic — instructs strict adherence to upstream strategy analysis. No pushback directive even on weakly-grounded financial projections."
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "Phase 1: Quick Wins | 0-3 мес ... Индикатор раннего предупреждения: что мониторить",
+      "reason": "Action-oriented — explicit 0-3 month phase + early-warning indicator on every high-priority risk card. Resources table with timelines and criticality. Missing only a named owner column."
+    }
+  },
+  "weighted_score": 1.850,
+  "verdict": "REVISE",
+  "top_issue": "Sycophantic absorption of upstream assumptions + no counter-narrative directive — risk register and moat will reproduce upstream errors",
+  "fix_directive": "Add: (1) instruction to flag and challenge any upstream assumption that materially drives NPV/ROIC; (2) require one counter-narrative or paradoxical risk that contradicts the upstream optimism; (3) add 'Owner' column to the Resources and Phase tables."
+}

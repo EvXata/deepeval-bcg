@@ -1,0 +1,16 @@
+{
+  "agent_id": 3,
+  "count": 9,
+  "prompts": [
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/36_final_report__6_core_business_deep_dive.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/01_enrichment__enrichment.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/44_presentation_strategy__section_2_business_growth.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/19_strategy_synthesis__strategic.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/34_final_report__4_strategic_recommendations.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/50_portfolio_selection__portfolio_selection.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/42_strategy_selection__strategy_selection.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/31_final_report__1_executive_summary.md",
+    "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/29_segment_distillation__segment_distillation.md"
+  ],
+  "output_dir": "bcg-team/research/pipeline-prompts-audit-2026-05-21/verdicts-parallel/agent-3"
+}

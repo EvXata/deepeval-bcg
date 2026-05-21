@@ -1,0 +1,57 @@
+{
+  "artifact_id": "45_presentation_strategy__section_3_risks_value",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Competitive Advantage + Financial + Risks + Roadmap + Resources",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Risk Cards = vital few",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Risk Matrix H/M/L + 3 scenarios",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "pure formatter",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Titles",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Roadmap with phases + KPIs",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.0,
+  "verdict": "REVISE",
+  "top_issue": "Strong closing-section formatter; missing counter-narrative",
+  "fix_directive": "Add 'Best-Case-Wrong slide': what would have to be true for the recommendation to fail, and what early signal proves it"
+}

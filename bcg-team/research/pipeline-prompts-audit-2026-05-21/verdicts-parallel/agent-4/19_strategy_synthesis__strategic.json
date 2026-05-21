@@ -1,0 +1,57 @@
+{
+  "artifact_id": "19_strategy_synthesis__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "4 steps: Advantage & Returns diagnostic, Shrink&Fix scenario, Grow&Fortify scenario, Hidden Segments / blue ocean re-segmentation",
+      "reason": "Wide problem definition with interdependencies (growth × advantage × returns). Precise problem points (Weak/Strong typology). Asks essential questions."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "No directive to flag ambiguity in 'Returns > Cost of Capital' inputs or competitor data",
+      "reason": "Fails to identify ambiguous source data — borderline Type A/B classifications go untagged."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Раздели анализ на две группы: Кандидаты на рост и Кандидаты на реструктуризацию",
+      "reason": "Selects the most important branches via binary typology. Justifies the choice (returns vs cost of capital). Articulates pros/cons (cost optimization secondary for Type B)."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Маржинальность выше конкурентов? Растет ли доля рынка? Положительный ли FCF?",
+      "reason": "Selects right method (Returns vs Cost of Capital filter). Correct conclusions but does not apply explicit reality criteria / sanity checks on the classification."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Рост без преимущества = уничтожение стоимости... Игнорируй мелкую оптимизацию костов",
+      "reason": "Articulates non-obvious, paradoxical recommendations: 'для сильных активов оптимизация костов вторична' goes against typical CFO instinct. Counter-narrative explicit."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Для Слабых: Список того, от чего нужно отказаться... Для Сильных: Направления для агрессивных инвестиций",
+      "reason": "Clear approach and answer. Uses information to formulate solutions. But not full Pyramid — no governing thought across portfolio mandated."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "No directive to challenge user-supplied asset definitions or returns data",
+      "reason": "Sycophantic — agrees with user's asset list and self-reported returns without independent challenge."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Список того, от чего нужно отказаться (Divest/Stop doing) и на ком сфокусироваться",
+      "reason": "Reaches concrete recommendation (divest list, focus list) but lacks owner/timeline/leading indicator."
+    }
+  },
+  "weighted_score": 2.250,
+  "verdict": "REVISE",
+  "top_issue": "Strong typology and counter-narrative but no ambiguity handling and no pushback on user's returns/advantage self-assessment",
+  "fix_directive": "Add: (a) 'flag borderline Type A/B classifications and require dual-treatment'; (b) 'challenge user-supplied returns claims with cost-of-capital benchmark independent of management commentary'; (c) require owner + 30-day first action + leading indicator (e.g., 'divestiture decision gate signed in 30 days') per recommendation."
+}

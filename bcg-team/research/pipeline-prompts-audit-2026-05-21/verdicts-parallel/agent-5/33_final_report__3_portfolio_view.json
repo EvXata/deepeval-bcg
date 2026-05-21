@@ -1,0 +1,57 @@
+{
+  "artifact_id": "33_final_report__3_portfolio_view",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "3.1. Core vs New Analysis ... 3.2. Value Creation Analysis ... 3.3. Capital Allocation Audit ... 3.4. Divestment Candidates",
+      "reason": "Adequately defines the essence of the problem (portfolio diagnostic). Clearly poses questions for essential aspects (maturity-profitability matrix, ROIC, Kill list) but narrow framing — no broader-than-portfolio questions."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Maturity vs Profitability mapping ambiguous when assets are mixed-portfolio; no protocol for hybrid assets.",
+      "evidence": "no ambiguity clause in 1143 chars",
+      "reason": "Fails to identify ambiguous source data. No instruction on how to classify assets that span Core/New boundary, or how to handle missing ROIC data."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "3.4. Divestment Candidates (Кандидаты на выход) ... Что нужно закрыть или продать? (Kill list).",
+      "reason": "Selects the most important branches of the decision tree — forces explicit Kill list (top-down narrowing), capital reallocation (resource concentration), Core-vs-New (binary classification)."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Матрица портфеля (Зрелость vs Прибыльность) ... CAPEX/OPEX ... ROIC",
+      "reason": "Selects the right method (BCG/GE Matrix-style portfolio analysis with ROIC). Makes correct conclusions but does not apply reality criteria — no sanity check on ROIC numbers, no falsification trigger for Kill list decisions."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Жесткий, аудиторский стиль.",
+      "reason": "Unable to formulate own ideas — standard BCG portfolio matrix template; no contrarian instruction, no cross-domain pattern, no 'paradoxical divestment' (e.g., killing the profitable cash cow if it's a strategic trap)."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "План перенаправления освобожденного капитала в рост.",
+      "reason": "Uses some information to formulate obvious solutions. Clear approach and answer — divestment-to-growth capital reallocation is governing thread but no Pyramid Principle thesis statement enforced."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Upstream Core/New classification may be wrong; prompt accepts upstream segmentation without challenge protocol.",
+      "pushback_present": false,
+      "evidence": "no anti-sycophancy clause; accepts upstream segments",
+      "reason": "Sycophantic — agrees with whatever premise was supplied. No pushback on upstream segment definitions; no instruction to challenge 'what if Core is actually dying and New is the cash cow.'"
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Kill list ... План перенаправления освобожденного капитала в рост.",
+      "reason": "Reaches concrete recommendation but lacks owner/timeline. Kill list + capital reallocation = action-oriented but no named owner (CFO? Board?), no 30-day first divestment, no leading indicator (e.g., ROIC threshold trigger)."
+    }
+  },
+  "weighted_score": 1.700,
+  "verdict": "FAIL",
+  "top_issue": "Triple critical failure: ambiguity=1, breaking_obviousness=1, independence=1 — boilerplate BCG portfolio template with no protocol for ambiguous assets, no counter-narrative on portfolio bets, no anti-sycophancy on upstream classification.",
+  "fix_directive": "Add three mandatory clauses: (1) 'For each asset that spans Core/New, flag and choose with stated rationale'; (2) Section 3.5 'Contrarian Take': identify one asset where conventional wisdom (Core=Keep, New=Bet) is wrong and explain the inversion; (3) Section 3.6 'Owner+Trigger': name CFO/Board owner per Kill candidate, 30-day first-action (e.g., 'initiate carve-out audit'), leading indicator (ROIC threshold), falsification trigger."
+}

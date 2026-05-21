@@ -1,0 +1,57 @@
+{
+  "artifact_id": "11_moat__analyses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "ВОПРОСЫ ДЛЯ АНАЛИЗА (Линзы Преимущества / Advantage Lens): Стоимость и ценность для пользователя (I), Преимущество на основе затрат (I, II)...",
+      "reason": "Adequately defines the essence (Advantage Lens decomposed into ~18 tool-question pairs). Clearly poses questions for essential aspects, but doesn't actively prompt the analyst to frame broader interdependencies before drilling in."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Tool outputs may be inconclusive; verdict scheme includes 'Неокончательно' status",
+      "evidence": "Вердикт: Подтверждено, Опровергнуто или Неокончательно",
+      "reason": "Recognizes presence of ambiguous results via 'Inconclusive' verdict category, but does NOT adjust approach (no instruction to re-formulate hypothesis or seek more data when ambiguous)."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Выберите победителя: Определите сильнейшее стратегическое преимущество. Фильтр: Включите ВСЕ находки, подтверждающие этот сценарий",
+      "reason": "Identifies a range of options (18 tools across 6 categories) and instructs to pick a winner in Phase 2, but does not articulate pros/cons of methodologies or trade-offs between them."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Гипотеза: Сформулируйте одну четкую, проверяемую гипотезу. Тип анализа... Поиск данных (ОБЯЗАТЕЛЬНО)... Анализ: Выполните пошаговый анализ на основе найденных данных. Вердикт: Подтверждено/Опровергнуто/Неокончательно",
+      "reason": "Familiar with pros/cons of methods (names specific BCG tools per question: Scale Curve, Experience Curve, Conjoint, ABC, etc.) at right level of detail. Falsifiability via hypothesis-verdict loop applies reality criteria to each conclusion."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Storyline: Связный нарратив: Ситуация -> Проблема -> Решение -> Результат",
+      "reason": "Generates ideas when asked (storyline + filter to winning scenario) but operates with commonly known truths — no counter-narrative scaffolding, no cross-domain pattern transfer, no paradoxical framing required."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Фильтр: Включите ВСЕ находки, подтверждающие этот сценарий. Отбросьте противоречия.",
+      "reason": "Uses some information for obvious solutions — but instruction to 'discard contradictions' actively undermines synthesis quality and Pyramid Principle integration. Drops to level-2 not level-3."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "Each pre-defined hypothesis frames the question — analyst may anchor to the supplied hypothesis text",
+      "pushback_present": false,
+      "evidence": "Возможные гипотезы: «Продукты БЕ являются массовыми товарами — разброс цен очень мал...»",
+      "reason": "Mild reframe via Verdict=Опровергнуто path, but mostly accepts the supplied hypothesis text as the analytical frame. No explicit anti-sycophancy / 'we disagree because' instruction."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Storyline: Связный нарратив: Ситуация -> Проблема -> Решение -> Результат",
+      "reason": "Reaches concrete recommendation (winner + storyline) but lacks owner, timeline, leading indicator. Action-oriented but stops short of executable next step."
+    }
+  },
+  "weighted_score": 2.150,
+  "verdict": "REVISE",
+  "top_issue": "'Filter: include ALL findings that confirm this scenario, discard contradictions' is an explicit anti-pattern that degrades synthesis and damages independence by encouraging confirmation bias.",
+  "fix_directive": "Replace 'discard contradictions' with 'integrate contradictions — explain why this scenario still wins despite opposing evidence'. Add counter-narrative requirement (Conventional wisdom X / Reality Y / Implication Z). Add closing 'Next Step' block: owner + 30-day verification action + leading indicator per winning advantage."
+}

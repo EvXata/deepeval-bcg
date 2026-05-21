@@ -1,0 +1,57 @@
+{
+  "artifact_id": "06_market_map__stress_test",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Frames 'tunnel vision' breaker — 5 provocative blocks (Zap Test, Blind Spots, etc.)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": null,
+      "evidence": "'blind spots and historical bias' = explicit ambiguity probe",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "'Zap Test' (kill 1 → kill 20) forces vital-few thinking",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "logical reasoning required but no quantitative sanity criteria",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'find non-obvious entries/exits', 'asymmetry of perception' = strong counter-narrative",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured per-block — partial Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'challenge client's view, look at adversaries from other industries' — strong",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "produces hypotheses, not concrete owner/30day plan (handoff to next stage)",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.5,
+  "verdict": "PASS",
+  "top_issue": "Strong contrarian audit; designed as a probe, so achievement=1 is by design — but ensure the next stage in pipeline picks up the hypotheses",
+  "fix_directive": "Append: each block must end with 'and what would we change in the strategy today if this is true?' (1-line forced commitment)"
+}

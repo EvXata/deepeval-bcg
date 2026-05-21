@@ -1,0 +1,57 @@
+{
+  "artifact_id": "48_presentation_segment__section_strategies_selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Sections: Breakthrough Strategy Generation → Comparative Matrix → Strategy Cards → Portfolio Selection Matrix → Financial Simulations",
+      "reason": "Adequately defines the essence (Section 3 deck structure). Poses essential aspects via fixed slide types but no instruction to question whether all slides apply."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "No directive to handle ambiguity in upstream strategy generation",
+      "reason": "Fails to identify ambiguous source data — assumes strategies are well-defined and scorable on identical axes."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Sравнительный анализ стратегий (1-4 слайда)... ВАЖНО: Генерируй карточку для КАЖДОЙ стратегии — не пропускай ни одну",
+      "reason": "Identifies a range of options (1-4 comparison slides) but explicitly bans narrowing in Strategy Cards ('не пропускай ни одну') — anti-prioritization."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Comparative Strategy Matrix with Revenue/EBITDA/MS/Time/Investment/Risk/ROIC columns + Simulation table",
+      "reason": "Selects right method (multi-criteria comparison + scenario simulation). Correct conclusions structure but no reality criteria / sanity check on numbers."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Action Title: утверждение-вывод (no counter-narrative requirement)",
+      "reason": "Unable to formulate own ideas — slide template is rigid; no instruction to surface paradoxical or non-obvious findings about strategy dominance."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Title... Вывод: Какая стратегия лидирует и по каким критериям",
+      "reason": "Uses some information to formulate obvious solutions. Action-title rule helps but no Pyramid governing-thought across slides."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Assumes upstream-generated strategies are all valid and worth comparing",
+      "pushback_present": false,
+      "evidence": "Генерируй карточку для КАЖДОЙ стратегии — не пропускай ни одну",
+      "reason": "Sycophantic — explicitly forbids pushback on weak strategies. 'Don't skip any' blocks the model from filtering out non-credible options."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Strategy Card: Горизонт реализации, Требуемые инвестиции",
+      "reason": "Reaches concrete recommendation (strategy cards with parameters) but lacks owner, 30-day action, leading indicator."
+    }
+  },
+  "weighted_score": 1.600,
+  "verdict": "FAIL",
+  "top_issue": "Mandate 'do not skip any strategy' actively forbids narrowing and pushback — kills both narrowing and independence; no counter-narrative or ambiguity directives",
+  "fix_directive": "(a) Replace 'не пропускай ни одну' with 'reject strategies that fail credibility test, document rejection'; (b) require Action Title to use counter-narrative format ('Conventional wisdom: X. Reality: Y'); (c) flag ambiguity in upstream strategy definitions; (d) require owner + 30-day first milestone + leading indicator on Strategy Card; (e) require pushback section if all strategies score < threshold."
+}

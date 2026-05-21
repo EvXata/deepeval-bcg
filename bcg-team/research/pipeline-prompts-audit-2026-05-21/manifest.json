@@ -1,0 +1,512 @@
+[
+  {
+    "id": "01_enrichment__enrichment",
+    "idx": 1,
+    "group": "enrichment",
+    "name": "enrichment",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 4473,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/01_enrichment__enrichment.md"
+  },
+  {
+    "id": "02_market_map__strategic",
+    "idx": 2,
+    "group": "market_map",
+    "name": "strategic",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 2782,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/02_market_map__strategic.md"
+  },
+  {
+    "id": "03_market_map__description",
+    "idx": 3,
+    "group": "market_map",
+    "name": "description",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 10724,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/03_market_map__description.md"
+  },
+  {
+    "id": "04_market_map__analyses",
+    "idx": 4,
+    "group": "market_map",
+    "name": "analyses",
+    "webSearch": false,
+    "jsonOutput": true,
+    "length_chars": 3950,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/04_market_map__analyses.md"
+  },
+  {
+    "id": "05_market_map__segment_definition",
+    "idx": 5,
+    "group": "market_map",
+    "name": "segment_definition",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 4728,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/05_market_map__segment_definition.md"
+  },
+  {
+    "id": "06_market_map__stress_test",
+    "idx": 6,
+    "group": "market_map",
+    "name": "stress_test",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 3453,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/06_market_map__stress_test.md"
+  },
+  {
+    "id": "07_market_map__hypotheses",
+    "idx": 7,
+    "group": "market_map",
+    "name": "hypotheses",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2221,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/07_market_map__hypotheses.md"
+  },
+  {
+    "id": "08_description_lens__description_step",
+    "idx": 8,
+    "group": "description_lens",
+    "name": "description_step",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 10709,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/08_description_lens__description_step.md"
+  },
+  {
+    "id": "09_moat__strategic",
+    "idx": 9,
+    "group": "moat",
+    "name": "strategic",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 2853,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/09_moat__strategic.md"
+  },
+  {
+    "id": "10_moat__advantage",
+    "idx": 10,
+    "group": "moat",
+    "name": "advantage",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 8169,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/10_moat__advantage.md"
+  },
+  {
+    "id": "11_moat__analyses",
+    "idx": 11,
+    "group": "moat",
+    "name": "analyses",
+    "webSearch": false,
+    "jsonOutput": true,
+    "length_chars": 8055,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/11_moat__analyses.md"
+  },
+  {
+    "id": "12_moat__questions",
+    "idx": 12,
+    "group": "moat",
+    "name": "questions",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 3808,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/12_moat__questions.md"
+  },
+  {
+    "id": "13_moat__hypotheses",
+    "idx": 13,
+    "group": "moat",
+    "name": "hypotheses",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2658,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/13_moat__hypotheses.md"
+  },
+  {
+    "id": "14_growth__strategic",
+    "idx": 14,
+    "group": "growth",
+    "name": "strategic",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 2762,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/14_growth__strategic.md"
+  },
+  {
+    "id": "15_growth__hypotheses",
+    "idx": 15,
+    "group": "growth",
+    "name": "hypotheses",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2658,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/15_growth__hypotheses.md"
+  },
+  {
+    "id": "16_customer_needs__strategic",
+    "idx": 16,
+    "group": "customer_needs",
+    "name": "strategic",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 2660,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/16_customer_needs__strategic.md"
+  },
+  {
+    "id": "17_customer_needs__target_audience",
+    "idx": 17,
+    "group": "customer_needs",
+    "name": "target_audience",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 3029,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/17_customer_needs__target_audience.md"
+  },
+  {
+    "id": "18_customer_needs__hypotheses",
+    "idx": 18,
+    "group": "customer_needs",
+    "name": "hypotheses",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2764,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/18_customer_needs__hypotheses.md"
+  },
+  {
+    "id": "19_strategy_synthesis__strategic",
+    "idx": 19,
+    "group": "strategy_synthesis",
+    "name": "strategic",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 2849,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/19_strategy_synthesis__strategic.md"
+  },
+  {
+    "id": "20_strategy_synthesis__future_step",
+    "idx": 20,
+    "group": "strategy_synthesis",
+    "name": "future_step",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 8771,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/20_strategy_synthesis__future_step.md"
+  },
+  {
+    "id": "21_strategy_synthesis__forecasts",
+    "idx": 21,
+    "group": "strategy_synthesis",
+    "name": "forecasts",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 7274,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/21_strategy_synthesis__forecasts.md"
+  },
+  {
+    "id": "22_strategy_synthesis__hypotheses",
+    "idx": 22,
+    "group": "strategy_synthesis",
+    "name": "hypotheses",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2713,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/22_strategy_synthesis__hypotheses.md"
+  },
+  {
+    "id": "23_strategy_synthesis__strategies_list",
+    "idx": 23,
+    "group": "strategy_synthesis",
+    "name": "strategies_list",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 5090,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/23_strategy_synthesis__strategies_list.md"
+  },
+  {
+    "id": "24_strategy_synthesis__strategies_json",
+    "idx": 24,
+    "group": "strategy_synthesis",
+    "name": "strategies_json",
+    "webSearch": false,
+    "jsonOutput": true,
+    "length_chars": 724,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/24_strategy_synthesis__strategies_json.md"
+  },
+  {
+    "id": "25_bu_strategy__description",
+    "idx": 25,
+    "group": "bu_strategy",
+    "name": "description",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 10788,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/25_bu_strategy__description.md"
+  },
+  {
+    "id": "26_bu_strategy__advantage",
+    "idx": 26,
+    "group": "bu_strategy",
+    "name": "advantage",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 8215,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/26_bu_strategy__advantage.md"
+  },
+  {
+    "id": "27_bu_strategy__future_step",
+    "idx": 27,
+    "group": "bu_strategy",
+    "name": "future_step",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 7271,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/27_bu_strategy__future_step.md"
+  },
+  {
+    "id": "28_bu_strategy__forecasts",
+    "idx": 28,
+    "group": "bu_strategy",
+    "name": "forecasts",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 7271,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/28_bu_strategy__forecasts.md"
+  },
+  {
+    "id": "29_segment_distillation__segment_distillation",
+    "idx": 29,
+    "group": "segment_distillation",
+    "name": "segment_distillation",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 1119,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/29_segment_distillation__segment_distillation.md"
+  },
+  {
+    "id": "30_selection__selection",
+    "idx": 30,
+    "group": "selection",
+    "name": "selection",
+    "webSearch": true,
+    "jsonOutput": false,
+    "length_chars": 5548,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/30_selection__selection.md"
+  },
+  {
+    "id": "31_final_report__1_executive_summary",
+    "idx": 31,
+    "group": "final_report",
+    "name": "1. Executive Summary",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 1141,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/31_final_report__1_executive_summary.md"
+  },
+  {
+    "id": "32_final_report__2_agenda",
+    "idx": 32,
+    "group": "final_report",
+    "name": "2. Agenda",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 1240,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/32_final_report__2_agenda.md"
+  },
+  {
+    "id": "33_final_report__3_portfolio_view",
+    "idx": 33,
+    "group": "final_report",
+    "name": "3. Portfolio View",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 1143,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/33_final_report__3_portfolio_view.md"
+  },
+  {
+    "id": "34_final_report__4_strategic_recommendations",
+    "idx": 34,
+    "group": "final_report",
+    "name": "4. Strategic Recommendations",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 916,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/34_final_report__4_strategic_recommendations.md"
+  },
+  {
+    "id": "35_final_report__5_comparative_analysis",
+    "idx": 35,
+    "group": "final_report",
+    "name": "5. Comparative Analysis",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 950,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/35_final_report__5_comparative_analysis.md"
+  },
+  {
+    "id": "36_final_report__6_core_business_deep_dive",
+    "idx": 36,
+    "group": "final_report",
+    "name": "6. Core Business Deep Dive",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 1082,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/36_final_report__6_core_business_deep_dive.md"
+  },
+  {
+    "id": "37_final_report__7_new_growth_deep_dive",
+    "idx": 37,
+    "group": "final_report",
+    "name": "7. New Growth Deep Dive",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 1003,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/37_final_report__7_new_growth_deep_dive.md"
+  },
+  {
+    "id": "38_final_report__8_financial_roadmap",
+    "idx": 38,
+    "group": "final_report",
+    "name": "8. Financial Roadmap",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 796,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/38_final_report__8_financial_roadmap.md"
+  },
+  {
+    "id": "39_marketing__ads",
+    "idx": 39,
+    "group": "marketing",
+    "name": "ads",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2165,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/39_marketing__ads.md"
+  },
+  {
+    "id": "40_marketing__direct_sales",
+    "idx": 40,
+    "group": "marketing",
+    "name": "direct_sales",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 8223,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/40_marketing__direct_sales.md"
+  },
+  {
+    "id": "41_marketing__organic",
+    "idx": 41,
+    "group": "marketing",
+    "name": "organic",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 3797,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/41_marketing__organic.md"
+  },
+  {
+    "id": "42_strategy_selection__strategy_selection",
+    "idx": 42,
+    "group": "strategy_selection",
+    "name": "strategy_selection",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 2422,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/42_strategy_selection__strategy_selection.md"
+  },
+  {
+    "id": "43_presentation_strategy__section_1_executive_needs",
+    "idx": 43,
+    "group": "presentation_strategy",
+    "name": "section_1_executive_needs",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 4264,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/43_presentation_strategy__section_1_executive_needs.md"
+  },
+  {
+    "id": "44_presentation_strategy__section_2_business_growth",
+    "idx": 44,
+    "group": "presentation_strategy",
+    "name": "section_2_business_growth",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 4043,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/44_presentation_strategy__section_2_business_growth.md"
+  },
+  {
+    "id": "45_presentation_strategy__section_3_risks_value",
+    "idx": 45,
+    "group": "presentation_strategy",
+    "name": "section_3_risks_value",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 4158,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/45_presentation_strategy__section_3_risks_value.md"
+  },
+  {
+    "id": "46_presentation_segment__section_cover_landscape",
+    "idx": 46,
+    "group": "presentation_segment",
+    "name": "section_cover_landscape",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 4729,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/46_presentation_segment__section_cover_landscape.md"
+  },
+  {
+    "id": "47_presentation_segment__section_evolution_analyses",
+    "idx": 47,
+    "group": "presentation_segment",
+    "name": "section_evolution_analyses",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 6058,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/47_presentation_segment__section_evolution_analyses.md"
+  },
+  {
+    "id": "48_presentation_segment__section_strategies_selection",
+    "idx": 48,
+    "group": "presentation_segment",
+    "name": "section_strategies_selection",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 4156,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/48_presentation_segment__section_strategies_selection.md"
+  },
+  {
+    "id": "49_presentation_segment__section_risks_impact",
+    "idx": 49,
+    "group": "presentation_segment",
+    "name": "section_risks_impact",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 4077,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/49_presentation_segment__section_risks_impact.md"
+  },
+  {
+    "id": "50_portfolio_selection__portfolio_selection",
+    "idx": 50,
+    "group": "portfolio_selection",
+    "name": "portfolio_selection",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 5787,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/50_portfolio_selection__portfolio_selection.md"
+  },
+  {
+    "id": "51_executive_summary_presentation__executive_summary",
+    "idx": 51,
+    "group": "executive_summary_presentation",
+    "name": "executive_summary",
+    "webSearch": false,
+    "jsonOutput": false,
+    "length_chars": 876,
+    "file": "bcg-team/research/pipeline-prompts-audit-2026-05-21/prompts/51_executive_summary_presentation__executive_summary.md"
+  }
+]

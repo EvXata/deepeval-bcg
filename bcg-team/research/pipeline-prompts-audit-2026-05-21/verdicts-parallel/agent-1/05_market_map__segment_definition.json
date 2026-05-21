@@ -1,0 +1,57 @@
+{
+  "artifact_id": "05_market_map__segment_definition",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Раскрыть экосистему с максимальной гранулярностью (8-12 сегментов)... СТРАТЕГИЧЕСКИЕ ФИЛЬТРЫ: Core vs. Adjacent Logic... The \"Pure Play\" Validation (CRITICAL)... Evolutionary Hard Boundary",
+      "reason": "Wide problem definition + general characterization of interdependencies (Core vs Adjacent, Pure-Play rule, hard boundary); precisely identifies essential problem points and structures around them."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Revenue-share data for private companies is rarely public; players' 'segment revenue share' is itself ambiguous — prompt provides no rule for handling missing/proxy data.",
+      "evidence": "Segment Revenue Share: [Прогноз % выручки от ЭТОГО сегмента в общем обороте компании].",
+      "reason": "Fails to identify ambiguous source data: demands a single %-share number with no instruction for confidence bands, proxy methods, or fork-on-ambiguity behavior."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Правило слияния (Merge Rule): Если в потенциальном сегменте нет Pure Players... этот сегмент НЕ должен выделяться отдельно. Вы обязаны объединить его с тем сегментом, где игроки генерируют основную часть выручки.",
+      "reason": "Selects the most important branches via the explicit 70%-Pure-Play merge rule + Recommended Target (single best ROI); articulates the trade-off between granularity and merge."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Initial Scan: Примени 3 линзы (Journey, Tech Stack, Business Model)... Revenue Validation: Для каждой ниши найди топ-3 игроков. Проверь через \"Web Search Gemini\" структуру их выручки.",
+      "reason": "Familiar with pros/cons of methods (3 lenses + revenue validation), right level of detail (TAM/CAGR/profit pool); execution protocol applies reality criteria via the 70% threshold."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Дизруптивный сценарий: План входа Клиента.",
+      "reason": "Generates ideas only when asked: disruption scenario is required but no counter-narrative template ('conventional wisdom X / reality Y / implication Z') and no cross-industry analogy mandate."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Часть 1: Стратегический выбор (The Winning Bet)... Рекомендованный таргет: Единственный сегмент с наилучшим ROI для Клиента.",
+      "reason": "Fully integrates available information into clear management signal (Winning Bet first, then justification, then full landscape); Pyramid-Principle-like governing thought up front."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "Граница между сегментами — это исторически сложившийся разрыв в компетенциях.",
+      "reason": "Mild reframe (merge rule overrides naïve segmentation) but no explicit instruction to push back on the client's framing or upstream weak premises."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Вероятность победы Клиента: [X]% (Обоснование).",
+      "reason": "Reaches concrete recommendation (single target segment with win probability, Buy-vs-Build) but lacks owner/timeline/leading-indicator."
+    }
+  },
+  "weighted_score": 2.450,
+  "verdict": "REVISE",
+  "top_issue": "70%-Pure-Play heuristic is rigid and brittle for ambiguous private-company revenue data; prompt does not instruct LLM on confidence handling.",
+  "fix_directive": "Add explicit ambiguity rule for revenue-share estimates (confidence band, proxy method, or 'mark UNVERIFIED'); add counter-narrative template to Disruptive Scenario; require owner + 30-day first action + leading indicator in 'Winning Bet'."
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "23_strategy_synthesis__strategies_list",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Дивергентное создание архетипов: Low-End Disruptor ... Premium Vertical ... Platform/Ecosystem ... SaaS/Tech Utility",
+      "reason": "Wide problem definition (4 archetypes spanning the strategy space) + general characterization of interdependencies (TAM, LTV/CAC, defensibility, M&A exit). Actively asks questions before structuring."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Industry benchmarks (CAC/LTV/Churn) vary widely by sub-segment; prompt mandates real benchmarks but doesn't address conflicting source-data.",
+      "evidence": "Каждое предположение о трафике или экономике должно быть привязано к реальности и, по возможности, подкреплено найденными данными.",
+      "reason": "Recognizes presence of ambiguous data (benchmark sourcing requirement) but does NOT adjust approach when benchmarks conflict — no protocol for divergent CAC/LTV ranges across sources."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Ранжирование: Отсортируй итоговые стратегии исключительно по Оценке стратегической жизнеспособности (0-100) (от высокого к низкому).",
+      "reason": "Selects the most important branches of the decision tree. Justifies the choice via viability score (0-100); articulates pros/cons via archetype matrix and Due Diligence framing."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Сосредоточься на Ключевых Драйверах: Объем, Скорость оборота (Velocity), Юнит-экономика (AOV vs CAC) и Стоимость минимальной валидации.",
+      "reason": "Familiar with pros/cons of different methodologies. Selects effective method (Due Diligence audit + unit economics + pilot validation) with right level of detail. Applies reality criteria (benchmark citation, pilot cost, time-to-insight)."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Радикальная дифференциация: Стратегии не должны быть легкими вариациями. Это должны быть фундаментально разные бизнес-модели (Архетипы).",
+      "reason": "Articulates non-obvious, sometimes paradoxical recommendations — forced radical-differentiation across archetypes prevents incremental thinking; explicit 'market gap of incumbents' counter-narrative requirement."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Тезис выхода (Exit Thesis): Зачем стратегическому покупателю (M&A) это нужно? ... Рыночный разрыв: Какую проблему инкумбентов мы решаем?",
+      "reason": "Fully integrates all available information. Transforms source data into answers via CFO/Due-Diligence frame; clear signals for management (viability score, M&A thesis, defensibility); Pyramid-style strategy-then-supports template."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "Upstream Forecasts 1-4 may overstate market trends; CFO persona implies skepticism but no explicit override clause.",
+      "pushback_present": true,
+      "evidence": "Ты — ИИ-консультант по стратегии, действующий как строгий финансовый директор (CFO)",
+      "reason": "Mild reframe but mostly accepts — CFO Due-Diligence persona forces financial skepticism but no explicit instruction to challenge upstream forecast premises (e.g., 'if Forecast 3 conflicts with benchmark data, override Forecast 3')."
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": true,
+      "evidence": "Параметры пилота: Цель ... Стоимость: Оценочный бюджет ($) на пилот. Время до инсайта: Недели до получения результатов. Снижение рисков: Главный риск ... Решение",
+      "reason": "Capable of breakthroughs to reach the goal. Action-oriented mindset — explicit pilot cost, time-to-insight (weeks), main risk + mitigation per strategy. Leading indicator present; owner not explicit but pilot parameters give de-facto next-step structure."
+    }
+  },
+  "weighted_score": 2.800,
+  "verdict": "PASS",
+  "top_issue": null,
+  "fix_directive": "Optional polish: (1) Add explicit owner field per strategy ('Sponsor: CEO/CPO/CFO') to lift Achievement to fully scored 3; (2) Add 'Upstream Override' clause — if benchmarks contradict Forecast 1-4, override and flag — to lift Independence to 3."
+}

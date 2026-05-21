@@ -1,0 +1,57 @@
+{
+  "artifact_id": "04_market_map__analyses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "15 predefined questions covering profitability/cost/lifecycle",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule despite JSON-strict format constraint",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "15 questions flat, no priority weights",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "tools named per question; no sanity criteria, no order-of-magnitude check",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "templated Q list — no contrarian framing required",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "'select winner + filter contradictions' is mild Pyramid",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no pushback; absorbs upstream context silently",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "storyline ending → no owner, no 30-day, no leading indicator",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.45,
+  "verdict": "FAIL",
+  "top_issue": "Cookie-cutter 15-question template that produces inventoried analysis without judgment; the JSON-strict wrapper hides analytical thinness",
+  "fix_directive": "Replace 15 flat questions with a 3-question gate: (a) where does the data lie?, (b) what's the counter-narrative?, (c) what would falsify our chosen conclusion? Drop 12 questions."
+}

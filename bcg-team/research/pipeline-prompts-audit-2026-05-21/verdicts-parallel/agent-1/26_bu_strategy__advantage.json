@@ -1,0 +1,57 @@
+{
+  "artifact_id": "26_bu_strategy__advantage",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Линза «Преимущество» строго оценивает природу конкуренции... фокусируясь на затратах (cost) в сравнении с потребительской ценностью (user value)... Ключевые направляющие вопросы (Явно ответьте на каждый)",
+      "reason": "Wide problem definition + general characterization of interdependencies (cost vs value, capabilities, sustainability) with 6 explicit guiding questions before structuring."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "No rule directing the LLM on what to do when upstream Description-Lens segmentation, benchmarks, or customer insights are missing/ambiguous; only a generic 'be honest if data not found' caveat for web search.",
+      "evidence": "Входные данные: Результаты предыдущих линз... финансовые данные, бенчмарки конкурентов, клиентские инсайты, отраслевые отчеты.",
+      "reason": "Fails to identify ambiguous source data: no instruction to flag ambiguous upstream inputs or adjust approach when interpretation forks."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Исчерпывающий, приоритезированный список (основанных на затратах и на ценности, осязаемых/неосязаемых).",
+      "reason": "Identifies a range of options for analysis (prioritized lists, focus zones, divestiture candidates) but does not instruct LLM to articulate pros/cons of methodologies or justify the chosen branch."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Используйте целевые инструменты (например, кривые масштаба/опыта для затрат; конджуинт-анализ/опросы клиентов для ценности...)",
+      "reason": "Selects right methods (scale curves, conjoint) and demands evidence/sources but does not require reality criteria / sanity checks on output numbers."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Будьте гипотетически-ориентированными и контрарными: Бросайте вызов общепринятому мнению, вскрывайте скрытые аномалии",
+      "reason": "Instructs contrarian thinking and anomaly-hunting but provides no counter-narrative template ('Conventional wisdom X; reality Y; implication Z') and no cross-domain analogy requirement — generates ideas only when asked."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Подсвечивайте стратегические последствия: Как реализовать неиспользованное преимущество? Расширить/защитить его? Изменить правила игры?",
+      "reason": "Uses some information for clear conclusions through structured sections but no explicit Pyramid Principle (governing thought → 3 supports) instruction; synthesis stays descriptive."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "Бросьте вызов гипотезам: Определите упущенные из виду источники или те, что разрушаются.",
+      "reason": "Mild reframe encouraged ('challenge hypotheses') but no explicit instruction to push back on flawed upstream premises with 'we disagree because…'."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Обоснование и стратегические последствия (например, зоны фокуса, кандидаты на дивестиции).",
+      "reason": "Demands strategic implications but no owner, no 30-day first action, no leading indicator, no falsification trigger — output ends on 'further analysis' territory."
+    }
+  },
+  "weighted_score": 2.000,
+  "verdict": "REVISE",
+  "top_issue": "Ambiguity-handling rule absent: prompt does not instruct LLM to flag ambiguous upstream Description-Lens inputs or adjust approach, allowing silent interpretation.",
+  "fix_directive": "Add an explicit ambiguity-handling block ('if upstream lens output is ambiguous, list interpretations A/B/C, choose one with rationale, mark confidence'), add Pyramid-Principle synthesis instruction (governing thought first), and require concrete owner + 30-day action + leading indicator in section 4."
+}

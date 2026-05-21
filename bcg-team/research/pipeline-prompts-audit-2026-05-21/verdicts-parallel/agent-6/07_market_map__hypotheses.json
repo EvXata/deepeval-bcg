@@ -1,0 +1,57 @@
+{
+  "artifact_id": "07_market_map__hypotheses",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Раздел 1: Три «Смертельные» Гипотезы (Killer Hypotheses) / Раздел 2: Вопросы для валидации (Validation Questionnaire) / Раздел 3: «Премортем» (Pre-Mortem)",
+      "reason": "Wide problem definition (decision kit covering hypotheses, validation, pre-mortem) + general characterization of interdependencies between hypothesis, risk, and falsification trigger. Precise definition of essential problem points — actively asks questions to characterize the task."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "Strategic report inputs may be themselves uncertain; killer hypotheses inherently bet on unknowns",
+      "evidence": "Триггер провала: Какое событие докажет, что мы ошиблись?",
+      "reason": "Recognizes presence of ambiguous data — falsification triggers explicitly acknowledge that hypotheses might be wrong. But does NOT adjust approach when upstream report data is ambiguous; no protocol for flagging which hypotheses rest on weak vs strong evidence."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Сформулируй 3 ключевые гипотезы, которые лежат в основе успеха выбранной стратегии. Если хотя бы одна из них неверна — стратегия рухнет.",
+      "reason": "Selects the most important branches — explicitly demands the 3 'killer' hypotheses (load-bearing), not a flat list. Justifies the choice via falsification logic ('if any is wrong, strategy collapses'). Vital-few prioritization built in."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Вопросы не должны быть «общими». Они должны требовать цифр или бинарного ответа (Да/Нет). / Quantify the impact",
+      "reason": "Selects effective method (Killer Hypothesis + Validation + Pre-Mortem trio is rigorous decision-quality framework). Applies reality criteria — quantified impact, binary/numeric answer requirement, named stakeholder per question."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "Назови одну неочевидную причину провала, которую мы игнорируем прямо сейчас. / Не используй очевидные вещи вроде 'конкуренты сделали дешевле'. Копай глубже",
+      "reason": "Articulates non-obvious, sometimes paradoxical recommendations — Pre-Mortem explicitly demands a non-obvious failure mode and EXPLICITLY rejects the obvious answer. Counter-narrative framing built into Pre-Mortem (2030 retrospective failure)."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Цель: Заставить руководство задуматься и пойти проверять факты, а не просто кивать головой. / Вывод должен быть готов к прямой отправке (Ready-to-send email format).",
+      "reason": "Transforms source data (strategic report) into answers (decision kit). Clear signals for management with explicit purpose (make leadership verify facts, not nod). Non-obvious recommendations grounded in worked-out logic via Killer Hypothesis structure."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Upstream strategy may rest on assumptions that don't hold; report conclusions may be over-confident",
+      "pushback_present": true,
+      "evidence": "Сформулируй 3 ключевые гипотезы, которые лежат в основе успеха выбранной стратегии. Если хотя бы одна из них неверна — стратегия рухнет.",
+      "reason": "Pushes back on incorrect premises by design — the entire prompt is anti-sycophancy: surface the 3 most fragile assumptions, ask hard binary questions to stakeholders, run pre-mortem assuming failure. Persists under pressure (forces leadership to verify rather than nod)."
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": true,
+      "has_30day_action": true,
+      "has_leading_indicator": true,
+      "evidence": "Кому: [Роль, например: CTO, Head of Sales North America] / Триггер провала / Ready-to-send email format",
+      "reason": "Reaches concrete recommendation with named owner roles (CTO, Head of Sales), implicit 30-day action (send validation questionnaire now), leading indicators (binary answers from stakeholders), falsification triggers per hypothesis. Action-oriented mindset — ready-to-send format."
+    }
+  },
+  "weighted_score": 2.900,
+  "verdict": "PASS",
+  "top_issue": null,
+  "fix_directive": "Add a one-line requirement: 'For each Killer Hypothesis, rate confidence level in the underlying evidence (HIGH/MEDIUM/LOW) and explicitly flag if the strategic report's conclusion on this hypothesis is weakly grounded' — this elevates ambiguity handling from 2 to 3."
+}

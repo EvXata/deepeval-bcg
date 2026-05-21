@@ -1,0 +1,57 @@
+{
+  "artifact_id": "02_market_map__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "«Часть бизнеса является сегментом, если конкурент может прибыльно существовать в этой части рынка, не участвуя в смежных сегментах»",
+      "reason": "Wide problem definition (segmentation principle stated verbatim) with five interdependent steps from boundaries to evolution. Precisely identifies essential problem points before narrowing."
+    },
+    "ambiguity": {
+      "score": 2,
+      "ambiguity_detected": "uncertain segment boundaries between convergent and fragmenting markets",
+      "evidence": "проверь гипотезу обособленности: существуют ли успешные конкуренты, которые занимаются только этим",
+      "reason": "Recognizes presence of ambiguous segment boundaries and instructs hypothesis testing, but does not require explicit flagging of alternative interpretations."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "Какие сегменты требуют инвестиций (Breakthroughs), а какие — защиты или выхода.",
+      "reason": "Selects the most important branches (Breakthrough vs Defend vs Exit) and justifies via the BCG matrix logic. Articulates pros/cons of focus vs synergy."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Темпы роста самого сегмента (CAGR 2025–2030) ... Звезда, Дойная корова, Трудный ребенок или Собака",
+      "reason": "Familiar with pros/cons of methods (BCG matrix, cost-sharing vs segment-specific, CAGR). Right level of detail and quantitative accuracy required."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Происходит ли слияние с другими индустриями (convergence) или дробление?",
+      "reason": "Generates ideas only when asked (convergence/disruptive tech section). Operates with commonly known BCG-matrix truths; no explicit counter-narrative directive."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Стратегическое резюме: Какие сегменты требуют инвестиций (Breakthroughs), а какие — защиты или выхода.",
+      "reason": "Asks for clear approach and answer (invest/defend/exit) but no Pyramid governing thought / three-support pattern required across segments."
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": "user's self-declared segment boundaries",
+      "pushback_present": false,
+      "evidence": "проверь гипотезу обособленности",
+      "reason": "Mild reframe — asks to verify user's segment hypothesis against external evidence — but does not instruct explicit pushback or 'we disagree because' framing."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Какие сегменты требуют инвестиций (Breakthroughs), а какие — защиты или выхода.",
+      "reason": "Ends on directional recommendation only — no named owner, 30-day action, or leading indicator."
+    }
+  },
+  "weighted_score": 2.300,
+  "verdict": "REVISE",
+  "top_issue": "Textbook BCG-matrix application without counter-narrative or paradoxical-recommendation directive",
+  "fix_directive": "Require one counter-narrative finding per segment ('conventional wisdom: X / reality: Y'), one cross-industry analogy for convergence threat, and an owner + 30-day first action per Breakthrough/Defend/Exit verdict."
+}

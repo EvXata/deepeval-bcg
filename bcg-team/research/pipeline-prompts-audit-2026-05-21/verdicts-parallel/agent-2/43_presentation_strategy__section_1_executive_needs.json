@@ -1,0 +1,57 @@
+{
+  "artifact_id": "43_presentation_strategy__section_1_executive_needs",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Cover Page ... Executive Summary (1-3 слайда) ... Bubble Chart ... Customer Needs (2-3 слайда)",
+      "reason": "Adequately defines essence via slide-by-slide scaffolding; clearly poses aspects per slide, but narrow — no instruction to characterize interdependencies between sections."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "ВСЕ данные конкретные — из предоставленного анализа",
+      "reason": "Fails to identify ambiguous source data — instructs unconditional use of upstream analysis with no flagging of conflicting interpretations or gaps."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Топ-5 критических болей с количественной оценкой",
+      "reason": "Identifies a range of options (top-5 pains, JTBD per segment) but does not require justification for which one branch is most important."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "| Параметр | Значение | Источник | ... Footnotes: источники данных",
+      "reason": "Selects right method (tabular Pyramid slides with sources) and demands sourcing per slide, but no reality-criteria or sanity-check on numbers."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Action Title: конкретное утверждение-вывод (НЕ описание темы!)",
+      "reason": "Generates ideas only when asked — action-title requirement forces some conclusion-first thinking but no directive for paradoxical recommendation or cross-domain analogy."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Action Title: конкретное утверждение-вывод (НЕ описание темы!)",
+      "reason": "Pyramid-flavored action titles requested; clear approach but no explicit governing-thought / three-support structure across the full section."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "upstream strategy/segment selection assumptions",
+      "pushback_present": false,
+      "evidence": "ВСЕ данные конкретные — из предоставленного анализа",
+      "reason": "Sycophantic — explicitly forbids deviation from upstream analysis. No instruction to push back if executive summary contradicts customer-needs data."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "| Сегмент клиента | JTBD | Боль | Текущее решение | Gap | Готовность платить |",
+      "reason": "Reaches concrete recommendation (target position + attack vector) but lacks owner, 30-day timeline, or falsification trigger — this section is positioning, not action."
+    }
+  },
+  "weighted_score": 1.800,
+  "verdict": "REVISE",
+  "top_issue": "Sycophantic by design — forbids pushback against upstream and absorbs whatever framing arrives",
+  "fix_directive": "Add: 'if upstream analysis is internally inconsistent or omits a critical segment, flag the gap in the Executive Summary slide.' Add directive for one counter-narrative action title and one paradoxical pain point per Customer Needs slide. Add an owner-tag column in the attack-vector table."
+}

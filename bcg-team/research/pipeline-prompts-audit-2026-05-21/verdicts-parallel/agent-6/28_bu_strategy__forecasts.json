@@ -1,0 +1,57 @@
+{
+  "artifact_id": "28_bu_strategy__forecasts",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Прогноз 1: Эволюция границ бизнес-сегментов / Прогноз 2: Изменения в потребительских предпочтениях / Прогноз 3: Изменения в конкурентных преимуществах / Прогноз 4: Эволюция роста сегмента",
+      "reason": "Wide problem definition (4 distinct forecast axes covering segments, customers, competitive advantage, growth) with general characterization of interdependencies (Forecast 3 explicitly linked to Forecast 1). Precise problem points via History/Current/Forecast triplet."
+    },
+    "ambiguity": {
+      "score": 3,
+      "ambiguity_detected": "Future forecasts inherently ambiguous; data for 2024-2025 may conflict across sources",
+      "evidence": "Если данные неопределенны, укажи допущения.",
+      "reason": "Fully recognizes ambiguous source data and adjusts approach — explicitly requires stating assumptions when data is uncertain, mandates web search verification, requires source citation. Forecast structure itself treats uncertainty as first-class via 'weak signals' and 'wild cards'."
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "для каждой идеи создавай ветвление на 3–5 путей (постепенный, подрывной, радикальный, невозможный), оценивай осуществимость/влияние, а затем синтезируй наиболее амбициозные жизнеспособные варианты",
+      "reason": "Selects the most important branches via Tree-of-Thoughts with explicit feasibility/impact scoring, then synthesizes the most ambitious viable options. Articulates pros/cons of analytical methodologies (Christensen vs Thiel vs Bezos vs Musk vs VC)."
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "Используй надежные источники данных (цитируй, если возможно), логические рассуждения, реальные примеры и возникающие технологии для подрыва. / Критикуй с противоположных точек зрения, чтобы выявить скрытые подрывы.",
+      "reason": "Familiar with pros/cons of different methodologies (SCAMPER, inversion, PO, Tree-of-Thoughts). Applies reality criteria — VC skeptic persona + 'critique from opposing viewpoints' + mandatory citations + assumption logging."
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "инверсия ('что если мы сделаем наоборот?'), операторы провокации (PO: 'PO: клиенты платят нам за то, чтобы НЕ использовать продукт'), случайные аналогии из других индустрий",
+      "reason": "Articulates non-obvious, sometimes paradoxical recommendations and explicitly brings approaches from other domains (non-linear thinking). PO operators, inversion, blue ocean cross-industry combinations, wild cards — counter-narrative framing built into the method."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Будь кратким, опирайся на доказательства и делай выводы применимыми на практике. / Обеспечь сбалансированный, глубокий анализ с уклоном в смелые, трансформационные идеи.",
+      "reason": "Uses information to formulate clear approach and answer per forecast. But no governing-thought-then-3-supports Pyramid scaffold, no integrated cross-forecast synthesis section — 4 forecasts emitted side-by-side without a 'so what for management' integration layer."
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": "Industry definition placeholder could be too narrow or pre-loaded with assumptions",
+      "pushback_present": true,
+      "evidence": "скептичный венчурный капиталист (VC) / Критикуй с противоположных точек зрения, чтобы выявить скрытые подрывы.",
+      "reason": "Pushes back on incorrect premises via mandatory skeptical VC persona and 'critique from opposing viewpoints' instruction. Persona stack designed to surface non-consensus views; web search mandated to verify rather than accept training knowledge."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": true,
+      "evidence": "Выяви слабые сигналы и сценарии 'джокеров' (wild cards).",
+      "reason": "Reaches concrete recommendation (4 forecasts with predictions + rationale) and weak signals function as leading indicators. But lacks named owner and 30-day first action — forecasts are analytical, not action-oriented."
+    }
+  },
+  "weighted_score": 2.750,
+  "verdict": "PASS",
+  "top_issue": null,
+  "fix_directive": "Add a 5th compilation section: 'Cross-Forecast Synthesis' that integrates the 4 forecasts into a single governing thesis with 3 supports (Pyramid Principle), plus a 'Watch List' of 3-5 weak signals as 30-day-cadence leading indicators with named role-owner (e.g., Head of Strategy)."
+}

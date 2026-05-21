@@ -1,0 +1,57 @@
+{
+  "artifact_id": "32_final_report__2_agenda",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "Pre-fixed 7-chapter ToC with Key Question per chapter",
+      "reason": "Adequately defines the essence (an agenda) but framing is rigid — no instruction to question whether 7 chapters are right for the engagement."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "No directive for ambiguity in upstream content",
+      "reason": "Fails to identify ambiguous source data — assumes the 7-chapter structure fits any engagement."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Per-chapter 1-2 sentence summary + Key Question",
+      "reason": "Identifies a range of options (chapters) but does not require selecting/justifying which are most important."
+    },
+    "rigor": {
+      "score": 1,
+      "evidence": "Объем: 1 страница",
+      "reason": "No analytical method selected — this is pure formatting. No reality criteria applied."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Standard ToC template with no provocation",
+      "reason": "Unable to formulate own ideas — locked into a template; no counter-narrative possible."
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "Маркированный список глав с описанием",
+      "reason": "'Drowns' in template structure. No governing thought → 3 supports. Cannot draw conclusions — it's an agenda, not a synthesis."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "The 7-chapter structure is hardcoded into the prompt regardless of engagement type",
+      "pushback_present": false,
+      "evidence": "Структура документа: 1...7. (hardcoded)",
+      "reason": "Sycophantic — agrees with hardcoded 7-chapter premise even if the engagement doesn't need 'New Growth Engines' or 'Portfolio View'."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Выводи СТРОГО текст главы",
+      "reason": "Attacks obstacles (formatting strictness) rather than producing a strategic result — there is no recommendation here."
+    }
+  },
+  "weighted_score": 1.250,
+  "verdict": "FAIL",
+  "top_issue": "Pure formatting prompt with zero analytical content — locks 7 hardcoded chapters regardless of engagement and forbids any judgement on chapter relevance",
+  "fix_directive": "Either (a) accept this is a deterministic template and move it out of the LLM stack into a string template, OR (b) instruct the model to (i) propose chapter list conditional on engagement type, (ii) flag chapters that don't apply, (iii) include burning-problem-driven Key Question per chapter rather than generic ones."
+}

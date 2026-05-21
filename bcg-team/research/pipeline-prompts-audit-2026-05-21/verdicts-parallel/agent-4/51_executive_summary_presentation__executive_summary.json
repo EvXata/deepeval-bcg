@@ -1,0 +1,57 @@
+{
+  "artifact_id": "51_executive_summary_presentation__executive_summary",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "SCQA-extended: Situation → Complication → Key Question → Answer → 3 Supports → Implications",
+      "reason": "Adequately defines the essence (exec summary structure). Poses essential aspects (situation/complication) but no instruction to question scope before structuring."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "All data and claims must come from the input — do NOT invent numbers",
+      "reason": "Anti-hallucination rule present but no directive to flag ambiguous or contradictory data in the input deck."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Keep each slide tight: 3-5 bullets per section max",
+      "reason": "Identifies a range of options (3-5 bullets) but does not instruct selection of vital few supports — flat budget per section."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "All data and claims must come from the input — do NOT invent numbers",
+      "reason": "Selects right method (faithful summarization) but no reality criteria — no sanity check that pyramid governing thought actually follows from supports."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "No instruction to surface paradoxical or non-obvious findings from the deck",
+      "reason": "Unable to formulate own ideas — strict 'only what's in input' rule forbids the model from generating any breaking-obviousness insight."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "BCG Pyramid: Situation → Complication → Key Question → Answer → 3 Supports → Implications",
+      "reason": "Pyramid Principle explicit. Governing thought → 3 supports → implications. Clear signals for management."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "All data and claims must come from the input",
+      "reason": "Sycophantic by design — the prompt explicitly forbids deviation from input, blocking any pushback even on flawed input premises."
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Implications & Next Steps (what happens next)",
+      "reason": "'Next steps' phrasing is vague — no owner, no 30-day action, no leading indicator required."
+    }
+  },
+  "weighted_score": 1.750,
+  "verdict": "FAIL",
+  "top_issue": "Synthesis structure is strong but breaking_obviousness, independence, achievement, and ambiguity are all blocked by 'only what's in input' rule + no escalation path",
+  "fix_directive": "Add: (a) 'if input contains ambiguity, surface it in Complication'; (b) 'allow pushback in Complication if input premises are weak — cite which'; (c) require Implications to include named owner + 30-day first action + leading indicator extracted from input; (d) allow surfacing non-obvious/paradoxical finding from input even if not explicit in the source deck."
+}

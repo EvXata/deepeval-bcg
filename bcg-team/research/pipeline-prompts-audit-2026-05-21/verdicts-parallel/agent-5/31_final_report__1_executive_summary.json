@@ -1,0 +1,57 @@
+{
+  "artifact_id": "31_final_report__1_executive_summary",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "1.1. The Strategic Storyline ... Контекст / Big Idea / Value at Stake / Key Pillars ... 1.2. The Call to Action",
+      "reason": "Adequately defines the essence of the problem. Clearly poses questions to identify essential aspects (storyline, value-at-stake, call-to-action) but no broad-then-narrow framing."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Upstream synthesis may contain conflicting findings; prompt offers zero protocol to handle them.",
+      "evidence": "no ambiguity-handling clause anywhere in 1141 chars",
+      "reason": "Fails to identify ambiguous source data. No instruction on what to do when upstream pillars contradict or when value-at-stake number is uncertain."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Key Pillars: 3-4 основных направления (Core Optimization + New Growth + Divestment).",
+      "reason": "Identifies a range of options for analysis — forces 3-4 pillars but no criteria for selecting which 3-4."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Цифры в каждом абзаце.",
+      "reason": "Selects the right method (Pyramid Principle exec summary). Makes correct conclusions but does not apply reality criteria — no sanity check on EBITDA Impact number, no falsification trigger."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Big Idea: Главное стратегическое решение (например, Pivot от \"Исполнения\" к \"Валидации\").",
+      "reason": "Unable to formulate own ideas — 'Big Idea' label without contrarian/counter-narrative instruction. No 'conventional wisdom X, reality Y' framing required."
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "Big Idea ... Value at Stake ... Key Pillars: 3-4 основных направления",
+      "reason": "Uses some information to formulate obvious solutions. Clear approach and answer — Big Idea + pillars approximates Pyramid Principle but governing-thought-then-3-supports not enforced; no MECE check."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Upstream Burning Platform framing may be wrong; prompt offers no override protocol.",
+      "pushback_present": false,
+      "evidence": "no anti-sycophancy clause; prompt accepts upstream 'Burning Platform' as given",
+      "reason": "Sycophantic — agrees with whatever premise was supplied. No pushback even on weakly-grounded claims; no instruction to challenge the upstream burning-platform diagnosis."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "1.2. The Call to Action — Что нужно утвердить прямо сейчас? Почему промедление стоит денег (Cost of Inaction).",
+      "reason": "Reaches concrete recommendation but lacks owner/timeline. Call to Action + Cost of Inaction is action-oriented but no named owner, no leading indicator, no falsification trigger."
+    }
+  },
+  "weighted_score": 1.600,
+  "verdict": "FAIL",
+  "top_issue": "Critical failure modes triple-stacked: ambiguity=1, breaking_obviousness=1, independence=1 — exec summary prompt is purely formatting discipline with zero protocol for ambiguity, contrarian framing, or anti-sycophancy.",
+  "fix_directive": "Add three mandatory clauses: (1) 'If upstream pillars conflict, flag in 1.1 and choose with stated rationale'; (2) Big Idea MUST be expressed as 'Conventional wisdom: X. Reality: Y. Implication: Z' counter-narrative; (3) Section 1.2 must include named owner + 30-day first action + leading indicator + falsification trigger."
+}

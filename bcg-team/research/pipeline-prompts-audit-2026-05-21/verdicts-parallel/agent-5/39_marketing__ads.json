@@ -1,0 +1,57 @@
+{
+  "artifact_id": "39_marketing__ads",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "1. СТРАТЕГИЯ КАМПАНИЙ ... 2. ГРУППЫ ОБЪЯВЛЕНИЙ ... 3. ОБЪЯВЛЕНИЯ ... 4. РАСШИРЕНИЯ ... 5. РЕКОМЕНДАЦИИ ПО ТАРГЕТИНГУ",
+      "reason": "Adequately defines the essence of the problem (Google Ads tactical brief). Clearly poses questions for essential aspects but narrow framing — does not interrogate whether paid search is the right channel."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "Upstream JTBD/segments may not map cleanly to keyword intent; no protocol for handling ambiguous audience signals.",
+      "evidence": "no ambiguity clause; prompt accepts upstream analysis at face value",
+      "reason": "Fails to identify ambiguous source data. No instruction on handling segment overlap or keyword-intent ambiguity (Direct vs Competitor vs Pain campaigns may cannibalize)."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Раздели рекламу на 3 логические кампании: Кампания А (Direct/Intent) ... Кампания Б (Competitor/Alternative) ... Кампания В (Pain-Based)",
+      "reason": "Identifies a range of options for analysis — three campaign types listed but no prioritization (which campaign gets budget first, which is highest expected ROI)."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Headlines (Заголовки): до 30 символов. Descriptions (Описания): до 90 символов.",
+      "reason": "Selects the right method (RSA structure, character limits, sitelinks/callouts/extensions). Makes correct conclusions but does not apply reality criteria — no CTR/CPC benchmarks, no quality-score sanity checks."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "Акцентируй внимание на \"Анти-консалтинге\" и \"Гарантии исполнения\".",
+      "reason": "Unable to formulate own ideas — boilerplate Google Ads template with generic copywriting tactics; 'Anti-consulting' is a positioning slogan not a counter-narrative; no cross-domain pattern."
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "Используй динамическую вставку ключевых слов (где уместно).",
+      "reason": "\"Drowns\" in data. Tactical execution checklist with no management signal — no governing thought, no Pyramid Principle, no integrated thesis on why these campaigns will win."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Upstream may assume Google Ads is right channel; prompt does not challenge channel choice or budget assumption.",
+      "pushback_present": false,
+      "evidence": "Используй их, чтобы создать релевантные объявления для каждой стадии воронки.",
+      "reason": "Sycophantic — agrees with whatever premise was supplied. No pushback even on weakly-grounded claims; accepts that Google Ads is the right tactic without testing."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Формулируй призывы к действию (CTA): \"Забронировать демо\", \"Узнать цену\", \"Снизить риски\".",
+      "reason": "Reaches concrete recommendation but lacks owner/timeline. Output is shippable ad copy (concrete artifact) but no campaign owner, no 30-day budget plan, no CTR/CPC leading indicator with falsification trigger."
+    }
+  },
+  "weighted_score": 1.400,
+  "verdict": "FAIL",
+  "top_issue": "Quadruple critical failure: ambiguity=1, breaking_obviousness=1, synthesis=1, independence=1 — prompt is a tactical Google Ads template with zero strategic challenge layer, no counter-narrative, and no anti-sycophancy on channel choice.",
+  "fix_directive": "Add Section 0 'Channel Validation': prompt must first justify why Google Ads is right vs LinkedIn/ABM/Direct given B2B Enterprise SaaS context — with explicit pushback if CAC math doesn't work. Add Section 6 'Campaign Hypothesis': frame each campaign as 'Conventional wisdom: X. Counter-bet: Y. Falsification trigger: Z (CTR < N%, kill after 14 days)'. Add owner + 30-day budget + leading-indicator (CTR/CPC/CPL) per campaign."
+}

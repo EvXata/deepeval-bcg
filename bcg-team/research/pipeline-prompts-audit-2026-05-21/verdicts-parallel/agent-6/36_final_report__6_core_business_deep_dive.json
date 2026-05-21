@@ -1,0 +1,57 @@
+{
+  "artifact_id": "36_final_report__6_core_business_deep_dive",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 2,
+      "evidence": "## 6.1. The Value Drivers Overview / ## 6.2. Driver #1: Pricing Strategy / ## 6.3. Driver #2: Operational Efficiency / ...",
+      "reason": "Adequately defines the essence via a fixed 5-driver scaffold (pricing, ops, sales, retention, cross-sell). Clearly poses sub-questions but framing is narrow — assumes the 5 drivers are correct without asking essential 'why these five?' questions."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "No instruction on what to do if upstream data lacks numbers for one of the five drivers or if a driver doesn't apply to the business",
+      "evidence": "Цифры, KPI, сроки. / Максимальная детализация каждого драйвера.",
+      "reason": "Fails to identify ambiguous source data. Demands KPIs and numbers per driver with no fallback when upstream is silent or contradictory. Single mandatory taxonomy with no flagging protocol."
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "Обзор 5 ключевых драйверов роста Core-бизнеса.",
+      "reason": "Unable to articulate information requirements — hardcoded to exactly 5 drivers regardless of business context. Doesn't force the agent to pick the vital few; treats all 5 with equal weight. No prioritization logic."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "Гипотезы, расчет эффекта, план изменений.",
+      "reason": "Selects right method (driver decomposition) per driver and asks for impact calculation. But no reality criteria (no requirement to sanity-check % impact, no cross-check that drivers sum coherently)."
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "## 6.7. Other Initiatives / Гигиенические улучшения.",
+      "reason": "Unable to formulate own ideas. Pure boilerplate driver taxonomy any consulting firm uses. Zero instruction for counter-narrative, paradoxical moves, or non-obvious approaches. 'Hygiene improvements' bucket signals generic thinking."
+    },
+    "synthesis": {
+      "score": 1,
+      "evidence": "Максимальная детализация каждого драйвера. / Объем: ~2500 слов.",
+      "reason": "'Drowns' in data — explicitly demands maximum detail and 2500 words across 7 sections with no governing thought, no executive summary, no Pyramid Principle scaffold. Forces depth over synthesis."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Hardcoded assumption that 5 specific drivers (pricing, ops, sales, retention, cross-sell) are THE Core Business levers, regardless of business model",
+      "pushback_present": false,
+      "evidence": "Обзор 5 ключевых драйверов роста Core-бизнеса.",
+      "reason": "Sycophantic — agrees with the hardcoded 5-driver premise. No mechanism to challenge whether these are the right drivers for the specific BU; no instruction to push back on upstream gaps."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "Цифры, KPI, сроки.",
+      "reason": "Reaches concrete recommendation (per-driver KPIs and timelines requested) but lacks named owner, no explicit 30-day first action, no leading indicator or falsification trigger."
+    }
+  },
+  "weighted_score": 1.300,
+  "verdict": "FAIL",
+  "top_issue": "Drowns in data (Synthesis=1) and rigid 5-driver taxonomy (Narrowing=1, Independence=1, Breaking=1) — forces verbose generic output with no governing thought",
+  "fix_directive": "Replace fixed 5-driver list with a 'top 3 drivers by EBITDA impact' selection step, mandate a governing thought + Pyramid Principle exec summary at top, require counter-narrative for at least one driver, add named owner + 30-day action + leading indicator per driver, and remove the 2500-word minimum (replace with 'shortest version that delivers the answer')."
+}

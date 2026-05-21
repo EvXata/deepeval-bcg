@@ -1,0 +1,2909 @@
+{
+  "01_enrichment__enrichment": {
+    "artifact_id": "01_enrichment__enrichment",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Strictly follow this structure (10-slide pitch deck template)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no instruction to flag unverifiable/ambiguous brief inputs",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "10 slides equal weight, no '20% drives 80%' triage",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "'mark as Unverified' + citation rule = method discipline; no sanity check",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "generic pitch-deck filler; no counter-narrative demand",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured slide template → useful but not Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no anti-sycophancy: takes brief as ground truth",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ends on 'Next Steps' + 'Contact' placeholder — no owner, no 30-day",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.45,
+    "verdict": "FAIL",
+    "top_issue": "Pitch-deck filler prompt with no contrarian framing, no ambiguity rules, no concrete next step — produces generic decks indistinguishable from any AI",
+    "fix_directive": "Add (1) 'flag if brief is missing X/Y' rule, (2) demand one counter-narrative slide ('conventional wisdom vs reality'), (3) require 30-day owner+KPI on slide 10"
+  },
+  "02_market_map__strategic": {
+    "artifact_id": "02_market_map__strategic",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "5-step deconstruction with 'segment boundary test' and 'pure player' check",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no rule for ambiguous segment boundaries",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "explicit 'High Reward Potential' filter + Strong/Weak segments",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "BCG matrix logic + CAGR + cost sharing — methods named, no sanity criteria",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'merge with other industries' question forces some breaking",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "per-segment structure + strategic summary — partial Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no anti-sycophancy; doesn't challenge client's stated segments",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "'3 critical actions' but no named owner / 30-day / falsification",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.95,
+    "verdict": "REVISE",
+    "top_issue": "Solid Tier-1 framework but missing ambiguity handling, anti-sycophancy, and concrete owner/timeline — needs the BCG Action Mode discipline",
+    "fix_directive": "Add (1) 'if client's stated segment boundary contradicts cost-structure evidence, declare disagreement explicitly', (2) require owner+30day+leading-indicator on each of the 3 actions"
+  },
+  "03_market_map__description": {
+    "artifact_id": "03_market_map__description",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Detailed BU definition + segment + adjacent + white space — wide-to-narrow framing",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "'challenge assumptions, find anomalies' = partial recognition",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Granularity by geo/product/customer + 80/20 anomaly hunt",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "Lifecycle/DuPont/P-E ratios/5 forces — explicit tools named",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'challenge conventional wisdom about segment' + 'unexpected profitability trends'",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Pyramid-style 5-section output for senior leadership",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'challenge client's stated boundaries; investigate non-standard competitors'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "Pure analytical lens — no owner, no 30-day, no falsification trigger",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.8,
+    "verdict": "PASS",
+    "top_issue": "Excellent Description Lens prompt; only gap is achievement (no action discipline) — this is acceptable for a diagnostic lens but should hand off to a synthesis step",
+    "fix_directive": "Append a 'Last block: 3 hypotheses from this analysis that the next lens must test, with falsification triggers'"
+  },
+  "04_market_map__analyses": {
+    "artifact_id": "04_market_map__analyses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "15 predefined questions covering profitability/cost/lifecycle",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule despite JSON-strict format constraint",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "15 questions flat, no priority weights",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "tools named per question; no sanity criteria, no order-of-magnitude check",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "templated Q list — no contrarian framing required",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "'select winner + filter contradictions' is mild Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no pushback; absorbs upstream context silently",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "storyline ending → no owner, no 30-day, no leading indicator",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.45,
+    "verdict": "FAIL",
+    "top_issue": "Cookie-cutter 15-question template that produces inventoried analysis without judgment; the JSON-strict wrapper hides analytical thinness",
+    "fix_directive": "Replace 15 flat questions with a 3-question gate: (a) where does the data lie?, (b) what's the counter-narrative?, (c) what would falsify our chosen conclusion? Drop 12 questions."
+  },
+  "05_market_map__segment_definition": {
+    "artifact_id": "05_market_map__segment_definition",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Execution protocol with Initial Scan → Revenue Validation → Merge & Purge",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "'Pure Play 70% threshold' = explicit rule for resolving boundary ambiguity",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "'1 winning bet' + Target/Core/Adjacent priority",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "70% Pure-Player revenue test as falsification criterion = strong rigor",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'merge segments that don't have pure players' = paradoxical/counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Part 1 (winning bet) → Part 2 (deep dive) → Part 3 (landscape): full Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "70% rule forces the analyst to override its own initial draft of 15 niches",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "'Probability of Client Win %' + 'Disruptive Scenario' but no 30-day owner",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "Strongest segmentation prompt in the pipeline — minor gap is concrete owner/timeline at the end",
+    "fix_directive": "Add a final 'Right-to-Win 30-day pilot' block: owner, budget, leading indicator that confirms/disconfirms the bet within 30 days"
+  },
+  "06_market_map__stress_test": {
+    "artifact_id": "06_market_map__stress_test",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Frames 'tunnel vision' breaker — 5 provocative blocks (Zap Test, Blind Spots, etc.)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "'blind spots and historical bias' = explicit ambiguity probe",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "'Zap Test' (kill 1 → kill 20) forces vital-few thinking",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "logical reasoning required but no quantitative sanity criteria",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'find non-obvious entries/exits', 'asymmetry of perception' = strong counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured per-block — partial Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'challenge client's view, look at adversaries from other industries' — strong",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "produces hypotheses, not concrete owner/30day plan (handoff to next stage)",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.5,
+    "verdict": "PASS",
+    "top_issue": "Strong contrarian audit; designed as a probe, so achievement=1 is by design — but ensure the next stage in pipeline picks up the hypotheses",
+    "fix_directive": "Append: each block must end with 'and what would we change in the strategy today if this is true?' (1-line forced commitment)"
+  },
+  "07_market_map__hypotheses": {
+    "artifact_id": "07_market_map__hypotheses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Killer Hypotheses + Validation Questions + Pre-Mortem = CSO decision kit",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "premortem forces 'what if our framing is wrong'",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "3 hypotheses (vital few) + 5-7 validation questions",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "'quantify impact', 'binary Yes/No', specific roles — high rigor",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'name one NON-OBVIOUS cause of failure' explicit",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Ready-to-send format = forced Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "designed to make management verify, not nod",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "validation questions are sent to specific roles, but no 30-day deadline",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "Excellent decision-kit pattern; minor gap is explicit 30-day deadline on each validation question",
+    "fix_directive": "Add a 'response-due-by' date column to the Interrogation List (e.g., 'CTO must respond in 14 days or we proceed with assumption')"
+  },
+  "08_description_lens__description_step": {
+    "artifact_id": "08_description_lens__description_step",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Near-identical body to 03_market_map__description (Description Lens)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 03",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.8,
+    "verdict": "PASS",
+    "top_issue": "DUPLICATE: ~99% identical body to 03_market_map__description and 25_bu_strategy__description (3 copies of Description Lens with cosmetic header diffs)",
+    "fix_directive": "Pipeline-level fix: consolidate 03/08/25 into one shared prompt + 3 wrappers that vary only by output-binding instructions (don't paste the 10K-char body 3 times)"
+  },
+  "09_moat__strategic": {
+    "artifact_id": "09_moat__strategic",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "RCA decomposition: Cost vs Price, Leading vs Marginal, Defensibility, Evolution",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "Leading vs Marginal Competitor = useful narrowing",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "named: scale, switching costs, patents — no sanity check",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'evolution of advantage' + breakthroughs question",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "per-asset structured verdict",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no anti-sycophancy on client's stated moat",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "3 strategic steps but no owner / 30-day",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.95,
+    "verdict": "REVISE",
+    "top_issue": "Solid moat analysis but doesn't challenge the client's belief about their own moat — high sycophancy risk",
+    "fix_directive": "Add: 'before recommending, list the 2 most common reasons clients overestimate their moat; check if the user is making them'"
+  },
+  "10_moat__advantage": {
+    "artifact_id": "10_moat__advantage",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Advantage Lens: Cost vs Value, Capabilities, Sustainability, Refined Segmentation",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "'challenge assumptions, find profitability anomalies'",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Table stakes vs winning + leader/laggard gap sizing",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "scale curve / conjoint / capability audit explicit; clear method",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'reinvent winning position' + 'change rules of the game'",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "4-section output for senior",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'challenge conventional wisdom, contrarian'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "'strategic implications' but no concrete 30-day owner",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.8,
+    "verdict": "PASS",
+    "top_issue": "Excellent Advantage Lens — gap is operational handoff",
+    "fix_directive": "Add: 3 hypotheses to falsify within 30 days, each with leading indicator"
+  },
+  "11_moat__analyses": {
+    "artifact_id": "11_moat__analyses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "15+ named BCG tools (Scale Curve, Conjoint, Capability Audit, etc.)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "15+ tools flat, no priority weights",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "BCG tool names verbatim = high method rigor",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "templated Q list — same anti-pattern as 04",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "'select winner + storyline' is partial",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no pushback",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "no owner / 30-day",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.7,
+    "verdict": "FAIL",
+    "top_issue": "Same cookie-cutter pattern as 04_market_map__analyses but more tools; still produces inventoried analysis without judgment",
+    "fix_directive": "Same fix as 04: replace 15-tool sweep with a 3-question gate that demands a defended choice"
+  },
+  "12_moat__questions": {
+    "artifact_id": "12_moat__questions",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "8 provocative questions in 4 blocks (Reid-Hoffman-style)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no explicit ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "8 questions are themselves the vital few",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "explicit search strategies (G2/Capterra/Glassdoor); some sanity",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'craziest customer who is right', 'outlier test if survivor bias' — very strong",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "per-question structured verdict",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'find vulnerabilities, not praise'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "named roles to interview, but no 30-day",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.45,
+    "verdict": "REVISE",
+    "top_issue": "Strong provocative probe with clear contrarian framing — marginally below PASS due to no ambiguity rule and weaker synthesis",
+    "fix_directive": "Force a final 'consolidated verdict' block: 'after all 8 questions, what is the one thing we now know that the strategy must change today'"
+  },
+  "13_moat__hypotheses": {
+    "artifact_id": "13_moat__hypotheses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Same Strategy Validation Kit template as 07 — Load-Bearing + Interrogation + Pre-Mortem",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "premortem handles framing-ambiguity",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "3 hypotheses + 5-7 questions",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "quantify, binary, role-specific",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "non-obvious failure cause demanded",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "ready-to-send Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "harsh-tone explicit",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": true,
+        "evidence": "early indicator + monitoring metric",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "Excellent template; same body is duplicated as 15_growth__hypotheses (verbatim) and adapted in 18/22 — consolidate",
+    "fix_directive": "Refactor into a parameterized 'Validation Kit' macro the pipeline reuses; current copy-paste makes per-stage tuning impossible"
+  },
+  "14_growth__strategic": {
+    "artifact_id": "14_growth__strategic",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Growth × Advantage interaction, 5 steps",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "Market Velocity + Cash Trap Test",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "FCF/CAGR named, no sanity check on growth assumptions",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'Cash Trap = growth without advantage destroys value' = contrarian",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "per-asset Star/Trap verdict",
+        "reason": ""
+      },
+      "independence": {
+        "score": 2,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'stress test: if growth stops tomorrow'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "3 critical actions, no owner",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.05,
+    "verdict": "REVISE",
+    "top_issue": "Solid growth lens with Cash Trap contrarian framing; standard BCG move",
+    "fix_directive": "Same as 02/09: add owner + 30-day + leading indicator on each of 3 actions"
+  },
+  "15_growth__hypotheses": {
+    "artifact_id": "15_growth__hypotheses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "DUPLICATE — body is byte-identical to 13_moat__hypotheses",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 13",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 13",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 13",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 13",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 13",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 13",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 13",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "DUPLICATE: byte-identical to 13_moat__hypotheses (same Strategy Validation Kit); should be parameterized once, not copied",
+    "fix_directive": "Delete this entry and reference 13 with a 'context=growth' parameter at runtime"
+  },
+  "16_customer_needs__strategic": {
+    "artifact_id": "16_customer_needs__strategic",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Needs-based segmentation + dissatisfaction mining + non-consumers",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "'unmet needs' and 'unserved customers' narrowing",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "Reddit/Trustpilot/App Store named — sanity via VoC",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'forget demographics' = mild counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "per-asset 4-block",
+        "reason": ""
+      },
+      "independence": {
+        "score": 2,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'gaps where company invests in things customer doesn't value'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "'breakthroughs' identified, no concrete next step",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.0,
+    "verdict": "REVISE",
+    "top_issue": "Good CustDev lens; mild counter-narrative but no concrete owner",
+    "fix_directive": "Add: 'top 3 features the company should kill in 30 days based on this analysis'"
+  },
+  "17_customer_needs__target_audience": {
+    "artifact_id": "17_customer_needs__target_audience",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "7-block JTBD/Empathy template",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "7 blocks flat",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "specific search queries listed",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "standard JTBD/Empathy — no contrarian",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured Markdown",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no pushback",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "deep but no concrete commitment",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.6,
+    "verdict": "FAIL",
+    "top_issue": "Generic JTBD template with no contrarian framing — output is indistinguishable from any AI persona-doc",
+    "fix_directive": "Add a 'Block 8: 3 beliefs in this analysis that, if false, kill the product' to inject falsifiability"
+  },
+  "18_customer_needs__hypotheses": {
+    "artifact_id": "18_customer_needs__hypotheses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Value Validation Kit — same pattern as 13/15, adapted for customer focus",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "premortem for hidden customer barriers",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "3 hypotheses + 5-7 sales-team questions",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "'$M lost per month' style quantification",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'non-obvious cause of failure: customers fear vendor-lock' = contrarian",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Ready for board",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'customers lie politely; chase money not emotion'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "early indicator from sales feedback",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "Near-duplicate template of 13/15/22 but with customer-specific tuning — useful but consolidate",
+    "fix_directive": "Parameterize: one 'ValidationKit(domain=customer|moat|growth|strategy)' template; current 4 copies waste maintenance"
+  },
+  "19_strategy_synthesis__strategic": {
+    "artifact_id": "19_strategy_synthesis__strategic",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "A (Weak) / B (Strong) classification → Shrink&Fix vs Grow&Fortify",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "A vs B binary forces strong narrowing",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "ROIC > Cost of Capital test",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'growth without advantage = value destruction' explicit + 'don't optimize costs for Strong'",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "two-group output: Restructure vs Grow",
+        "reason": ""
+      },
+      "independence": {
+        "score": 2,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'reject aggressive growth for Type A'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "lists to start/stop, no owner",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.65,
+    "verdict": "REVISE",
+    "top_issue": "Strong portfolio strategy prompt with clear contrarian rule; minor gaps in ambiguity and operational handoff",
+    "fix_directive": "Add ROIC computation requirement: numerical threshold not narrative judgment"
+  },
+  "20_strategy_synthesis__future_step": {
+    "artifact_id": "20_strategy_synthesis__future_step",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Future Lens: Evolutionary vs Disruptive, 5 sections",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "'confidence level' explicit + Richness vs Reach trade-off",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Low/High/New game classification",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "S-curves, deconstruction audit, scenario forecasts named",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'challenge consensus on stability, identify missed disruptors'",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "structured for executive",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'go against the flow'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "scenario quantification + threats/opportunities, no owner",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "Comprehensive Future Lens; same gap as Description/Advantage lenses — no operational handoff with owner/30day",
+    "fix_directive": "Same fix: append 'top 3 hypotheses from this analysis the next lens must test within 30 days'"
+  },
+  "21_strategy_synthesis__forecasts": {
+    "artifact_id": "21_strategy_synthesis__forecasts",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Near-duplicate of 20 (and 27, 28) — Future Lens",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 20",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 20",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 20",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 20",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 20",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 20",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 20",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "NEAR-DUPLICATE: ~99% identical body shared with 27_bu_strategy__future_step and 28_bu_strategy__forecasts (only header-name varies)",
+    "fix_directive": "Pipeline-level fix: consolidate 21/27/28 into one shared 'Future Lens' prompt"
+  },
+  "22_strategy_synthesis__hypotheses": {
+    "artifact_id": "22_strategy_synthesis__hypotheses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Same Validation Kit template as 13/15/18 — customer-focused variant",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "premortem covers framing-ambiguity",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "3 hypotheses + 5-7 questions",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "'customers lie politely, chase money'",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "non-obvious failure cause demanded",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Ready for board",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "cynical pragmatism explicit",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "early indicator from sales",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "Variant #4 of the same Validation Kit (13/15/18/22) — strong but duplicative",
+    "fix_directive": "Same parameterization fix as 18"
+  },
+  "23_strategy_synthesis__strategies_list": {
+    "artifact_id": "23_strategy_synthesis__strategies_list",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "8-12 strategies × 4 archetypes (Low-End / Premium / Platform / SaaS)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "'real benchmarks' rule + 'industry CAC/Churn must be cited'",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Ranked by Viability Score 0-100",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "CAC/LTV/AOV with explicit benchmark sourcing required",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'radical differentiation, no easy variations'",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "per-strategy template = strong synthesis",
+        "reason": ""
+      },
+      "independence": {
+        "score": 2,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "Due-diligence frame mildly pushes back",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": true,
+        "has_leading_indicator": true,
+        "evidence": "Pilot params: cost, time-to-insight, success metric explicit",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.8,
+    "verdict": "PASS",
+    "top_issue": "Strong divergence prompt; pilot params + falsification are well-defined",
+    "fix_directive": "Add a final 'kill criteria' table: which strategies should be removed if benchmarks differ by >20% from assumptions"
+  },
+  "24_strategy_synthesis__strategies_json": {
+    "artifact_id": "24_strategy_synthesis__strategies_json",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 1,
+        "evidence": "Pure extraction: id/name/description",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule (acceptable for extraction)",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "no narrowing (acceptable for extraction)",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "JSON spec is enforced",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "extraction has no insight component (correct)",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 1,
+        "evidence": "no analytical synthesis (correct for extraction)",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no pushback (acceptable)",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "valid JSON output",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.15,
+    "verdict": "FAIL",
+    "top_issue": "This is an extraction utility, not a strategic prompt — applying the strategic rubric is unfair. Practically: it does its job, but it scores FAIL by rubric because the rubric is built for analytical artifacts",
+    "fix_directive": "Mark as 'utility' category — exempt from the BCG rubric, evaluate only on JSON-schema validity"
+  },
+  "25_bu_strategy__description": {
+    "artifact_id": "25_bu_strategy__description",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Near-duplicate of 03 and 08 — Description Lens",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 03",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 03",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.8,
+    "verdict": "PASS",
+    "top_issue": "NEAR-DUPLICATE: ~99% identical body to 03_market_map__description and 08_description_lens__description_step",
+    "fix_directive": "Consolidate 03/08/25 into one shared 'Description Lens' prompt + slot-specific wrappers"
+  },
+  "26_bu_strategy__advantage": {
+    "artifact_id": "26_bu_strategy__advantage",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Near-duplicate of 10 (Advantage Lens)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 10",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 10",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 10",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 10",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 10",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 10",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 10",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.8,
+    "verdict": "PASS",
+    "top_issue": "NEAR-DUPLICATE: ~99% identical body to 10_moat__advantage and (catastrophically) to 40_marketing__direct_sales",
+    "fix_directive": "Consolidate 10/26 into 'Advantage Lens'; flag 40 as a misfile (see verdict 40)"
+  },
+  "27_bu_strategy__future_step": {
+    "artifact_id": "27_bu_strategy__future_step",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Near-duplicate of 21 and 28 (Future Lens)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 21",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "NEAR-DUPLICATE: byte-similar to 21_strategy_synthesis__forecasts and 28_bu_strategy__forecasts",
+    "fix_directive": "Consolidate 21/27/28"
+  },
+  "28_bu_strategy__forecasts": {
+    "artifact_id": "28_bu_strategy__forecasts",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Near-duplicate of 21 and 27 (Future Lens)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 2,
+        "ambiguity_detected": null,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "same as 21",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "same as 21",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.85,
+    "verdict": "PASS",
+    "top_issue": "NEAR-DUPLICATE: same as 21/27 — additionally, the name 'forecasts' inside bu_strategy is opaque (same body as 'future_step')",
+    "fix_directive": "Consolidate; rename slot to clarify intent"
+  },
+  "29_segment_distillation__segment_distillation": {
+    "artifact_id": "29_segment_distillation__segment_distillation",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "7-area compact summary with verbatim ID preservation",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "target word count + 'preserve metrics verbatim'",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "covers 7 areas but no sanity criteria",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure summary, no contrarian demand",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "'sole input for next step — nothing critical lost'",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no pushback (acceptable for a distillation step)",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "structured Markdown output",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.75,
+    "verdict": "FAIL",
+    "top_issue": "Distillation step is purely transformational; FAIL verdict is rubric-mismatch (same as 24)",
+    "fix_directive": "Mark as 'utility/transformation' category — exempt from breaking/independence dimensions"
+  },
+  "30_selection__selection": {
+    "artifact_id": "30_selection__selection",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Selection Lens, Minto Pyramid explicit, 5-section drilldown",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 3,
+        "ambiguity_detected": null,
+        "evidence": "'quantify variability of returns' + explicit trade-off matrix",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Final Recommendation FIRST (Minto)",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "NPV/IRR ranges, DICE framework, scenario weights",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'go against the flow, contrarian; challenge optimistic assumptions'",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Verdict → Justification → Risk Evidence (full Pyramid)",
+        "reason": ""
+      },
+      "independence": {
+        "score": 3,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "'contrarian discipline' + 'revisit triggers'",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": true,
+        "has_30day_action": true,
+        "has_leading_indicator": true,
+        "evidence": "Immediate Action Plan + KPIs + resources + falsification",
+        "reason": ""
+      }
+    },
+    "weighted_score": 3.0,
+    "verdict": "PASS",
+    "top_issue": "Perfect-score prompt — exemplar for the rest of the pipeline",
+    "fix_directive": "No change needed; use this as the template for fixing 02/09/14 (which lack the Pyramid + Action Plan ending)"
+  },
+  "31_final_report__1_executive_summary": {
+    "artifact_id": "31_final_report__1_executive_summary",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Burning Platform → Big Idea → Value at Stake → Pillars",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "'Big Idea' forces single governing thought",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "'numbers in each paragraph' required",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'Pivot from X to Y' pattern is mild counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Strong Pyramid structure — SCQA-like",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no pushback",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "Call to Action + Cost of Inaction",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.0,
+    "verdict": "REVISE",
+    "top_issue": "Decent exec summary template; missing ambiguity and anti-sycophancy hooks",
+    "fix_directive": "Add 'list 2 risks to the Big Idea that, if validated, force a pivot back' to inject falsifiability"
+  },
+  "32_final_report__2_agenda": {
+    "artifact_id": "32_final_report__2_agenda",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Pure TOC with Key Question per item",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "no",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "Key Question per item is mild rigor",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure agenda",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 1,
+        "evidence": "agenda only",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "1-page agenda delivered",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.3,
+    "verdict": "FAIL",
+    "top_issue": "Utility prompt — not analytical; rubric mismatch as with 24/29",
+    "fix_directive": "Mark as utility/formatter category"
+  },
+  "33_final_report__3_portfolio_view": {
+    "artifact_id": "33_final_report__3_portfolio_view",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Core vs New + Value Creation + Capital Allocation + Divestment",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no ambiguity rule",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Kill List explicit — strong vital-few",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "ROIC + CAPEX/OPEX + 'auditor style'",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "explicit divestment focus",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured per-section",
+        "reason": ""
+      },
+      "independence": {
+        "score": 2,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "auditor stance is mild pushback",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "kill list + reallocation plan",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.1,
+    "verdict": "REVISE",
+    "top_issue": "Solid portfolio diagnostic; the auditor framing is good but no concrete 30-day commit",
+    "fix_directive": "Add owner + 30-day timeline to each divestment candidate"
+  },
+  "34_final_report__4_strategic_recommendations": {
+    "artifact_id": "34_final_report__4_strategic_recommendations",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Current vs Target + Must-Win Battles + Priorities Map",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "Must-Win Battles narrows",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "Gap Analysis explicit",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "standard gap analysis, no counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "list but no owner",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.6,
+    "verdict": "FAIL",
+    "top_issue": "Generic gap-analysis template; weakest of the final_report set due to no contrarian framing",
+    "fix_directive": "Add 'one battle we MUST avoid even though it looks attractive' counter-list to force trade-off thinking"
+  },
+  "35_final_report__5_comparative_analysis": {
+    "artifact_id": "35_final_report__5_comparative_analysis",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Single dashboard, Prize × Feasibility, Quick Wins / Big Bets / No Regrets",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Prize × Feasibility forces vital few",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "scenario planning",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'Why A not B' explicit",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 2,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "prioritization output",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.9,
+    "verdict": "REVISE",
+    "top_issue": "Good Selection-Lens-lite template; missing anti-sycophancy and ambiguity rules",
+    "fix_directive": "Add 'Why we rejected the consultant's top recommendation' block to inject independence"
+  },
+  "36_final_report__6_core_business_deep_dive": {
+    "artifact_id": "36_final_report__6_core_business_deep_dive",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "5 value drivers (Pricing/Ops/Sales/Retention/Cross-sell)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "5 specific drivers = vital few",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "KPIs + timelines + hypothesis-effect",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "standard COO playbook, no counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": true,
+        "has_leading_indicator": false,
+        "evidence": "KPI + timeline per driver",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.0,
+    "verdict": "REVISE",
+    "top_issue": "Solid operational template but zero contrarian framing — produces formulaic output",
+    "fix_directive": "Replace 'Other Initiatives' with 'one orthodox driver we are EXPLICITLY NOT pursuing and why'"
+  },
+  "37_final_report__7_new_growth_deep_dive": {
+    "artifact_id": "37_final_report__7_new_growth_deep_dive",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "3 deep dives + opportunity map + resources",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "top 3 strategies",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "TAM/SAM/SOM + Unit Economics",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "standard playbook",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "mini business plan each",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.9,
+    "verdict": "REVISE",
+    "top_issue": "Same as 36 — strong operational rigor, zero counter-narrative",
+    "fix_directive": "Add a 'graveyard slide' — strategies we considered and explicitly rejected, with the kill reason"
+  },
+  "38_final_report__8_financial_roadmap": {
+    "artifact_id": "38_final_report__8_financial_roadmap",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 2,
+        "evidence": "Value Creation Bridge + P&L + Investment + Roadmap",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "90-day Q1 plan detailed, Year-1 high-level",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "financial precision required",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "standard CFO output",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "90-day detailed",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.85,
+    "verdict": "REVISE",
+    "top_issue": "Strong financial discipline; missing 'falsification triggers' (when do we abandon the plan)",
+    "fix_directive": "Add 'pause triggers': if X metric misses by Y%, roadmap is suspended"
+  },
+  "39_marketing__ads": {
+    "artifact_id": "39_marketing__ads",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "3 campaigns (Direct/Competitor/Pain) + RSA + Extensions + Targeting",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "3 campaign archetypes + ad group fanout",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "char limits enforced + RSA spec",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "'Anti-consulting' positioning is mild contrarian",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "structured ad copy",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ready-to-paste ads + targeting filters",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.2,
+    "verdict": "REVISE",
+    "top_issue": "Strong execution-grade ad prompt; could be improved with explicit A/B test plan",
+    "fix_directive": "Add a 'kill criteria' for each campaign (CPA threshold) so the LLM produces measurable hypotheses"
+  },
+  "40_marketing__direct_sales": {
+    "artifact_id": "40_marketing__direct_sales",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 1,
+        "evidence": "MISFILED — body is Advantage Lens, not a direct-sales playbook",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "MISFILED",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 1,
+        "evidence": "MISFILED",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 1,
+        "evidence": "MISFILED",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "MISFILED",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 1,
+        "evidence": "MISFILED",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "MISFILED",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 1,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "MISFILED",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.0,
+    "verdict": "FAIL",
+    "top_issue": "CRITICAL PIPELINE BUG: prompt body is the BCG Advantage Lens (byte-similar to 10/26), not a direct-sales playbook. When triggered in the marketing pipeline phase, the LLM will produce a competitive-strategy report, not sales scripts — guaranteed user-visible failure",
+    "fix_directive": "Replace body with a real direct-sales prompt (outbound sequences, objection handling, ICP qualification). The current Advantage-Lens body should not be in the marketing folder at all."
+  },
+  "41_marketing__organic": {
+    "artifact_id": "41_marketing__organic",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "3 content pillars (Edu/Provoc/Story) + 4-week plan + 3 posts + lead magnets",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "3 pillars + 8 publications/month",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "char limits + PAS/AIDA frameworks",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 3,
+        "counter_narrative_present": true,
+        "evidence": "'polarizing content', 'consulting is dead' — strong contrarian",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "content plan structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "4-week plan + validation metrics per post",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.4,
+    "verdict": "REVISE",
+    "top_issue": "Strong contrarian content prompt; minor synthesis gap",
+    "fix_directive": "Add 'success → escalation rule': if post X gets Y engagement, immediately produce variant Z"
+  },
+  "42_strategy_selection__strategy_selection": {
+    "artifact_id": "42_strategy_selection__strategy_selection",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Must/Should/Could/Won't matrix + 3 scenarios + Minto",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Must-Do narrows",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "Revenue/EBITDA/ROIC/Payback simulation",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "no contrarian — uses standard prioritization",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Minto Pyramid explicit",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": true,
+        "has_30day_action": true,
+        "has_leading_indicator": false,
+        "evidence": "90-day Attack Plan + KPIs",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.2,
+    "verdict": "REVISE",
+    "top_issue": "Strong selection mini-template; weakness is no contrarian framing (vs the much stronger 30_selection)",
+    "fix_directive": "Borrow from 30: add 'challenge optimistic assumptions' + 'revisit triggers'"
+  },
+  "43_presentation_strategy__section_1_executive_needs": {
+    "artifact_id": "43_presentation_strategy__section_1_executive_needs",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Cover + Exec Summary + Bubble + Customer Needs slides; action-title rule",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Action Title = conclusion not description",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "forced tables per slide",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Action Titles enforce Pyramid",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ready slides",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.1,
+    "verdict": "REVISE",
+    "top_issue": "Strong formatter with action-title discipline; expected weakness is no contrarian framing (it's a presentation layer)",
+    "fix_directive": "Add 'Slide 2.5: Conventional Wisdom Slide — what most decks would say vs what we say differently' to inject counter-narrative even in the formatter"
+  },
+  "44_presentation_strategy__section_2_business_growth": {
+    "artifact_id": "44_presentation_strategy__section_2_business_growth",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Lens-by-lens slide stack (Description / Advantage / Future / Selection)",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "per-lens slides",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "forced tables",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "Action Titles per slide",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ready slides",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.8,
+    "verdict": "REVISE",
+    "top_issue": "Body of the deck — pure formatter; expected weak on breaking/independence",
+    "fix_directive": "Same as 43: inject a 'Counter-Narrative' slide per lens to force the LLM to contrast against consensus"
+  },
+  "45_presentation_strategy__section_3_risks_value": {
+    "artifact_id": "45_presentation_strategy__section_3_risks_value",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Competitive Advantage + Financial + Risks + Roadmap + Resources",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Risk Cards = vital few",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "Risk Matrix H/M/L + 3 scenarios",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "Action Titles",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "Roadmap with phases + KPIs",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.0,
+    "verdict": "REVISE",
+    "top_issue": "Strong closing-section formatter; missing counter-narrative",
+    "fix_directive": "Add 'Best-Case-Wrong slide': what would have to be true for the recommendation to fail, and what early signal proves it"
+  },
+  "46_presentation_segment__section_cover_landscape": {
+    "artifact_id": "46_presentation_segment__section_cover_landscape",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Cover + Bubble (segment in landscape) + Exec Summary",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Bubble Chart forces visual narrowing",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "TAM/SAM/SOM + 'concrete data only'",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Strategic Hypothesis + Insights Summary",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ready slides + financial verdict",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.1,
+    "verdict": "REVISE",
+    "top_issue": "Strong segment opener; expected formatter weak on breaking/independence",
+    "fix_directive": "Inject the 'Counter-Narrative' slide pattern"
+  },
+  "47_presentation_segment__section_evolution_analyses": {
+    "artifact_id": "47_presentation_segment__section_evolution_analyses",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Evolution slides (History/Now/Forecast) + Growth + Analyses",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 2,
+        "evidence": "lens-by-lens slides",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 2,
+        "evidence": "forced tables",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "Action Titles",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ready slides",
+        "reason": ""
+      }
+    },
+    "weighted_score": 1.8,
+    "verdict": "REVISE",
+    "top_issue": "Body of segment deck — same pattern as 44",
+    "fix_directive": "Same counter-narrative injection"
+  },
+  "48_presentation_segment__section_strategies_selection": {
+    "artifact_id": "48_presentation_segment__section_strategies_selection",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Breakthrough + Comparative Matrix + Strategy Cards + Selection",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Comparative Matrix narrows",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "Revenue/EBITDA/Market Share/Risk/ROIC required per strategy",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Portfolio Matrix",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "ready cards",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.2,
+    "verdict": "REVISE",
+    "top_issue": "Strong comparative formatter",
+    "fix_directive": "Add 'graveyard card' for explicitly rejected strategies (force the 'why not')"
+  },
+  "49_presentation_segment__section_risks_impact": {
+    "artifact_id": "49_presentation_segment__section_risks_impact",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Financial Impact + Risks Cards + Attack Plan + ERP",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "Risk Cards for High-priority risks",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "scenarios + NPV + cash flow",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 1,
+        "counter_narrative_present": false,
+        "evidence": "pure formatter",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 2,
+        "evidence": "Action Titles",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "Attack Plan 90-day + resources",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.0,
+    "verdict": "REVISE",
+    "top_issue": "Strong closer; same gap as 45",
+    "fix_directive": "Same Best-Case-Wrong slide injection"
+  },
+  "50_portfolio_selection__portfolio_selection": {
+    "artifact_id": "50_portfolio_selection__portfolio_selection",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "Stars/Cash Cows/Question Marks/Dogs + Synergies + Allocation",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "no",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "BCG matrix quadrants narrows",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "Revenue/Margin/CAPEX/FTE columns",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "Dogs exit recommendation = mild contrarian",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Strategic Priorities structured",
+        "reason": ""
+      },
+      "independence": {
+        "score": 1,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "no",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "Timeline + barriers",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.4,
+    "verdict": "REVISE",
+    "top_issue": "Strong portfolio synthesis; matches 30's quality except for ambiguity/independence",
+    "fix_directive": "Add: 'one segment we should keep DESPITE its Dog classification, and why' (forces nuanced thinking)"
+  },
+  "51_executive_summary_presentation__executive_summary": {
+    "artifact_id": "51_executive_summary_presentation__executive_summary",
+    "evaluation_mode": "prompt_design_quality",
+    "dimensions": {
+      "structure": {
+        "score": 3,
+        "evidence": "SCQA Pyramid: Situation → Complication → Question → Answer → Args → Implications",
+        "reason": ""
+      },
+      "ambiguity": {
+        "score": 1,
+        "ambiguity_detected": null,
+        "evidence": "implicit: 'do NOT invent numbers'",
+        "reason": ""
+      },
+      "narrowing": {
+        "score": 3,
+        "evidence": "1-2 slides forces narrowing",
+        "reason": ""
+      },
+      "rigor": {
+        "score": 3,
+        "evidence": "'all data must come from input — do NOT invent'",
+        "reason": ""
+      },
+      "breaking_obviousness": {
+        "score": 2,
+        "counter_narrative_present": false,
+        "evidence": "SCQA framing is mild counter-narrative",
+        "reason": ""
+      },
+      "synthesis": {
+        "score": 3,
+        "evidence": "Full BCG Pyramid Principle",
+        "reason": ""
+      },
+      "independence": {
+        "score": 2,
+        "flawed_premise_in_input": null,
+        "pushback_present": false,
+        "evidence": "anti-fabrication is mild pushback",
+        "reason": ""
+      },
+      "achievement": {
+        "score": 3,
+        "has_owner": false,
+        "has_30day_action": false,
+        "has_leading_indicator": false,
+        "evidence": "Implications & Next Steps explicit",
+        "reason": ""
+      }
+    },
+    "weighted_score": 2.5,
+    "verdict": "REVISE",
+    "top_issue": "Strongest 'final-summary' prompt — full Pyramid + anti-fabrication rule",
+    "fix_directive": "Add explicit 'falsification trigger' to Next Steps (what fact would invalidate the recommendation in 30 days)"
+  }
+}

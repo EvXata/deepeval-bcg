@@ -1,0 +1,57 @@
+{
+  "artifact_id": "50_portfolio_selection__portfolio_selection",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "AGENDA TRACKER (6 разделов): [1. Portfolio Overview] [2. Portfolio Matrix] [3. Cross-Segment Synergies] [4. Resource Allocation] [5. Portfolio Risks] [6. Strategic Priorities]",
+      "reason": "Wide problem definition with 6 explicit portfolio dimensions and characterization of interdependencies (synergies, resource allocation, risks). Precise definition of essential problem points via per-slide skeletons."
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": "No instruction to handle missing upstream data, conflicting segment classifications, or unclear quadrant assignments — placeholders like [Stars: какие сегменты] silently demand a pick without guidance for ambiguous cases",
+      "evidence": "ВСЕ данные конкретные — из предоставленного анализа",
+      "reason": "Fails to identify ambiguous source data. Prompt demands concrete data but provides no protocol when inputs are missing, conflicting, or assignment is borderline. No 'flag and choose' instruction."
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Максимально инвестировать: [Stars + лучшие QM] / Поддерживать: [Cash Cows] / Минимизировать: [Dogs]",
+      "reason": "Identifies a range of options for analysis via the BCG matrix logic but does not force the agent to justify why one segment ranks above another or articulate pros/cons of alternative portfolio methodologies."
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "| Сегмент | Темп роста рынка (%) | Относительная доля | Квадрант Tier-1 | Revenue ($) | EBITDA Margin |",
+      "reason": "Selects right method (BCG growth-share matrix + synergy table + resource allocation). Correct quantitative scaffolding but no reality criteria (no sanity-check requirement, no cross-check between revenue and CAPEX %)."
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "Ключевые барьеры для конкурентов: | Барьер | Сегмент | Срок формирования |",
+      "reason": "Generates ideas only when asked. Asks for unique 'bet' and 'portfolio thesis' but no instruction for counter-narrative framing, paradoxical recommendations, or cross-domain analogies. Standard BCG matrix output."
+    },
+    "synthesis": {
+      "score": 3,
+      "evidence": "Портфельный тезис: [1 абзац: обоснование портфельного решения — конкретно, без общих слов] / Главный портфельный тезис — в чём уникальная ставка",
+      "reason": "Forces governing thought (portfolio thesis) supported by 3 priorities, agenda tracker enforces Pyramid Principle. Executive Summary with insights 1-3 plus action titles mandates transformation of source data into management signals."
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": "Assumes upstream segment classifications and quadrant assignments are correct; no instruction to challenge mislabeled Stars/Dogs or revisit segment definitions",
+      "pushback_present": false,
+      "evidence": "ВСЕ данные конкретные — из предоставленного анализа",
+      "reason": "Sycophantic by design — agrees with whatever segment-quadrant mapping the upstream analysis supplied. No pushback mechanism for weakly-grounded classifications or contradictions across slides."
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "| Горизонт | Сегменты в фокусе | Ключевые действия | Ожидаемый эффект | / 0-12 мес / 1-3 года / 3-5 лет",
+      "reason": "Reaches concrete recommendation (portfolio thesis + priorities) but lacks named owner, no 30-day first action (smallest horizon is 0-12 months), no leading indicator or falsification trigger."
+    }
+  },
+  "weighted_score": 2.150,
+  "verdict": "REVISE",
+  "top_issue": "Ambiguity (1) and Independence (1) — prompt accepts upstream classifications uncritically and provides no protocol for ambiguous/conflicting data",
+  "fix_directive": "Add an 'Assumptions & Ambiguity Log' slide requiring the agent to (a) list any ambiguous or conflicting upstream data and how it resolved them, (b) challenge at least one upstream segment classification with stated reasoning, (c) add a 'Falsification Trigger' column to Strategic Priorities and a 30-day first action with named owner role."
+}

@@ -1,0 +1,57 @@
+{
+  "artifact_id": "17_customer_needs__target_audience",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "7-block JTBD/Empathy template",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 1,
+      "evidence": "7 blocks flat",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "specific search queries listed",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "standard JTBD/Empathy — no contrarian",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured Markdown",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no pushback",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 1,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "deep but no concrete commitment",
+      "reason": ""
+    }
+  },
+  "weighted_score": 1.6,
+  "verdict": "FAIL",
+  "top_issue": "Generic JTBD template with no contrarian framing — output is indistinguishable from any AI persona-doc",
+  "fix_directive": "Add a 'Block 8: 3 beliefs in this analysis that, if false, kill the product' to inject falsifiability"
+}

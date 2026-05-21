@@ -1,0 +1,57 @@
+{
+  "artifact_id": "14_growth__strategic",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "Growth × Advantage interaction, 5 steps",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 2,
+      "evidence": "Market Velocity + Cash Trap Test",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "FCF/CAGR named, no sanity check on growth assumptions",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 2,
+      "counter_narrative_present": false,
+      "evidence": "'Cash Trap = growth without advantage destroys value' = contrarian",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "per-asset Star/Trap verdict",
+      "reason": ""
+    },
+    "independence": {
+      "score": 2,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'stress test: if growth stops tomorrow'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "3 critical actions, no owner",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.05,
+  "verdict": "REVISE",
+  "top_issue": "Solid growth lens with Cash Trap contrarian framing; standard BCG move",
+  "fix_directive": "Same as 02/09: add owner + 30-day + leading indicator on each of 3 actions"
+}

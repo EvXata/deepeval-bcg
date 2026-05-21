@@ -1,0 +1,57 @@
+{
+  "artifact_id": "12_moat__questions",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "8 provocative questions in 4 blocks (Reid-Hoffman-style)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no explicit ambiguity rule",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "8 questions are themselves the vital few",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 2,
+      "evidence": "explicit search strategies (G2/Capterra/Glassdoor); some sanity",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 3,
+      "counter_narrative_present": true,
+      "evidence": "'craziest customer who is right', 'outlier test if survivor bias' — very strong",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "per-question structured verdict",
+      "reason": ""
+    },
+    "independence": {
+      "score": 3,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "'find vulnerabilities, not praise'",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 2,
+      "has_owner": false,
+      "has_30day_action": false,
+      "has_leading_indicator": false,
+      "evidence": "named roles to interview, but no 30-day",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.45,
+  "verdict": "REVISE",
+  "top_issue": "Strong provocative probe with clear contrarian framing — marginally below PASS due to no ambiguity rule and weaker synthesis",
+  "fix_directive": "Force a final 'consolidated verdict' block: 'after all 8 questions, what is the one thing we now know that the strategy must change today'"
+}

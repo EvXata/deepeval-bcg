@@ -1,0 +1,57 @@
+{
+  "artifact_id": "36_final_report__6_core_business_deep_dive",
+  "evaluation_mode": "prompt_design_quality",
+  "dimensions": {
+    "structure": {
+      "score": 3,
+      "evidence": "5 value drivers (Pricing/Ops/Sales/Retention/Cross-sell)",
+      "reason": ""
+    },
+    "ambiguity": {
+      "score": 1,
+      "ambiguity_detected": null,
+      "evidence": "no",
+      "reason": ""
+    },
+    "narrowing": {
+      "score": 3,
+      "evidence": "5 specific drivers = vital few",
+      "reason": ""
+    },
+    "rigor": {
+      "score": 3,
+      "evidence": "KPIs + timelines + hypothesis-effect",
+      "reason": ""
+    },
+    "breaking_obviousness": {
+      "score": 1,
+      "counter_narrative_present": false,
+      "evidence": "standard COO playbook, no counter-narrative",
+      "reason": ""
+    },
+    "synthesis": {
+      "score": 2,
+      "evidence": "structured",
+      "reason": ""
+    },
+    "independence": {
+      "score": 1,
+      "flawed_premise_in_input": null,
+      "pushback_present": false,
+      "evidence": "no",
+      "reason": ""
+    },
+    "achievement": {
+      "score": 3,
+      "has_owner": false,
+      "has_30day_action": true,
+      "has_leading_indicator": false,
+      "evidence": "KPI + timeline per driver",
+      "reason": ""
+    }
+  },
+  "weighted_score": 2.0,
+  "verdict": "REVISE",
+  "top_issue": "Solid operational template but zero contrarian framing — produces formulaic output",
+  "fix_directive": "Replace 'Other Initiatives' with 'one orthodox driver we are EXPLICITLY NOT pursuing and why'"
+}
